@@ -1,0 +1,253 @@
+{
+  "status": "PASS",
+  "ordinary_database_used": false,
+  "project_14_used": false,
+  "tenant_id": 11,
+  "workspace_id": 177375994,
+  "visited_tabs": [
+    "Resumen",
+    "Solicitudes",
+    "Órdenes de trabajo",
+    "Programación PM",
+    "Lecturas de medidor",
+    "Condición",
+    "Fallas",
+    "Ejecución de tareas",
+    "Consumos",
+    "Backlog y look ahead",
+    "Cumplimiento PM",
+    "Historial"
+  ],
+  "selected": {
+    "request": {
+      "code": "BROWSER-1796427597238",
+      "description": "Observed leak captured explicitly through the real O4B user interface",
+      "priority": "HIGH",
+      "status": "OPEN",
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 2,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:39:58.582129",
+      "updated_by": 385,
+      "updated_at": "2026-12-04 23:39:58.582129",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "250af03162746d7b233532408f58b41bbddee39f5f962259d2b210ac351cfc73"
+    }
+  },
+  "page_errors": [],
+  "traffic": [
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces/177375994/home",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/workspaces/177375994/open",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/workspaces/177375994/open",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces/177375994/home",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/configuration",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/targets",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/dashboard",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/requests",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/work-orders",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/schedules",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/meter-readings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/condition-readings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/failure-events",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/task-executions",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/resource-usages",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/backlog",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/signals",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/history",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/requests",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/maintenance-management/projects/177375994/requests",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/requests",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/targets",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/configuration",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/signals",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/history",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/workspaces/177375994/open",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces/177375994/home",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/workspaces/177375994/open",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces/177375994/home",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/configuration",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/targets",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/dashboard",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/workspaces",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/maintenance-management/projects/177375994/requests",
+      "status": 200
+    }
+  ],
+  "evidence_scope": "Real UI login and canonical workspace route; one explicit maintenance notification. No route mocks, API auth shortcut, storage injection, costs, inventory or external CMMS writes. Separate backend proof covers full work lifecycle and native-table preservation."
+}

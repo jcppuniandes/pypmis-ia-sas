@@ -1,0 +1,120 @@
+.assetInformation,
+.assetInformation > *,
+.assetInformation .progressPanel,
+.assetInformation form,
+.assetInformation fieldset {
+  min-width: 0;
+  max-width: 100%;
+}
+.assetTabs,
+.assetActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.assetBoundary {
+  padding: 14px;
+  background: #eff7f8;
+  border-inline-start: 3px solid #267080;
+  color: #143f4c;
+}
+.assetDetail {
+  border-top: 1px solid #cbdce5;
+  padding-top: 16px;
+  margin-top: 16px;
+}
+.assetInformation .progressFacts div,
+.assetInformation dd,
+.assetInformation td,
+.assetInformation h3,
+.assetInformation h4 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.assetInformation input,
+.assetInformation select,
+.assetInformation textarea,
+.assetInformation button {
+  max-width: 100%;
+  min-width: 0;
+  min-height: 42px;
+}
+.assetInformation select {
+  width: 100%;
+}
+.assetInformation pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.assetInformation .assetViewSelect {
+  display: none;
+}
+.assetAdminGroup {
+  border: 1px solid #cbdce5;
+  border-radius: 8px;
+  margin: 12px 0;
+  padding: 12px;
+}
+.assetAdminGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.assetAdminGroup > summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 8px;
+}
+.assetProfileArray {
+  display: grid;
+  gap: 10px;
+}
+@media (max-width: 680px) {
+  .assetInformation .assetTabs {
+    display: none;
+  }
+  .assetInformation .assetViewSelect {
+    display: block;
+    margin: 12px 0;
+  }
+  .assetInformation .progressForm,
+  .assetInformation .completionGroupRow,
+  .assetInformation .assetAdminGrid,
+  .assetInformation .qualitySource {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .assetInformation .progressTable {
+    overflow: visible;
+  }
+  .assetInformation .progressTable table {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .assetInformation table,
+  .assetInformation tbody,
+  .assetInformation tr,
+  .assetInformation td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .assetInformation thead {
+    display: none;
+  }
+  .assetInformation tr {
+    border: 1px solid #d5e3ea;
+    border-radius: 8px;
+    margin: 10px 0;
+    padding: 8px;
+  }
+  .assetInformation td {
+    border: 0;
+    white-space: normal;
+    padding: 6px;
+  }
+  .assetInformation .assetActions > button {
+    width: 100%;
+  }
+}

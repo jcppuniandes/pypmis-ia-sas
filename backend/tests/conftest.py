@@ -62,6 +62,14 @@ o2c_explicit_fixture = (
             "postgresql+psycopg://o3b:o3b@127.0.0.1:5568/o3b",
         }
     )
+    or (
+        os.getenv("PYPMIS_O3C_FIXTURE") == "disposable-only"
+        and postgres_test_url == "postgresql+psycopg://o3c:o3c@127.0.0.1:5569/o3c"
+    )
+    or (
+        os.getenv("PYPMIS_O4A_FIXTURE") == "disposable-only"
+        and postgres_test_url == "postgresql+psycopg://o4a:o4a@127.0.0.1:5571/o4a"
+    )
 )
 os.environ["SEED_DEMO_DATA"] = "false" if o2c_explicit_fixture else "true"
 os.environ["AUTO_CREATE_SCHEMA"] = "false" if o2c_explicit_fixture else "true"

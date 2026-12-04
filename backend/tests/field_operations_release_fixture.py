@@ -98,11 +98,16 @@ def setup(db, client, *, credentials=False, publish=True, material_required=Fals
     assert is_close_consumer_database(db)
     identity = (db.bind.url.port, db.bind.url.database, db.bind.url.username)
     assert (
-        os.getenv("PYPMIS_O3A_FIXTURE") == "disposable-only"
-        and identity in {(5564, "o3a", "o3a"), (5565, "o3a", "o3a")}
-    ) or (
-        os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
-        and identity in {(5567, "o3b", "o3b"), (5568, "o3b", "o3b")}
+        (
+            os.getenv("PYPMIS_O3A_FIXTURE") == "disposable-only"
+            and identity in {(5564, "o3a", "o3a"), (5565, "o3a", "o3a")}
+        )
+        or (
+            os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
+            and identity in {(5567, "o3b", "o3b"), (5568, "o3b", "o3b")}
+        )
+        or (os.getenv("PYPMIS_O3C_FIXTURE") == "disposable-only" and identity == (5569, "o3c", "o3c"))
+        or (os.getenv("PYPMIS_O4A_FIXTURE") == "disposable-only" and identity == (5571, "o4a", "o4a"))
     )
     f = create_governed_fixture(db, client, credentials=credentials)
     f.db = db

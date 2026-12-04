@@ -20,6 +20,9 @@ import ProcurementWorkspace from "../procurement-foundation/ProcurementWorkspace
 import ContractsManagerWorkspace from "../contracts-foundation/ContractsManagerWorkspace";
 import FieldOperationsWorkspace from "../field-operations/FieldOperationsWorkspace";
 import QualityManagerWorkspace from "../quality/QualityManagerWorkspace";
+import SystemsCompletionWorkspace from "../systems-completion/SystemsCompletionWorkspace";
+import AssetInformationWorkspace from "../asset-information/AssetInformationWorkspace";
+import MaintenanceManagementWorkspace from "../maintenance-management/MaintenanceManagementWorkspace";
 import PortfolioEvaluationWorkspace from "../portfolio-evaluation/PortfolioEvaluationWorkspace";
 import { orderStrategicWorkspaceNavigator } from "../enterprise-strategy/navigation/strategicNavigationBlueprint";
 import { workspaceContextApi } from "./api";
@@ -178,6 +181,11 @@ function WorkspaceOperationalContent({ token, workspaceId }: { token: string; wo
             "contracts",
             "field-operations",
             "quality",
+            "systems-completion",
+            "commissioning",
+            "asset-information",
+            "operations-readiness-cmms",
+            "maintenance-management",
           ].includes(current?.code ?? "") ? (
             <CompactModuleHeader
               description={
@@ -201,9 +209,38 @@ function WorkspaceOperationalContent({ token, workspaceId }: { token: string; wo
             />
           ) : null}
 
-          {current?.code === "quality" &&
+          {current?.code === "maintenance-management" &&
           (current.state === "READY" || current.read_only) &&
           context.identity.workspace_type === "PROJECT" ? (
+            <MaintenanceManagementWorkspace
+              key={workspaceId}
+              token={token}
+              workspaceId={workspaceId}
+              readOnly={Boolean(current.read_only)}
+            />
+          ) : (current?.code === "asset-information" || current?.code === "operations-readiness-cmms") &&
+            (current.state === "READY" || current.read_only) &&
+            context.identity.workspace_type === "PROJECT" ? (
+            <AssetInformationWorkspace
+              key={`${workspaceId}:${current.code}`}
+              token={token}
+              workspaceId={workspaceId}
+              mode={current.code === "asset-information" ? "assets" : "operations"}
+              readOnly={Boolean(current.read_only)}
+            />
+          ) : (current?.code === "systems-completion" || current?.code === "commissioning") &&
+            (current.state === "READY" || current.read_only) &&
+            context.identity.workspace_type === "PROJECT" ? (
+            <SystemsCompletionWorkspace
+              key={`${workspaceId}:${current.code}`}
+              token={token}
+              workspaceId={workspaceId}
+              mode={current.code === "commissioning" ? "commissioning" : "completion"}
+              readOnly={Boolean(current.read_only)}
+            />
+          ) : current?.code === "quality" &&
+            (current.state === "READY" || current.read_only) &&
+            context.identity.workspace_type === "PROJECT" ? (
             <QualityManagerWorkspace
               key={workspaceId}
               token={token}

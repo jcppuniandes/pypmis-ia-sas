@@ -10,6 +10,8 @@ import ProcurementProfilesAdminView from "../features/procurement-foundation/Pro
 import ContractProfilesAdminView from "../features/contracts-foundation/ContractProfilesAdminView";
 import FieldProfilesAdminView from "../features/field-operations/FieldProfilesAdminView";
 import QualityProfilesAdminView from "../features/quality/QualityProfilesAdminView";
+import CompletionProfilesAdminView from "../features/systems-completion/CompletionProfilesAdminView";
+import AssetProfilesAdminView from "../features/asset-information/AssetProfilesAdminView";
 import type {
   AdminConfigurationKind,
   AdminConfigurationOverview,
@@ -127,6 +129,8 @@ export default function AdminConfigurationView(props: Props) {
     | "contracts"
     | "field-operations"
     | "quality"
+    | "systems-completion"
+    | "asset-information"
   >("processes");
   if (props.view !== "process-definitions") return <AdminConfigurationContent {...props} />;
   return (
@@ -178,8 +182,26 @@ export default function AdminConfigurationView(props: Props) {
         <button type="button" aria-pressed={section === "quality"} onClick={() => setSection("quality")}>
           Quality Management Profiles
         </button>
+        <button
+          type="button"
+          aria-pressed={section === "systems-completion"}
+          onClick={() => setSection("systems-completion")}
+        >
+          Systems Completion Profiles
+        </button>
+        <button
+          type="button"
+          aria-pressed={section === "asset-information"}
+          onClick={() => setSection("asset-information")}
+        >
+          Asset Information & CMMS Profiles
+        </button>
       </nav>
-      {section === "quality" ? (
+      {section === "asset-information" ? (
+        <AssetProfilesAdminView token={props.token} />
+      ) : section === "systems-completion" ? (
+        <CompletionProfilesAdminView token={props.token} />
+      ) : section === "quality" ? (
         <QualityProfilesAdminView token={props.token} />
       ) : section === "field-operations" ? (
         <FieldProfilesAdminView token={props.token} />

@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-12-04",
+  "status": "LOCAL_IMPLEMENTATION_VALIDATED",
+  "production_release_authorized": false,
+  "ordinary_database_migrated": false,
+  "selected_context": "release-context.json",
+  "selected_cuts": [
+    "migration-frozen-20261204",
+    "policy-frozen-20261204",
+    "regression-frozen-20261204",
+    "postgres-frozen-20261204",
+    "frontend-frozen-20261204",
+    "chromium-frozen-20261204"
+  ],
+  "automated_tests_passed": 602,
+  "additional_sql_negative_checks_passed": 5,
+  "source_and_native_preservation_verified": true,
+  "word": {
+    "path": "outputs/wave-o4b-maintenance-management-20261129/P&Pmis_Wave_O4B_Maintenance_Work_Management_Technical_Report.docx",
+    "sha256": "4d146ca3e69c1411f06b26c95df3cec0d58e0a94c5e4e571e1e74c3680429700",
+    "chapters": 17,
+    "tables": 5,
+    "pages": 8,
+    "every_page_visually_inspected": [1, 2, 3, 4, 5, 6, 7, 8],
+    "layout_defects_observed": [],
+    "rendering": "Bundled renderer could not find soffice.exe. Native Word hidden read-only export preserved DOCX SHA256; the bundled document renderer rasterized that verified PDF.",
+    "render_provenance": "pages-final-20261204/render-provenance.json"
+  },
+  "limitations": [
+    "PM schedules are explicit single occurrences; no recurring scheduler or automatic work orders.",
+    "No cost, inventory, P6 or external CMMS transactions are authored.",
+    "No task rework/supersession or meter reset workflow is implemented.",
+    "Full order lifecycle validated through real API/PostgreSQL; browser test covers twelve views, one UI notification, reader and mobile.",
+    "Inherited seven S3 debts remain open; no load, volume or signed business UAT is claimed.",
+    "Normal database activation remains a separate controlled operation."
+  ]
+}

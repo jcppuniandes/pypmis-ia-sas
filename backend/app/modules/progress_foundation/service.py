@@ -862,8 +862,10 @@ class ProgressFoundationService(ScopeFoundationService):
                     return "REQUIRES_REVIEW"
             if check_quality:
                 from app.modules.quality.consumer_sources import progress_quality_gate
+                from app.modules.systems_completion.consumers import progress_completion_gate
 
                 progress_quality_gate(self, row.project_workspace_id, row)
+                progress_completion_gate(self, row.project_workspace_id, row)
             return "CURRENT"
         except (HTTPException, KeyError, TypeError, ValueError):
             return "REQUIRES_REVIEW"

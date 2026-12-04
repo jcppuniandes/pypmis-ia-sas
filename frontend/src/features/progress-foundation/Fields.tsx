@@ -31,7 +31,7 @@ export function Input({
         value={value}
         onChange={(event) => onChange(event.target.value)}
         type={type}
-        step={type === "number" ? "any" : undefined}
+        step={type === "number" ? "any" : type === "datetime-local" ? 1 : undefined}
         required={required}
         disabled={disabled}
       />

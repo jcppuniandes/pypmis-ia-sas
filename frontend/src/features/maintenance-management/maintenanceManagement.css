@@ -1,0 +1,118 @@
+.maintenanceManagement,
+.maintenanceManagement > *,
+.maintenanceManagement form,
+.maintenanceManagement fieldset {
+  min-width: 0;
+  max-width: 100%;
+}
+.maintenanceActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.maintenanceBoundary {
+  padding: 14px;
+  background: #eff7f8;
+  border-inline-start: 3px solid #267080;
+  color: #143f4c;
+}
+.maintenanceForm,
+.maintenanceDetail {
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid #d5e3ea;
+  padding-top: 16px;
+}
+.maintenanceFormGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.maintenanceReference {
+  display: grid;
+  min-width: 0;
+}
+.maintenanceManagement .progressField {
+  min-width: 0;
+}
+.maintenanceEvidenceFields {
+  border: 1px solid #d5e3ea;
+  border-radius: 6px;
+  padding: 12px;
+}
+.maintenanceEvidenceFields p {
+  margin-bottom: 12px;
+}
+.maintenanceVersion {
+  color: #536b79;
+  font-size: 12px;
+}
+.maintenanceManagement input,
+.maintenanceManagement select,
+.maintenanceManagement textarea,
+.maintenanceManagement button {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 42px;
+}
+.maintenanceManagement textarea {
+  min-height: 84px;
+}
+.maintenanceManagement pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.maintenanceManagement .progressFacts div,
+.maintenanceManagement dd,
+.maintenanceManagement td {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.maintenanceMobileSelect {
+  display: none;
+}
+@media (max-width: 680px) {
+  .maintenanceManagement .maintenanceTabs {
+    display: none;
+  }
+  .maintenanceMobileSelect {
+    display: block;
+  }
+  .maintenanceFormGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .maintenanceManagement .progressTable {
+    overflow: visible;
+    max-height: none;
+  }
+  .maintenanceManagement .progressTable table {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .maintenanceManagement table,
+  .maintenanceManagement tbody,
+  .maintenanceManagement tr,
+  .maintenanceManagement td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .maintenanceManagement thead {
+    display: none;
+  }
+  .maintenanceManagement tr {
+    border: 1px solid #d5e3ea;
+    border-radius: 8px;
+    margin: 10px 0;
+    padding: 8px;
+  }
+  .maintenanceManagement td {
+    white-space: normal;
+    border: 0;
+    padding: 6px;
+  }
+  .maintenanceActions > button {
+    width: 100%;
+  }
+}

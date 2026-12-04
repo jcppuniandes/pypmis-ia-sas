@@ -1596,6 +1596,9 @@ class ForecastFoundationService(ScopeFoundationService):
             parent = self._get(ForecastVersion, workspace, row.supersedes_id) if row.supersedes_id else None
             self._editable_period(workspace, row, profile, successor=parent)
             if payload.action in {"review", "approve"}:
+                from app.modules.systems_completion.consumers import forecast_completion_gate
+
+                forecast_completion_gate(self, workspace, row)
                 if not row.result_json:
                     self._error(409, "FORECAST_EXPLICIT_CALCULATION_REQUIRED")
                 live, snapshot = self._calculate(row, profile)

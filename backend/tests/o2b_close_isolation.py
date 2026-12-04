@@ -37,4 +37,6 @@ def is_close_consumer_database(db):
             os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
             and identity in {("127.0.0.1", 5567, "o3b", "o3b"), ("127.0.0.1", 5568, "o3b", "o3b")}
         )
+        or (os.getenv("PYPMIS_O3C_FIXTURE") == "disposable-only" and identity == ("127.0.0.1", 5569, "o3c", "o3c"))
+        or (os.getenv("PYPMIS_O4A_FIXTURE") == "disposable-only" and identity == ("127.0.0.1", 5571, "o4a", "o4a"))
     )

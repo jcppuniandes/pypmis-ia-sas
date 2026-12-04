@@ -1,0 +1,26 @@
+{
+  "database": "postgresql+psycopg://o4a:o4a@127.0.0.1:5571/o4a",
+  "ordinary_database_used": false,
+  "tenant_id": 11,
+  "project_workspace_id": 177375994,
+  "legacy_project_id": 47877674,
+  "asset_id": 9,
+  "location_id": 13,
+  "password": "O4b-disposable-only!",
+  "users": {
+    "maintenance_preparer": "maintenance_preparer-o4b-bf13571efe18@o2a.test",
+    "maintenance_approver": "maintenance_approver-o4b-bf13571efe18@o2a.test",
+    "maintenance_executor": "maintenance_executor-o4b-bf13571efe18@o2a.test",
+    "maintenance_return_acceptor": "maintenance_return_acceptor-o4b-bf13571efe18@o2a.test",
+    "maintenance_reader": "maintenance_reader-o4b-bf13571efe18@o2a.test"
+  },
+  "user_ids": {
+    "maintenance_preparer": 385,
+    "maintenance_approver": 386,
+    "maintenance_executor": 387,
+    "maintenance_return_acceptor": 388,
+    "maintenance_reader": 389
+  },
+  "o4a_chain_reused": true,
+  "o4b_business_facts_precreated": true
+}

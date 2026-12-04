@@ -73,13 +73,19 @@ def source(f, kind, identity, *, as_of=None):
     return expect(call(f, "GET", "/source", params=params), 200)
 
 
+def _assert_quality_fixture_database(db):
+    identity = (db.bind.url.host, db.bind.url.port, db.bind.url.database, db.bind.url.username)
+    assert (
+        os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
+        and identity in {("127.0.0.1", 5567, "o3b", "o3b"), ("127.0.0.1", 5568, "o3b", "o3b")}
+    ) or (os.getenv("PYPMIS_O3C_FIXTURE") == "disposable-only" and identity == ("127.0.0.1", 5569, "o3c", "o3c")) or (
+        os.getenv("PYPMIS_O4A_FIXTURE") == "disposable-only" and identity == ("127.0.0.1", 5571, "o4a", "o4a")
+    )
+
+
 def setup(db, client, *, credentials=False, publish=True):
     """Serialize legacy global catalog provisioning, not Quality project commands."""
-    assert os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
-    assert (db.bind.url.host, db.bind.url.port, db.bind.url.database, db.bind.url.username) in {
-        ("127.0.0.1", 5567, "o3b", "o3b"),
-        ("127.0.0.1", 5568, "o3b", "o3b"),
-    }
+    _assert_quality_fixture_database(db)
     # A dedicated connection keeps a session-level lock out of the application
     # session pool across the many intentional upstream API commits.
     with db.bind.connect() as lock_connection:
@@ -91,11 +97,7 @@ def setup(db, client, *, credentials=False, publish=True):
 
 
 def _setup(db, client, *, credentials=False, publish=True):
-    assert os.getenv("PYPMIS_O3B_FIXTURE") == "disposable-only"
-    assert (db.bind.url.host, db.bind.url.port, db.bind.url.database, db.bind.url.username) in {
-        ("127.0.0.1", 5567, "o3b", "o3b"),
-        ("127.0.0.1", 5568, "o3b", "o3b"),
-    }
+    _assert_quality_fixture_database(db)
     f = create_core_chain(field_setup(db, client, credentials=credentials, material_required=True))
     create_verified_production(f)
     if credentials:

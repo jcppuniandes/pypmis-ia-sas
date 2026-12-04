@@ -197,6 +197,12 @@ def test_any_prior_awp_adoption_prevents_a_duplicate_even_after_a_later_rejectio
 
 
 def test_native_progress_freshness_checks_every_retained_field_source(monkeypatch):
+    from app.modules.systems_completion import consumers as completion_consumers
+
+    # This database-free Field unit has no Completion ledger. Its exact Field
+    # assertions remain below; O3C freshness is covered independently in its
+    # policy tests and the real PostgreSQL native-consumer release chain.
+    monkeypatch.setattr(completion_consumers, "progress_completion_gate", lambda *_args: [])
     from app.modules.field_operations import consumer_sources
     from app.modules.quality import consumer_sources as quality_sources
 

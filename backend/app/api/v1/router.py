@@ -257,6 +257,7 @@ from app.domain.schemas import (
     WorkPackageOut,
     WorkPackageReadinessUpdate,
 )
+from app.modules.asset_information import router as asset_information_router
 from app.modules.awp import router as awp_router
 from app.modules.basic_data import router as basic_data_router
 from app.modules.business_analysis import router as business_analysis_router
@@ -284,6 +285,7 @@ from app.modules.idea_demand import router as idea_demand_router
 from app.modules.investment_decision import router as investment_decision_router
 from app.modules.investment_evidence_policy import router as investment_evidence_policy_router
 from app.modules.investment_gate_preparation import router as investment_gate_preparation_router
+from app.modules.maintenance_management import router as maintenance_management_router
 from app.modules.operational_context import router as operational_context_router
 from app.modules.owner_capability import router as owner_capability_router
 from app.modules.permit_readiness import router as permit_readiness_router
@@ -322,6 +324,8 @@ from app.modules.schedule_four_d import router as schedule_four_d_router
 from app.modules.scope_foundation import router as scope_foundation_router
 from app.modules.strategic_benefits import router as strategic_benefits_router
 from app.modules.strategic_gate import router as strategic_gate_router
+from app.modules.systems_completion import router as systems_completion_router
+from app.modules.systems_completion.consumers import router_for as completion_consumer_router
 from app.modules.workspace_context import router as workspace_context_router
 from app.services.ai_insights import AIInsightService
 from app.services.claims_forensic import ClaimsForensicDossierService
@@ -370,6 +374,13 @@ router.include_router(contracts_commercial_router.router, prefix="/contracts", t
 router.include_router(field_operations_router.router, prefix="/field-operations", tags=["field-operations"])
 router.include_router(field_execution_router.router, prefix="/field-operations", tags=["field-execution"])
 router.include_router(quality_router.router, prefix="/quality", tags=["quality-management"])
+router.include_router(systems_completion_router.router, prefix="/systems-completion", tags=["systems-completion"])
+router.include_router(asset_information_router.router, prefix="/asset-information", tags=["asset-information"])
+router.include_router(maintenance_management_router.router, prefix="/maintenance-management", tags=["maintenance-management"])
+for completion_consumer in ("progress", "forecast", "contracts", "cost", "schedule"):
+    router.include_router(
+        completion_consumer_router(completion_consumer), prefix=f"/{completion_consumer}", tags=["completion-evidence"]
+    )
 router.include_router(quality_execution_router.router, prefix="/quality", tags=["quality-execution"])
 router.include_router(quality_support_router.router, prefix="/quality", tags=["quality-traceability"])
 for quality_consumer in QUALITY_CONSUMERS:

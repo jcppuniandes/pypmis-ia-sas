@@ -170,6 +170,15 @@ DEFAULT_PROFILES: dict[str, tuple[NavigationDefinition, ...]] = {
         NavigationDefinition("contracts", "Contracts Manager", permission_key="contracts.read"),
         NavigationDefinition("field-operations", "Field Operations Manager", permission_key="field_operations.read"),
         NavigationDefinition("quality", "Quality Manager", permission_key="quality.read"),
+        NavigationDefinition(
+            "systems-completion", "Systems Completion Manager", permission_key="systems_completion.read"
+        ),
+        NavigationDefinition("commissioning", "Commissioning Manager", permission_key="systems_completion.read"),
+        NavigationDefinition("asset-information", "Asset Information Manager", permission_key="asset_information.read"),
+        NavigationDefinition("maintenance-management", "Maintenance Work Management", permission_key="maintenance_management.read"),
+        NavigationDefinition(
+            "operations-readiness-cmms", "Operations Readiness & CMMS Handover", permission_key="asset_information.read"
+        ),
         NavigationDefinition("documents", "Documents"),
         NavigationDefinition("reports", "Reports"),
     ),
@@ -282,6 +291,34 @@ class WorkspaceNavigatorService:
                 or not {"quality", "quality-manager", "quality-management"} & enabled
             ):
                 continue
+            if item.code in {"asset-information", "operations-readiness-cmms"}:
+                from app.modules.asset_information.base import MODULE_GROUPS, asset_module_enabled
+
+                if not asset_module_enabled(enabled, settings):
+                    continue
+                specific = MODULE_GROUPS[0 if item.code == "asset-information" else 1]
+                if any(settings.get(key) is False for key in specific) or not (
+                    set(enabled).intersection(specific) or any(settings.get(key) is True for key in specific)
+                ):
+                    continue
+            if item.code == "maintenance-management":
+                maintenance_keys = {"maintenance", "maintenance-management", "maintenance_management"}
+                if any(settings.get(key) is False for key in maintenance_keys) or not (
+                    enabled.intersection(maintenance_keys) or any(settings.get(key) is True for key in maintenance_keys)
+                ):
+                    continue
+            if item.code in {"systems-completion", "commissioning"}:
+                from app.modules.systems_completion.service import completion_module_enabled
+
+                if not completion_module_enabled(enabled, settings):
+                    continue
+                specific = (
+                    {"commissioning", "commissioning-manager"}
+                    if item.code == "commissioning"
+                    else {"systems-completion", "systems-completion-manager", "systems_completion"}
+                )
+                if any(settings.get(key) is False for key in specific):
+                    continue
             if item.code == "engineering" and (
                 settings.get("engineering") is False
                 or settings.get("engineering-manager") is False

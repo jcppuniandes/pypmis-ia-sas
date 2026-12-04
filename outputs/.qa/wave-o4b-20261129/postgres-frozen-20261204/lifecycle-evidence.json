@@ -1,0 +1,2730 @@
+{
+  "observed_at": "2026-12-04T23:38:41.465613+00:00",
+  "tenant_id": 11,
+  "workspace_id": 177375994,
+  "asset_id": 9,
+  "source_checkpoint": "native-fixture-ea83d70e208f.json",
+  "upstream_chain_reused": true,
+  "project_14_used": false,
+  "external_cmms_integration_exercised": false,
+  "commands": [
+    {
+      "method": "GET",
+      "path": "/work-orders",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/requests",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/failure-events",
+      "actor": "maintenance_executor",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/schedules",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/schedules/1/approve",
+      "actor": "maintenance_approver",
+      "expected_version": 1,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/schedules/1/generate-due-event",
+      "actor": "maintenance_preparer",
+      "expected_version": 2,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/start",
+      "actor": "maintenance_executor",
+      "expected_version": 1,
+      "status": 409,
+      "code": {
+        "code": "MAINTENANCE_INVALID_WORK_TRANSITION"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/complete",
+      "actor": "maintenance_executor",
+      "expected_version": 1,
+      "status": 409,
+      "code": {
+        "code": "MAINTENANCE_INVALID_WORK_TRANSITION"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/approve",
+      "actor": "maintenance_approver",
+      "expected_version": 1,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/1",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/start",
+      "actor": "maintenance_executor",
+      "expected_version": 2,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/task-executions",
+      "actor": "maintenance_executor",
+      "expected_version": 3,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/resource-usages",
+      "actor": "maintenance_executor",
+      "expected_version": 3,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/resource-usages",
+      "actor": "maintenance_executor",
+      "expected_version": 3,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/resource-usages",
+      "actor": "maintenance_executor",
+      "expected_version": 3,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/condition-readings",
+      "actor": "maintenance_executor",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/1",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/1",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/complete",
+      "actor": "maintenance_executor",
+      "expected_version": 3,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-completions",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/return-service",
+      "actor": "maintenance_return_acceptor",
+      "expected_version": 4,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-completions",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/service-returns",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "admin",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/approve",
+      "actor": "admin",
+      "expected_version": 1,
+      "status": 403,
+      "code": {
+        "code": "MAINTENANCE_INDEPENDENT_DECISION_REQUIRED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/approve",
+      "actor": "maintenance_reader",
+      "expected_version": 1,
+      "status": 403,
+      "code": "Missing required permission: maintenance_management.work.approve"
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/approve",
+      "actor": "maintenance_approver",
+      "expected_version": 1,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/start",
+      "actor": "admin",
+      "expected_version": 2,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/task-executions",
+      "actor": "admin",
+      "expected_version": 3,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/complete",
+      "actor": "admin",
+      "expected_version": 3,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/2/return-service",
+      "actor": "admin",
+      "expected_version": 4,
+      "status": 403,
+      "code": {
+        "code": "MAINTENANCE_INDEPENDENT_DECISION_REQUIRED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/2",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/2",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 409,
+      "code": {
+        "code": "MAINTENANCE_ACTIVE_ENABLED_PROJECT_REQUIRED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/2",
+      "actor": "foreign",
+      "expected_version": null,
+      "status": 403,
+      "code": "Missing required permission: maintenance_management.read"
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 409,
+      "code": {
+        "code": "IDEMPOTENCY_KEY_REUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/3/approve",
+      "actor": "maintenance_approver",
+      "expected_version": 999999,
+      "status": 412,
+      "code": {
+        "code": "ETAG_MISMATCH",
+        "actual": 1,
+        "expected": 999999
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/work-orders/3",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/backlog",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/signals",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/1/start",
+      "actor": "maintenance_executor",
+      "expected_version": 5,
+      "status": 409,
+      "code": {
+        "code": "MAINTENANCE_INVALID_WORK_TRANSITION"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/resource-usages",
+      "actor": "maintenance_executor",
+      "expected_version": 5,
+      "status": 409,
+      "code": {
+        "code": "MAINTENANCE_IN_PROGRESS_WORK_REQUIRED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/task-executions/1",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/requests",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 422,
+      "code": {
+        "code": "MAINTENANCE_ASSET_LOCATION_MISMATCH"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/condition-readings",
+      "actor": "maintenance_executor",
+      "expected_version": 0,
+      "status": 422,
+      "code": {
+        "code": "MAINTENANCE_INVALID_OBSERVATION_TIME"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 422,
+      "code": [
+        {
+          "type": "extra_forbidden",
+          "loc": [
+            "body",
+            "actual_cost"
+          ],
+          "msg": "Extra inputs are not permitted",
+          "input": 100
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/meter-readings",
+      "actor": "maintenance_executor",
+      "expected_version": 0,
+      "status": 404,
+      "code": {
+        "code": "ASSET_RECORD_NOT_FOUND"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders",
+      "actor": "maintenance_preparer",
+      "expected_version": 0,
+      "status": 201,
+      "code": null
+    },
+    {
+      "method": "POST",
+      "path": "/work-orders/4/cancel",
+      "actor": "maintenance_approver",
+      "expected_version": 1,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/requests",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/requests",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    },
+    {
+      "method": "GET",
+      "path": "/signals",
+      "actor": "admin",
+      "expected_version": null,
+      "status": 200,
+      "code": null
+    }
+  ],
+  "selected": {
+    "notification": {
+      "code": "MR-O4B-BF13571EFE18",
+      "description": "Observed seal leak requires investigation",
+      "priority": "HIGH",
+      "status": "OPEN",
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:00.467604",
+      "updated_by": 385,
+      "updated_at": "2026-12-04 23:38:00.467604",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "c3b31406fd414ee413d142fd132d529ffc363b6e31cddd9a2e1bdd4056742dbc"
+    },
+    "failure_event": {
+      "code": "FAIL-O4B-BF13571EFE18",
+      "occurred_at": "2026-12-04 23:37:50.604177",
+      "symptom": "Seal oil leak",
+      "failure_mode": "SEAL_LEAK",
+      "effect": "Reduced pressure",
+      "evidence_documents": [
+        {
+          "source_system": "PYPMIS_CDE",
+          "binding_id": 4,
+          "binding_revision": 1,
+          "legacy_project_id": 47877674,
+          "document_id": 10,
+          "document_number": "ENG-ea83d70e208f",
+          "document_revision": "A",
+          "document_version": 2,
+          "attachment_id": 10,
+          "attachment_version": 1,
+          "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+        }
+      ],
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 387,
+      "created_at": "2026-12-04 23:38:00.767285",
+      "updated_by": 387,
+      "updated_at": "2026-12-04 23:38:00.767285",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "38f95ff326f68fb2cc96c458977edf3dcf5133f978e85b61013fbd117b24667a"
+    },
+    "schedule": {
+      "code": "PM-O4B-BF13571EFE18",
+      "description": "Explicit schedule instance from the approved O4A plan",
+      "template_id": 6,
+      "template_snapshot": {
+        "template": {
+          "id": 6,
+          "version": 3,
+          "source_hash": "cee69921eac05f96e96bcbea2e4697da9af2e85aeb78c36b1c768459ab5038e4"
+        },
+        "tasks": [
+          {
+            "strategy_id": 6,
+            "strategy_reference": {
+              "id": 6,
+              "version": 2,
+              "source_hash": "7d68d48b91549e1f403a50517b8782238bdc169b343ab63113df504c8d073cf6"
+            },
+            "frequency_basis": "CALENDAR",
+            "frequency_interval": "1.00000000",
+            "time_uom": "month",
+            "skill_role_reference": 784,
+            "duration": "2.00000000",
+            "duration_uom": "h",
+            "safety_procedure_references": [
+              {
+                "source_system": "PYPMIS_CDE",
+                "binding_id": 4,
+                "binding_revision": 1,
+                "legacy_project_id": 47877674,
+                "document_id": 10,
+                "document_number": "ENG-ea83d70e208f",
+                "document_revision": "A",
+                "document_version": 2,
+                "attachment_id": 10,
+                "attachment_version": 1,
+                "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+              }
+            ],
+            "approved_by": 328,
+            "approved_at": "2026-11-28 21:51:25.558372",
+            "code": "TASK",
+            "description": "Governed O4A synthetic TASK",
+            "applicability": {
+              "scope_item_id": null,
+              "system_id": null,
+              "subsystem_id": null
+            },
+            "subject_snapshot": {
+              "subject_kind": "ASSET",
+              "id": 9,
+              "candidate_id": null,
+              "asset_id": 9,
+              "scope_id": 17,
+              "scope_item_id": 17,
+              "system_id": 4,
+              "subsystem_id": 4,
+              "class_id": 13,
+              "version": 1,
+              "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde",
+              "adopted_candidate_id": 22,
+              "asset_version_id": 9,
+              "asset_version_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b",
+              "adopted_foundation_snapshot": {
+                "subject": {
+                  "subject_kind": "CANDIDATE",
+                  "id": 22,
+                  "candidate_id": 22,
+                  "asset_id": null,
+                  "scope_id": 17,
+                  "scope_item_id": 17,
+                  "system_id": 4,
+                  "subsystem_id": 4,
+                  "class_id": 13,
+                  "version": 3,
+                  "source_hash": "d4318c122bb4f2f37e6bd76d1af6dd652760cbd3df02cc45e6e24515b7a4138b"
+                },
+                "stage": "ASSET",
+                "documents": [
+                  {
+                    "requirement_id": 21,
+                    "document_reference": {
+                      "source_system": "PYPMIS_CDE",
+                      "binding_id": 4,
+                      "binding_revision": 1,
+                      "legacy_project_id": 47877674,
+                      "document_id": 10,
+                      "document_number": "ENG-ea83d70e208f",
+                      "document_revision": "A",
+                      "document_version": 2,
+                      "attachment_id": 10,
+                      "attachment_version": 1,
+                      "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+                    },
+                    "engineering_reference": null,
+                    "code": "DOC-O_M_MANUAL-88ce6240",
+                    "description": "Controlled native O_M_MANUAL",
+                    "applicability": {
+                      "scope_item_id": null,
+                      "system_id": null,
+                      "subsystem_id": null
+                    },
+                    "subject_snapshot": {
+                      "subject_kind": "CANDIDATE",
+                      "id": 22,
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "scope_id": 17,
+                      "scope_item_id": 17,
+                      "system_id": 4,
+                      "subsystem_id": 4,
+                      "class_id": 13,
+                      "version": 1,
+                      "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                    },
+                    "effective_from": "2026-11-28 21:50:22.017539",
+                    "effective_to": null,
+                    "supersedes_id": null,
+                    "status": "RECORDED",
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "project_workspace_id": 177375994,
+                    "id": 21,
+                    "tenant_id": 11,
+                    "version": 1,
+                    "created_by": 324,
+                    "created_at": "2026-11-28 21:50:22.519547",
+                    "updated_by": 324,
+                    "updated_at": "2026-11-28 21:50:22.519547",
+                    "configuration_id": 96,
+                    "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                    "source_hash": "3278469f1583938dec7337cb3f29a5d33bfe87408fa675f6f5113a28978a3b9b"
+                  },
+                  {
+                    "requirement_id": 22,
+                    "document_reference": {
+                      "source_system": "PYPMIS_CDE",
+                      "binding_id": 4,
+                      "binding_revision": 1,
+                      "legacy_project_id": 47877674,
+                      "document_id": 12,
+                      "document_number": "AS-BUILT-ea83d70e208f",
+                      "document_revision": "AB",
+                      "document_version": 2,
+                      "attachment_id": 12,
+                      "attachment_version": 1,
+                      "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                    },
+                    "engineering_reference": {
+                      "source_type": "ENGINEERING_REVISION",
+                      "source_id": 8,
+                      "source_version": 7,
+                      "source_hash": "8ed0d1fab9bf15f6a60ad61db42f08e61679d4c1e3074831b1570c6608b2fd34",
+                      "source_domain": "ENGINEERING",
+                      "source_entity_type": "ENGINEERING_REVISION",
+                      "source_entity_id": 8,
+                      "source_root_id": 8,
+                      "subject_key": "ENGINEERING:ENGINEERING_REVISION:8",
+                      "observed_at": "2026-11-28T11:57:32.903713+00:00",
+                      "facts": {
+                        "revision_id": 8,
+                        "deliverable_id": 8,
+                        "revision_code": "AB",
+                        "status": "APPROVED",
+                        "purpose_of_issue": "AS_BUILT",
+                        "document_reference": {
+                          "source_system": "PYPMIS_CDE",
+                          "binding_id": 4,
+                          "binding_revision": 1,
+                          "legacy_project_id": 47877674,
+                          "document_id": 12,
+                          "document_number": "AS-BUILT-ea83d70e208f",
+                          "document_revision": "AB",
+                          "document_version": 2,
+                          "attachment_id": 12,
+                          "attachment_version": 1,
+                          "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                        }
+                      },
+                      "source_state": "CURRENT"
+                    },
+                    "code": "DOC-AS_BUILT-88ce6240",
+                    "description": "Controlled native AS_BUILT",
+                    "applicability": {
+                      "scope_item_id": null,
+                      "system_id": null,
+                      "subsystem_id": null
+                    },
+                    "subject_snapshot": {
+                      "subject_kind": "CANDIDATE",
+                      "id": 22,
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "scope_id": 17,
+                      "scope_item_id": 17,
+                      "system_id": 4,
+                      "subsystem_id": 4,
+                      "class_id": 13,
+                      "version": 1,
+                      "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                    },
+                    "effective_from": "2026-11-28 21:50:22.644702",
+                    "effective_to": null,
+                    "supersedes_id": null,
+                    "status": "RECORDED",
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "project_workspace_id": 177375994,
+                    "id": 22,
+                    "tenant_id": 11,
+                    "version": 1,
+                    "created_by": 324,
+                    "created_at": "2026-11-28 21:50:23.347747",
+                    "updated_by": 324,
+                    "updated_at": "2026-11-28 21:50:23.347747",
+                    "configuration_id": 96,
+                    "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                    "source_hash": "c85e3e5271bee7a67450bbdaf243e97d9e772e252b7152f963a7a4439b3c932c"
+                  }
+                ],
+                "document_requirements": [
+                  {
+                    "category": "O_M_MANUAL",
+                    "mandatory": true,
+                    "code": "O_M_MANUAL-88ce6240",
+                    "description": "Controlled native O_M_MANUAL",
+                    "applicability": {
+                      "scope_item_id": null,
+                      "system_id": null,
+                      "subsystem_id": null
+                    },
+                    "subject_snapshot": {
+                      "subject_kind": "CANDIDATE",
+                      "id": 22,
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "scope_id": 17,
+                      "scope_item_id": 17,
+                      "system_id": 4,
+                      "subsystem_id": 4,
+                      "class_id": 13,
+                      "version": 1,
+                      "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                    },
+                    "effective_from": "2026-11-28 21:50:22.017539",
+                    "effective_to": null,
+                    "supersedes_id": null,
+                    "status": "RECORDED",
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "project_workspace_id": 177375994,
+                    "id": 21,
+                    "tenant_id": 11,
+                    "version": 1,
+                    "created_by": 324,
+                    "created_at": "2026-11-28 21:50:22.173926",
+                    "updated_by": 324,
+                    "updated_at": "2026-11-28 21:50:22.173926",
+                    "configuration_id": 96,
+                    "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                    "source_hash": "71ffe0812cec12b098391bd9c5caf6c05f236d7dd8d64bcc3d6be37ff6278a0a"
+                  },
+                  {
+                    "category": "AS_BUILT",
+                    "mandatory": true,
+                    "code": "AS_BUILT-88ce6240",
+                    "description": "Controlled native AS_BUILT",
+                    "applicability": {
+                      "scope_item_id": null,
+                      "system_id": null,
+                      "subsystem_id": null
+                    },
+                    "subject_snapshot": {
+                      "subject_kind": "CANDIDATE",
+                      "id": 22,
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "scope_id": 17,
+                      "scope_item_id": 17,
+                      "system_id": 4,
+                      "subsystem_id": 4,
+                      "class_id": 13,
+                      "version": 1,
+                      "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                    },
+                    "effective_from": "2026-11-28 21:50:22.644702",
+                    "effective_to": null,
+                    "supersedes_id": null,
+                    "status": "RECORDED",
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "project_workspace_id": 177375994,
+                    "id": 22,
+                    "tenant_id": 11,
+                    "version": 1,
+                    "created_by": 324,
+                    "created_at": "2026-11-28 21:50:22.822387",
+                    "updated_by": 324,
+                    "updated_at": "2026-11-28 21:50:22.822387",
+                    "configuration_id": 96,
+                    "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                    "source_hash": "6437083791067b48e332414ab2d2968329e90920ffa6ac08ce21b3e0fe8f897b"
+                  }
+                ],
+                "warranty": [],
+                "spares": [],
+                "spare_requirements": [],
+                "maintenance": {
+                  "strategies": [],
+                  "tasks": [],
+                  "plans": []
+                },
+                "boms": [],
+                "meters": [],
+                "training": [],
+                "training_requirements": [],
+                "procedures": [],
+                "staffing": []
+              }
+            },
+            "effective_from": "2026-11-28 21:51:24.910842",
+            "effective_to": null,
+            "supersedes_id": null,
+            "status": "APPROVED",
+            "candidate_id": null,
+            "asset_id": 9,
+            "project_workspace_id": 177375994,
+            "id": 6,
+            "tenant_id": 11,
+            "version": 2,
+            "created_by": 327,
+            "created_at": "2026-11-28 21:51:25.167609",
+            "updated_by": 328,
+            "updated_at": "2026-11-28 21:51:25.559007",
+            "configuration_id": 96,
+            "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+            "source_hash": "b5412ff8712800eaca4fc0fbc05cd0afed2b6b4feab83a8a0c574d721c8c8ebf"
+          }
+        ]
+      },
+      "due_at": "2026-12-04 23:37:55.845193",
+      "status": "APPROVED",
+      "approved_by": 386,
+      "approved_at": "2026-12-04 23:38:01.544847",
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 2,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:01.151015",
+      "updated_by": 386,
+      "updated_at": "2026-12-04 23:38:01.544847",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "a317d5d5f928e8c9b5fe978bf152648a6294c1bb71c52ede2843f77e6aab24a6"
+    },
+    "due_event": {
+      "schedule_id": 1,
+      "schedule_reference": {
+        "id": 1,
+        "version": 2,
+        "source_hash": "a317d5d5f928e8c9b5fe978bf152648a6294c1bb71c52ede2843f77e6aab24a6"
+      },
+      "due_at": "2026-12-04 23:37:55.845193",
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:01.973290",
+      "updated_by": 385,
+      "updated_at": "2026-12-04 23:38:01.973290",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "3247f2d3a061c1c51a3b55877bebf093a396e85db5475289a922edea44445ce6"
+    },
+    "work_order_started": {
+      "code": "WO-O4B-BF13571EFE18-MAIN",
+      "description": "Governed maintenance inspection and restoration",
+      "priority": "HIGH",
+      "request_id": 1,
+      "due_event_id": 1,
+      "failure_event_id": 1,
+      "origin_snapshot": {
+        "request_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "c3b31406fd414ee413d142fd132d529ffc363b6e31cddd9a2e1bdd4056742dbc"
+        },
+        "due_event_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "3247f2d3a061c1c51a3b55877bebf093a396e85db5475289a922edea44445ce6"
+        },
+        "job_plan": {
+          "template": {
+            "id": 6,
+            "version": 3,
+            "source_hash": "cee69921eac05f96e96bcbea2e4697da9af2e85aeb78c36b1c768459ab5038e4"
+          },
+          "tasks": [
+            {
+              "strategy_id": 6,
+              "strategy_reference": {
+                "id": 6,
+                "version": 2,
+                "source_hash": "7d68d48b91549e1f403a50517b8782238bdc169b343ab63113df504c8d073cf6"
+              },
+              "frequency_basis": "CALENDAR",
+              "frequency_interval": "1.00000000",
+              "time_uom": "month",
+              "skill_role_reference": 784,
+              "duration": "2.00000000",
+              "duration_uom": "h",
+              "safety_procedure_references": [
+                {
+                  "source_system": "PYPMIS_CDE",
+                  "binding_id": 4,
+                  "binding_revision": 1,
+                  "legacy_project_id": 47877674,
+                  "document_id": 10,
+                  "document_number": "ENG-ea83d70e208f",
+                  "document_revision": "A",
+                  "document_version": 2,
+                  "attachment_id": 10,
+                  "attachment_version": 1,
+                  "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+                }
+              ],
+              "approved_by": 328,
+              "approved_at": "2026-11-28 21:51:25.558372",
+              "code": "TASK",
+              "description": "Governed O4A synthetic TASK",
+              "applicability": {
+                "scope_item_id": null,
+                "system_id": null,
+                "subsystem_id": null
+              },
+              "subject_snapshot": {
+                "subject_kind": "ASSET",
+                "id": 9,
+                "candidate_id": null,
+                "asset_id": 9,
+                "scope_id": 17,
+                "scope_item_id": 17,
+                "system_id": 4,
+                "subsystem_id": 4,
+                "class_id": 13,
+                "version": 1,
+                "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde",
+                "adopted_candidate_id": 22,
+                "asset_version_id": 9,
+                "asset_version_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b",
+                "adopted_foundation_snapshot": {
+                  "subject": {
+                    "subject_kind": "CANDIDATE",
+                    "id": 22,
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "scope_id": 17,
+                    "scope_item_id": 17,
+                    "system_id": 4,
+                    "subsystem_id": 4,
+                    "class_id": 13,
+                    "version": 3,
+                    "source_hash": "d4318c122bb4f2f37e6bd76d1af6dd652760cbd3df02cc45e6e24515b7a4138b"
+                  },
+                  "stage": "ASSET",
+                  "documents": [
+                    {
+                      "requirement_id": 21,
+                      "document_reference": {
+                        "source_system": "PYPMIS_CDE",
+                        "binding_id": 4,
+                        "binding_revision": 1,
+                        "legacy_project_id": 47877674,
+                        "document_id": 10,
+                        "document_number": "ENG-ea83d70e208f",
+                        "document_revision": "A",
+                        "document_version": 2,
+                        "attachment_id": 10,
+                        "attachment_version": 1,
+                        "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+                      },
+                      "engineering_reference": null,
+                      "code": "DOC-O_M_MANUAL-88ce6240",
+                      "description": "Controlled native O_M_MANUAL",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.017539",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 21,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.519547",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.519547",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "3278469f1583938dec7337cb3f29a5d33bfe87408fa675f6f5113a28978a3b9b"
+                    },
+                    {
+                      "requirement_id": 22,
+                      "document_reference": {
+                        "source_system": "PYPMIS_CDE",
+                        "binding_id": 4,
+                        "binding_revision": 1,
+                        "legacy_project_id": 47877674,
+                        "document_id": 12,
+                        "document_number": "AS-BUILT-ea83d70e208f",
+                        "document_revision": "AB",
+                        "document_version": 2,
+                        "attachment_id": 12,
+                        "attachment_version": 1,
+                        "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                      },
+                      "engineering_reference": {
+                        "source_type": "ENGINEERING_REVISION",
+                        "source_id": 8,
+                        "source_version": 7,
+                        "source_hash": "8ed0d1fab9bf15f6a60ad61db42f08e61679d4c1e3074831b1570c6608b2fd34",
+                        "source_domain": "ENGINEERING",
+                        "source_entity_type": "ENGINEERING_REVISION",
+                        "source_entity_id": 8,
+                        "source_root_id": 8,
+                        "subject_key": "ENGINEERING:ENGINEERING_REVISION:8",
+                        "observed_at": "2026-11-28T11:57:32.903713+00:00",
+                        "facts": {
+                          "revision_id": 8,
+                          "deliverable_id": 8,
+                          "revision_code": "AB",
+                          "status": "APPROVED",
+                          "purpose_of_issue": "AS_BUILT",
+                          "document_reference": {
+                            "source_system": "PYPMIS_CDE",
+                            "binding_id": 4,
+                            "binding_revision": 1,
+                            "legacy_project_id": 47877674,
+                            "document_id": 12,
+                            "document_number": "AS-BUILT-ea83d70e208f",
+                            "document_revision": "AB",
+                            "document_version": 2,
+                            "attachment_id": 12,
+                            "attachment_version": 1,
+                            "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                          }
+                        },
+                        "source_state": "CURRENT"
+                      },
+                      "code": "DOC-AS_BUILT-88ce6240",
+                      "description": "Controlled native AS_BUILT",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.644702",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 22,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:23.347747",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:23.347747",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "c85e3e5271bee7a67450bbdaf243e97d9e772e252b7152f963a7a4439b3c932c"
+                    }
+                  ],
+                  "document_requirements": [
+                    {
+                      "category": "O_M_MANUAL",
+                      "mandatory": true,
+                      "code": "O_M_MANUAL-88ce6240",
+                      "description": "Controlled native O_M_MANUAL",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.017539",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 21,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.173926",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.173926",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "71ffe0812cec12b098391bd9c5caf6c05f236d7dd8d64bcc3d6be37ff6278a0a"
+                    },
+                    {
+                      "category": "AS_BUILT",
+                      "mandatory": true,
+                      "code": "AS_BUILT-88ce6240",
+                      "description": "Controlled native AS_BUILT",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.644702",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 22,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.822387",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.822387",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "6437083791067b48e332414ab2d2968329e90920ffa6ac08ce21b3e0fe8f897b"
+                    }
+                  ],
+                  "warranty": [],
+                  "spares": [],
+                  "spare_requirements": [],
+                  "maintenance": {
+                    "strategies": [],
+                    "tasks": [],
+                    "plans": []
+                  },
+                  "boms": [],
+                  "meters": [],
+                  "training": [],
+                  "training_requirements": [],
+                  "procedures": [],
+                  "staffing": []
+                }
+              },
+              "effective_from": "2026-11-28 21:51:24.910842",
+              "effective_to": null,
+              "supersedes_id": null,
+              "status": "APPROVED",
+              "candidate_id": null,
+              "asset_id": 9,
+              "project_workspace_id": 177375994,
+              "id": 6,
+              "tenant_id": 11,
+              "version": 2,
+              "created_by": 327,
+              "created_at": "2026-11-28 21:51:25.167609",
+              "updated_by": 328,
+              "updated_at": "2026-11-28 21:51:25.559007",
+              "configuration_id": 96,
+              "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+              "source_hash": "b5412ff8712800eaca4fc0fbc05cd0afed2b6b4feab83a8a0c574d721c8c8ebf"
+            }
+          ]
+        },
+        "failure_event_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "38f95ff326f68fb2cc96c458977edf3dcf5133f978e85b61013fbd117b24667a"
+        }
+      },
+      "responsible_user_id": 387,
+      "planned_start": "2026-12-04 23:37:02.305577",
+      "planned_finish": "2026-12-05 00:38:02.305577",
+      "status": "IN_PROGRESS",
+      "approved_by": 386,
+      "approved_at": "2026-12-04 23:38:04.246889",
+      "started_by": 387,
+      "started_at": "2026-12-04 23:38:05.078635",
+      "completed_by": null,
+      "completed_at": null,
+      "returned_by": null,
+      "returned_at": null,
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 3,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:02.665031",
+      "updated_by": 387,
+      "updated_at": "2026-12-04 23:38:05.130604",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+    },
+    "work_order": {
+      "code": "WO-O4B-BF13571EFE18-MAIN",
+      "description": "Governed maintenance inspection and restoration",
+      "priority": "HIGH",
+      "request_id": 1,
+      "due_event_id": 1,
+      "failure_event_id": 1,
+      "origin_snapshot": {
+        "request_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "c3b31406fd414ee413d142fd132d529ffc363b6e31cddd9a2e1bdd4056742dbc"
+        },
+        "due_event_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "3247f2d3a061c1c51a3b55877bebf093a396e85db5475289a922edea44445ce6"
+        },
+        "job_plan": {
+          "template": {
+            "id": 6,
+            "version": 3,
+            "source_hash": "cee69921eac05f96e96bcbea2e4697da9af2e85aeb78c36b1c768459ab5038e4"
+          },
+          "tasks": [
+            {
+              "strategy_id": 6,
+              "strategy_reference": {
+                "id": 6,
+                "version": 2,
+                "source_hash": "7d68d48b91549e1f403a50517b8782238bdc169b343ab63113df504c8d073cf6"
+              },
+              "frequency_basis": "CALENDAR",
+              "frequency_interval": "1.00000000",
+              "time_uom": "month",
+              "skill_role_reference": 784,
+              "duration": "2.00000000",
+              "duration_uom": "h",
+              "safety_procedure_references": [
+                {
+                  "source_system": "PYPMIS_CDE",
+                  "binding_id": 4,
+                  "binding_revision": 1,
+                  "legacy_project_id": 47877674,
+                  "document_id": 10,
+                  "document_number": "ENG-ea83d70e208f",
+                  "document_revision": "A",
+                  "document_version": 2,
+                  "attachment_id": 10,
+                  "attachment_version": 1,
+                  "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+                }
+              ],
+              "approved_by": 328,
+              "approved_at": "2026-11-28 21:51:25.558372",
+              "code": "TASK",
+              "description": "Governed O4A synthetic TASK",
+              "applicability": {
+                "scope_item_id": null,
+                "system_id": null,
+                "subsystem_id": null
+              },
+              "subject_snapshot": {
+                "subject_kind": "ASSET",
+                "id": 9,
+                "candidate_id": null,
+                "asset_id": 9,
+                "scope_id": 17,
+                "scope_item_id": 17,
+                "system_id": 4,
+                "subsystem_id": 4,
+                "class_id": 13,
+                "version": 1,
+                "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde",
+                "adopted_candidate_id": 22,
+                "asset_version_id": 9,
+                "asset_version_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b",
+                "adopted_foundation_snapshot": {
+                  "subject": {
+                    "subject_kind": "CANDIDATE",
+                    "id": 22,
+                    "candidate_id": 22,
+                    "asset_id": null,
+                    "scope_id": 17,
+                    "scope_item_id": 17,
+                    "system_id": 4,
+                    "subsystem_id": 4,
+                    "class_id": 13,
+                    "version": 3,
+                    "source_hash": "d4318c122bb4f2f37e6bd76d1af6dd652760cbd3df02cc45e6e24515b7a4138b"
+                  },
+                  "stage": "ASSET",
+                  "documents": [
+                    {
+                      "requirement_id": 21,
+                      "document_reference": {
+                        "source_system": "PYPMIS_CDE",
+                        "binding_id": 4,
+                        "binding_revision": 1,
+                        "legacy_project_id": 47877674,
+                        "document_id": 10,
+                        "document_number": "ENG-ea83d70e208f",
+                        "document_revision": "A",
+                        "document_version": 2,
+                        "attachment_id": 10,
+                        "attachment_version": 1,
+                        "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+                      },
+                      "engineering_reference": null,
+                      "code": "DOC-O_M_MANUAL-88ce6240",
+                      "description": "Controlled native O_M_MANUAL",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.017539",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 21,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.519547",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.519547",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "3278469f1583938dec7337cb3f29a5d33bfe87408fa675f6f5113a28978a3b9b"
+                    },
+                    {
+                      "requirement_id": 22,
+                      "document_reference": {
+                        "source_system": "PYPMIS_CDE",
+                        "binding_id": 4,
+                        "binding_revision": 1,
+                        "legacy_project_id": 47877674,
+                        "document_id": 12,
+                        "document_number": "AS-BUILT-ea83d70e208f",
+                        "document_revision": "AB",
+                        "document_version": 2,
+                        "attachment_id": 12,
+                        "attachment_version": 1,
+                        "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                      },
+                      "engineering_reference": {
+                        "source_type": "ENGINEERING_REVISION",
+                        "source_id": 8,
+                        "source_version": 7,
+                        "source_hash": "8ed0d1fab9bf15f6a60ad61db42f08e61679d4c1e3074831b1570c6608b2fd34",
+                        "source_domain": "ENGINEERING",
+                        "source_entity_type": "ENGINEERING_REVISION",
+                        "source_entity_id": 8,
+                        "source_root_id": 8,
+                        "subject_key": "ENGINEERING:ENGINEERING_REVISION:8",
+                        "observed_at": "2026-11-28T11:57:32.903713+00:00",
+                        "facts": {
+                          "revision_id": 8,
+                          "deliverable_id": 8,
+                          "revision_code": "AB",
+                          "status": "APPROVED",
+                          "purpose_of_issue": "AS_BUILT",
+                          "document_reference": {
+                            "source_system": "PYPMIS_CDE",
+                            "binding_id": 4,
+                            "binding_revision": 1,
+                            "legacy_project_id": 47877674,
+                            "document_id": 12,
+                            "document_number": "AS-BUILT-ea83d70e208f",
+                            "document_revision": "AB",
+                            "document_version": 2,
+                            "attachment_id": 12,
+                            "attachment_version": 1,
+                            "sha256": "d0f37922447d46024f45910c252f5a3d09c0ea16e851672f78097e550413de78"
+                          }
+                        },
+                        "source_state": "CURRENT"
+                      },
+                      "code": "DOC-AS_BUILT-88ce6240",
+                      "description": "Controlled native AS_BUILT",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.644702",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 22,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:23.347747",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:23.347747",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "c85e3e5271bee7a67450bbdaf243e97d9e772e252b7152f963a7a4439b3c932c"
+                    }
+                  ],
+                  "document_requirements": [
+                    {
+                      "category": "O_M_MANUAL",
+                      "mandatory": true,
+                      "code": "O_M_MANUAL-88ce6240",
+                      "description": "Controlled native O_M_MANUAL",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.017539",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 21,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.173926",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.173926",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "71ffe0812cec12b098391bd9c5caf6c05f236d7dd8d64bcc3d6be37ff6278a0a"
+                    },
+                    {
+                      "category": "AS_BUILT",
+                      "mandatory": true,
+                      "code": "AS_BUILT-88ce6240",
+                      "description": "Controlled native AS_BUILT",
+                      "applicability": {
+                        "scope_item_id": null,
+                        "system_id": null,
+                        "subsystem_id": null
+                      },
+                      "subject_snapshot": {
+                        "subject_kind": "CANDIDATE",
+                        "id": 22,
+                        "candidate_id": 22,
+                        "asset_id": null,
+                        "scope_id": 17,
+                        "scope_item_id": 17,
+                        "system_id": 4,
+                        "subsystem_id": 4,
+                        "class_id": 13,
+                        "version": 1,
+                        "source_hash": "36b52352760661e8cb7329ec3d61d7a0ca14c30811358a26d04f384cc8ba28d4"
+                      },
+                      "effective_from": "2026-11-28 21:50:22.644702",
+                      "effective_to": null,
+                      "supersedes_id": null,
+                      "status": "RECORDED",
+                      "candidate_id": 22,
+                      "asset_id": null,
+                      "project_workspace_id": 177375994,
+                      "id": 22,
+                      "tenant_id": 11,
+                      "version": 1,
+                      "created_by": 324,
+                      "created_at": "2026-11-28 21:50:22.822387",
+                      "updated_by": 324,
+                      "updated_at": "2026-11-28 21:50:22.822387",
+                      "configuration_id": 96,
+                      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+                      "source_hash": "6437083791067b48e332414ab2d2968329e90920ffa6ac08ce21b3e0fe8f897b"
+                    }
+                  ],
+                  "warranty": [],
+                  "spares": [],
+                  "spare_requirements": [],
+                  "maintenance": {
+                    "strategies": [],
+                    "tasks": [],
+                    "plans": []
+                  },
+                  "boms": [],
+                  "meters": [],
+                  "training": [],
+                  "training_requirements": [],
+                  "procedures": [],
+                  "staffing": []
+                }
+              },
+              "effective_from": "2026-11-28 21:51:24.910842",
+              "effective_to": null,
+              "supersedes_id": null,
+              "status": "APPROVED",
+              "candidate_id": null,
+              "asset_id": 9,
+              "project_workspace_id": 177375994,
+              "id": 6,
+              "tenant_id": 11,
+              "version": 2,
+              "created_by": 327,
+              "created_at": "2026-11-28 21:51:25.167609",
+              "updated_by": 328,
+              "updated_at": "2026-11-28 21:51:25.559007",
+              "configuration_id": 96,
+              "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+              "source_hash": "b5412ff8712800eaca4fc0fbc05cd0afed2b6b4feab83a8a0c574d721c8c8ebf"
+            }
+          ]
+        },
+        "failure_event_id": {
+          "id": 1,
+          "version": 1,
+          "source_hash": "38f95ff326f68fb2cc96c458977edf3dcf5133f978e85b61013fbd117b24667a"
+        }
+      },
+      "responsible_user_id": 387,
+      "planned_start": "2026-12-04 23:37:02.305577",
+      "planned_finish": "2026-12-05 00:38:02.305577",
+      "status": "RETURNED_TO_SERVICE",
+      "approved_by": 386,
+      "approved_at": "2026-12-04 23:38:04.246889",
+      "started_by": 387,
+      "started_at": "2026-12-04 23:38:05.078635",
+      "completed_by": 387,
+      "completed_at": "2026-12-04 23:38:14.390225",
+      "returned_by": 388,
+      "returned_at": "2026-12-04 23:38:16.093370",
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 5,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:02.665031",
+      "updated_by": 388,
+      "updated_at": "2026-12-04 23:38:16.539074",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "2f9644860a70f74da9d1a9f823b3bb82453669c265d53b08981f2f954ac51e4b"
+    },
+    "task_execution": {
+      "task_code": "TASK",
+      "sequence": 1,
+      "result": "PASS",
+      "observation": "Seal replaced and inspected",
+      "work_order_id": 1,
+      "work_order_reference": {
+        "id": 1,
+        "version": 3,
+        "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+      },
+      "observed_at": "2026-12-04 23:38:05.421260",
+      "evidence_documents": [
+        {
+          "source_system": "PYPMIS_CDE",
+          "binding_id": 4,
+          "binding_revision": 1,
+          "legacy_project_id": 47877674,
+          "document_id": 10,
+          "document_number": "ENG-ea83d70e208f",
+          "document_revision": "A",
+          "document_version": 2,
+          "attachment_id": 10,
+          "attachment_version": 1,
+          "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+        }
+      ],
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 387,
+      "created_at": "2026-12-04 23:38:06.138081",
+      "updated_by": 387,
+      "updated_at": "2026-12-04 23:38:06.138081",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "1521f6edf929ddbc7fffbfbcd67d8a713f4c16bf85c794d5df63e33419405f48"
+    },
+    "task_executions": [
+      {
+        "task_code": "TASK",
+        "sequence": 1,
+        "result": "PASS",
+        "observation": "Seal replaced and inspected",
+        "work_order_id": 1,
+        "work_order_reference": {
+          "id": 1,
+          "version": 3,
+          "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+        },
+        "observed_at": "2026-12-04 23:38:05.421260",
+        "evidence_documents": [
+          {
+            "source_system": "PYPMIS_CDE",
+            "binding_id": 4,
+            "binding_revision": 1,
+            "legacy_project_id": 47877674,
+            "document_id": 10,
+            "document_number": "ENG-ea83d70e208f",
+            "document_revision": "A",
+            "document_version": 2,
+            "attachment_id": 10,
+            "attachment_version": 1,
+            "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+          }
+        ],
+        "project_workspace_id": 177375994,
+        "id": 1,
+        "tenant_id": 11,
+        "version": 1,
+        "created_by": 387,
+        "created_at": "2026-12-04 23:38:06.138081",
+        "updated_by": 387,
+        "updated_at": "2026-12-04 23:38:06.138081",
+        "configuration_id": 96,
+        "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+        "source_hash": "1521f6edf929ddbc7fffbfbcd67d8a713f4c16bf85c794d5df63e33419405f48"
+      }
+    ],
+    "resource_usages": [
+      {
+        "usage_kind": "LABOR",
+        "quantity": "1",
+        "uom": "h",
+        "resource_user_id": 387,
+        "equipment_asset_id": null,
+        "material_item_id": null,
+        "resource_snapshot": {
+          "user_id": 387,
+          "full_name": "O2A Maintenance Executor"
+        },
+        "work_order_id": 1,
+        "work_order_reference": {
+          "id": 1,
+          "version": 3,
+          "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+        },
+        "observed_at": "2026-12-04 23:38:06.657970",
+        "evidence_documents": [
+          {
+            "source_system": "PYPMIS_CDE",
+            "binding_id": 4,
+            "binding_revision": 1,
+            "legacy_project_id": 47877674,
+            "document_id": 10,
+            "document_number": "ENG-ea83d70e208f",
+            "document_revision": "A",
+            "document_version": 2,
+            "attachment_id": 10,
+            "attachment_version": 1,
+            "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+          }
+        ],
+        "project_workspace_id": 177375994,
+        "id": 1,
+        "tenant_id": 11,
+        "version": 1,
+        "created_by": 387,
+        "created_at": "2026-12-04 23:38:08.029362",
+        "updated_by": 387,
+        "updated_at": "2026-12-04 23:38:08.029362",
+        "configuration_id": 96,
+        "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+        "source_hash": "481f2cdad7cbf65be814eb610803219f1c7b61e5c256761b9312e015913172a2"
+      },
+      {
+        "usage_kind": "EQUIPMENT",
+        "quantity": "1",
+        "uom": "h",
+        "resource_user_id": null,
+        "equipment_asset_id": 9,
+        "material_item_id": null,
+        "resource_snapshot": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "work_order_id": 1,
+        "work_order_reference": {
+          "id": 1,
+          "version": 3,
+          "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+        },
+        "observed_at": "2026-12-04 23:38:08.476260",
+        "evidence_documents": [
+          {
+            "source_system": "PYPMIS_CDE",
+            "binding_id": 4,
+            "binding_revision": 1,
+            "legacy_project_id": 47877674,
+            "document_id": 10,
+            "document_number": "ENG-ea83d70e208f",
+            "document_revision": "A",
+            "document_version": 2,
+            "attachment_id": 10,
+            "attachment_version": 1,
+            "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+          }
+        ],
+        "project_workspace_id": 177375994,
+        "id": 2,
+        "tenant_id": 11,
+        "version": 1,
+        "created_by": 387,
+        "created_at": "2026-12-04 23:38:09.475215",
+        "updated_by": 387,
+        "updated_at": "2026-12-04 23:38:09.475215",
+        "configuration_id": 96,
+        "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+        "source_hash": "8f74f23062b6b2a45822403cdb84d1c405450bd3843005cb5879cfd77f17a476"
+      },
+      {
+        "usage_kind": "MATERIAL",
+        "quantity": "1",
+        "uom": "EA",
+        "resource_user_id": null,
+        "equipment_asset_id": null,
+        "material_item_id": 4,
+        "resource_snapshot": {
+          "id": 4,
+          "version": 1,
+          "source_hash": "c28f57807d2603683e32856ef92a6056bfc12b541a7d080d34d4ecd08b89c48e"
+        },
+        "work_order_id": 1,
+        "work_order_reference": {
+          "id": 1,
+          "version": 3,
+          "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+        },
+        "observed_at": "2026-12-04 23:38:09.792155",
+        "evidence_documents": [
+          {
+            "source_system": "PYPMIS_CDE",
+            "binding_id": 4,
+            "binding_revision": 1,
+            "legacy_project_id": 47877674,
+            "document_id": 10,
+            "document_number": "ENG-ea83d70e208f",
+            "document_revision": "A",
+            "document_version": 2,
+            "attachment_id": 10,
+            "attachment_version": 1,
+            "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+          }
+        ],
+        "project_workspace_id": 177375994,
+        "id": 3,
+        "tenant_id": 11,
+        "version": 1,
+        "created_by": 387,
+        "created_at": "2026-12-04 23:38:10.655459",
+        "updated_by": 387,
+        "updated_at": "2026-12-04 23:38:10.655459",
+        "configuration_id": 96,
+        "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+        "source_hash": "e740c676e07851967b9276b9d3c679171efad07219024031d73df95df4d1f75f"
+      }
+    ],
+    "condition_reading": {
+      "observed_at": "2026-12-04 23:38:10.869082",
+      "condition_code": "VIBRATION",
+      "severity": "NORMAL",
+      "observation": "Stable vibration after inspection",
+      "measured_value": "1.25",
+      "uom": "mm/s",
+      "evidence_documents": [
+        {
+          "source_system": "PYPMIS_CDE",
+          "binding_id": 4,
+          "binding_revision": 1,
+          "legacy_project_id": 47877674,
+          "document_id": 10,
+          "document_number": "ENG-ea83d70e208f",
+          "document_revision": "A",
+          "document_version": 2,
+          "attachment_id": 10,
+          "attachment_version": 1,
+          "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+        }
+      ],
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 387,
+      "created_at": "2026-12-04 23:38:11.461753",
+      "updated_by": 387,
+      "updated_at": "2026-12-04 23:38:11.461753",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "42d87192a6205bde2bea5e4d6e8c0f3064008cf1580fd5cdb0070318f42f8da2"
+    },
+    "work_completion": {
+      "completion_summary": "Inspection tasks passed and consumption captured",
+      "execution_snapshot": {
+        "tasks": [
+          {
+            "task_code": "TASK",
+            "sequence": 1,
+            "result": "PASS",
+            "observation": "Seal replaced and inspected",
+            "work_order_id": 1,
+            "work_order_reference": {
+              "id": 1,
+              "version": 3,
+              "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+            },
+            "observed_at": "2026-12-04 23:38:05.421260",
+            "evidence_documents": [
+              {
+                "source_system": "PYPMIS_CDE",
+                "binding_id": 4,
+                "binding_revision": 1,
+                "legacy_project_id": 47877674,
+                "document_id": 10,
+                "document_number": "ENG-ea83d70e208f",
+                "document_revision": "A",
+                "document_version": 2,
+                "attachment_id": 10,
+                "attachment_version": 1,
+                "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+              }
+            ],
+            "project_workspace_id": 177375994,
+            "id": 1,
+            "tenant_id": 11,
+            "version": 1,
+            "created_by": 387,
+            "created_at": "2026-12-04 23:38:06.138081",
+            "updated_by": 387,
+            "updated_at": "2026-12-04 23:38:06.138081",
+            "configuration_id": 96,
+            "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+            "source_hash": "1521f6edf929ddbc7fffbfbcd67d8a713f4c16bf85c794d5df63e33419405f48"
+          }
+        ],
+        "usages": [
+          {
+            "usage_kind": "LABOR",
+            "quantity": "1.00000000",
+            "uom": "h",
+            "resource_user_id": 387,
+            "equipment_asset_id": null,
+            "material_item_id": null,
+            "resource_snapshot": {
+              "user_id": 387,
+              "full_name": "O2A Maintenance Executor"
+            },
+            "work_order_id": 1,
+            "work_order_reference": {
+              "id": 1,
+              "version": 3,
+              "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+            },
+            "observed_at": "2026-12-04 23:38:06.657970",
+            "evidence_documents": [
+              {
+                "source_system": "PYPMIS_CDE",
+                "binding_id": 4,
+                "binding_revision": 1,
+                "legacy_project_id": 47877674,
+                "document_id": 10,
+                "document_number": "ENG-ea83d70e208f",
+                "document_revision": "A",
+                "document_version": 2,
+                "attachment_id": 10,
+                "attachment_version": 1,
+                "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+              }
+            ],
+            "project_workspace_id": 177375994,
+            "id": 1,
+            "tenant_id": 11,
+            "version": 1,
+            "created_by": 387,
+            "created_at": "2026-12-04 23:38:08.029362",
+            "updated_by": 387,
+            "updated_at": "2026-12-04 23:38:08.029362",
+            "configuration_id": 96,
+            "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+            "source_hash": "481f2cdad7cbf65be814eb610803219f1c7b61e5c256761b9312e015913172a2"
+          },
+          {
+            "usage_kind": "EQUIPMENT",
+            "quantity": "1.00000000",
+            "uom": "h",
+            "resource_user_id": null,
+            "equipment_asset_id": 9,
+            "material_item_id": null,
+            "resource_snapshot": {
+              "id": 9,
+              "version": 1,
+              "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+            },
+            "work_order_id": 1,
+            "work_order_reference": {
+              "id": 1,
+              "version": 3,
+              "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+            },
+            "observed_at": "2026-12-04 23:38:08.476260",
+            "evidence_documents": [
+              {
+                "source_system": "PYPMIS_CDE",
+                "binding_id": 4,
+                "binding_revision": 1,
+                "legacy_project_id": 47877674,
+                "document_id": 10,
+                "document_number": "ENG-ea83d70e208f",
+                "document_revision": "A",
+                "document_version": 2,
+                "attachment_id": 10,
+                "attachment_version": 1,
+                "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+              }
+            ],
+            "project_workspace_id": 177375994,
+            "id": 2,
+            "tenant_id": 11,
+            "version": 1,
+            "created_by": 387,
+            "created_at": "2026-12-04 23:38:09.475215",
+            "updated_by": 387,
+            "updated_at": "2026-12-04 23:38:09.475215",
+            "configuration_id": 96,
+            "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+            "source_hash": "8f74f23062b6b2a45822403cdb84d1c405450bd3843005cb5879cfd77f17a476"
+          },
+          {
+            "usage_kind": "MATERIAL",
+            "quantity": "1.00000000",
+            "uom": "EA",
+            "resource_user_id": null,
+            "equipment_asset_id": null,
+            "material_item_id": 4,
+            "resource_snapshot": {
+              "id": 4,
+              "version": 1,
+              "source_hash": "c28f57807d2603683e32856ef92a6056bfc12b541a7d080d34d4ecd08b89c48e"
+            },
+            "work_order_id": 1,
+            "work_order_reference": {
+              "id": 1,
+              "version": 3,
+              "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+            },
+            "observed_at": "2026-12-04 23:38:09.792155",
+            "evidence_documents": [
+              {
+                "source_system": "PYPMIS_CDE",
+                "binding_id": 4,
+                "binding_revision": 1,
+                "legacy_project_id": 47877674,
+                "document_id": 10,
+                "document_number": "ENG-ea83d70e208f",
+                "document_revision": "A",
+                "document_version": 2,
+                "attachment_id": 10,
+                "attachment_version": 1,
+                "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+              }
+            ],
+            "project_workspace_id": 177375994,
+            "id": 3,
+            "tenant_id": 11,
+            "version": 1,
+            "created_by": 387,
+            "created_at": "2026-12-04 23:38:10.655459",
+            "updated_by": 387,
+            "updated_at": "2026-12-04 23:38:10.655459",
+            "configuration_id": 96,
+            "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+            "source_hash": "e740c676e07851967b9276b9d3c679171efad07219024031d73df95df4d1f75f"
+          }
+        ],
+        "subject": {
+          "location": {
+            "id": 13,
+            "version": 2,
+            "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+          },
+          "asset": {
+            "id": 9,
+            "version": 1,
+            "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+          },
+          "asset_version": {
+            "id": 9,
+            "version": 1,
+            "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+          }
+        }
+      },
+      "work_order_id": 1,
+      "work_order_reference": {
+        "id": 1,
+        "version": 3,
+        "source_hash": "51cf163de62dbd9952c5dbf7af41415935622903314d6c3cdc1784c5b4fe6d29"
+      },
+      "observed_at": "2026-12-04 23:38:14.390225",
+      "evidence_documents": [
+        {
+          "source_system": "PYPMIS_CDE",
+          "binding_id": 4,
+          "binding_revision": 1,
+          "legacy_project_id": 47877674,
+          "document_id": 10,
+          "document_number": "ENG-ea83d70e208f",
+          "document_revision": "A",
+          "document_version": 2,
+          "attachment_id": 10,
+          "attachment_version": 1,
+          "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+        }
+      ],
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 387,
+      "created_at": "2026-12-04 23:38:14.831176",
+      "updated_by": 387,
+      "updated_at": "2026-12-04 23:38:14.831176",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "a92cbfaed10b81a1b1133348f3b04f9f9657ca5551d6c0a2d327a9f5e1d8a876"
+    },
+    "service_return": {
+      "completion_id": 1,
+      "completion_reference": {
+        "id": 1,
+        "version": 1,
+        "source_hash": "a92cbfaed10b81a1b1133348f3b04f9f9657ca5551d6c0a2d327a9f5e1d8a876"
+      },
+      "service_observation": "Independent verification authorizes service return",
+      "work_order_id": 1,
+      "work_order_reference": {
+        "id": 1,
+        "version": 4,
+        "source_hash": "30dba38beb270ab9f89cae8806d97256f55408cb54d914cd3ea730d7b0b10ba4"
+      },
+      "observed_at": "2026-12-04 23:38:16.093370",
+      "evidence_documents": [
+        {
+          "source_system": "PYPMIS_CDE",
+          "binding_id": 4,
+          "binding_revision": 1,
+          "legacy_project_id": 47877674,
+          "document_id": 10,
+          "document_number": "ENG-ea83d70e208f",
+          "document_revision": "A",
+          "document_version": 2,
+          "attachment_id": 10,
+          "attachment_version": 1,
+          "sha256": "3e20b4812a4b881dc0c1bf40c613787576562635144eb27851501bb3cd300592"
+        }
+      ],
+      "project_workspace_id": 177375994,
+      "id": 1,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 388,
+      "created_at": "2026-12-04 23:38:16.392469",
+      "updated_by": 388,
+      "updated_at": "2026-12-04 23:38:16.392469",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "7edea66538982e4db4ce47dd396dca2d1ca308515927b716bd92049d7606315e"
+    },
+    "same_actor_rejected_work": {
+      "code": "WO-O4B-BF13571EFE18-SOD",
+      "description": "Governed maintenance inspection and restoration",
+      "priority": "HIGH",
+      "request_id": null,
+      "due_event_id": null,
+      "failure_event_id": null,
+      "origin_snapshot": {},
+      "responsible_user_id": 387,
+      "planned_start": "2026-12-04 23:37:17.917985",
+      "planned_finish": "2026-12-05 00:38:17.917985",
+      "status": "COMPLETED",
+      "approved_by": 386,
+      "approved_at": "2026-12-04 23:38:18.645981",
+      "started_by": 261,
+      "started_at": "2026-12-04 23:38:18.943092",
+      "completed_by": 261,
+      "completed_at": "2026-12-04 23:38:19.525588",
+      "returned_by": null,
+      "returned_at": null,
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 2,
+      "tenant_id": 11,
+      "version": 4,
+      "created_by": 261,
+      "created_at": "2026-12-04 23:38:18.123642",
+      "updated_by": 261,
+      "updated_at": "2026-12-04 23:38:19.708192",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "08fbbc4d2d62479ea8286f54e89fc8569871253904dadc57edc2c75dbddab58a"
+    },
+    "idempotent_work": {
+      "code": "WO-O4B-BF13571EFE18-IDEMPOTENT",
+      "description": "Governed maintenance inspection and restoration",
+      "priority": "HIGH",
+      "request_id": null,
+      "due_event_id": null,
+      "failure_event_id": null,
+      "origin_snapshot": {},
+      "responsible_user_id": 387,
+      "planned_start": "2026-12-04 23:37:20.269197",
+      "planned_finish": "2026-12-05 00:38:20.269197",
+      "status": "DRAFT",
+      "approved_by": null,
+      "approved_at": null,
+      "started_by": null,
+      "started_at": null,
+      "completed_by": null,
+      "completed_at": null,
+      "returned_by": null,
+      "returned_at": null,
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 3,
+      "tenant_id": 11,
+      "version": 1,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:20.455875",
+      "updated_by": 385,
+      "updated_at": "2026-12-04 23:38:20.455875",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "8fd427586c5f9d92d3b0f307c3cc427e28045c5b783750c5cc2fb5a5bb376f20"
+    },
+    "cancelled_work": {
+      "code": "WO-O4B-BF13571EFE18-CANCEL",
+      "description": "Governed maintenance inspection and restoration",
+      "priority": "HIGH",
+      "request_id": null,
+      "due_event_id": null,
+      "failure_event_id": null,
+      "origin_snapshot": {},
+      "responsible_user_id": 387,
+      "planned_start": "2026-12-04 23:37:26.625244",
+      "planned_finish": "2026-12-05 00:38:26.625244",
+      "status": "CANCELLED",
+      "approved_by": null,
+      "approved_at": null,
+      "started_by": null,
+      "started_at": null,
+      "completed_by": null,
+      "completed_at": null,
+      "returned_by": null,
+      "returned_at": null,
+      "asset_id": 9,
+      "functional_location_id": 13,
+      "subject_snapshot": {
+        "location": {
+          "id": 13,
+          "version": 2,
+          "source_hash": "6a787a4c96931e8c36214713ca906967f5316ad799e12298040cafadbdbe63f8"
+        },
+        "asset": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "f7dbf4b3f462eae68fbeef14b4b1c0090d7e2a1bd7780be9e74a142e3282bbde"
+        },
+        "asset_version": {
+          "id": 9,
+          "version": 1,
+          "source_hash": "0c4bfb1bee43943300fc9b4fd8d1b1e00558eba3c375a302a6ea5813c3ab640b"
+        }
+      },
+      "project_workspace_id": 177375994,
+      "id": 4,
+      "tenant_id": 11,
+      "version": 2,
+      "created_by": 385,
+      "created_at": "2026-12-04 23:38:27.142120",
+      "updated_by": 386,
+      "updated_at": "2026-12-04 23:38:27.692775",
+      "configuration_id": 96,
+      "configuration_hash": "e20aa3595a674cbba2e5c3888a789e7f6f337542748b103b35976b580447c260",
+      "source_hash": "316731ca0228abec26ba4375692d7b5aab8fc21a47f2f3a9d75f85d3887f2266"
+    }
+  },
+  "native_before": {
+    "contracts": "d41d8cd98f00b204e9800998ecf8427e",
+    "purchase_orders": "d41d8cd98f00b204e9800998ecf8427e",
+    "warehouse_receipts": "d41d8cd98f00b204e9800998ecf8427e",
+    "cost_budget_versions": "69e3477f484a781191fa26288b855d79",
+    "cost_commitment_references": "d41d8cd98f00b204e9800998ecf8427e",
+    "cost_actual_entries": "d685786be8a4d935161f0de710c47184",
+    "progress_measurements": "f99389147b30653981c24d261bc7f2bc",
+    "forecast_versions": "8c100abb6554a21e81aca85bfd51a1dc",
+    "forecast_assumptions": "95e8fad7f8b5ae72c8bca8555d506783",
+    "forecast_components": "e8c7475ec1bf76ffa035401e19184696",
+    "awp_work_packages": "905a36e0289be70c4930f02125345c1d",
+    "awp_execution_constraints": "d41d8cd98f00b204e9800998ecf8427e",
+    "awp_readiness_assessments": "62fa510f34ea2fa6504da74372352e5b",
+    "field_consumer_decisions": "d41d8cd98f00b204e9800998ecf8427e",
+    "engineering_deliverables": "b1a0ad1ca3774b74bfdb176990f47cce",
+    "engineering_revisions": "c8d9afe435a44c8929210ccbd02195ee",
+    "engineering_releases": "fde953b0ee190d998585052bed00c29f",
+    "field_production_records": "2b9d2f7c589303853bb1236a6e0b73bc",
+    "field_daily_reports": "7b5de7bcc4c2550ec4e6cd03f12746a5",
+    "field_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "field_site_instructions": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_itps": "337287697af451d54cd80b740020c944",
+    "quality_inspection_records": "20987645bdd35118291a0074ea40163c",
+    "quality_test_records": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_ncrs": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_acceptances": "545ad00411d8b7175d1785d8fa0e04eb",
+    "procurement_material_receipt_lines": "1efdbaa1dd5d8e4bea6bab421da346e9",
+    "procurement_material_acceptances": "64174f7461dd6c34a7a3083639af4892",
+    "procurement_material_allocations": "8764f69115607fa6c0407f6938af5571",
+    "operational_contracts": "d41d8cd98f00b204e9800998ecf8427e",
+    "commercial_commitments": "d41d8cd98f00b204e9800998ecf8427e",
+    "schedule_versions": "4a621a8fb14748cc7580fa5c185183b6",
+    "documents": "403dad2c307de3968484b48a9c53daeb",
+    "document_attachments": "8867bb8280ed6fdbe3e3c80442f506bb",
+    "completion_systemization_plans": "7f87274694ed56d083e4f37f7e580c4d",
+    "completion_systems": "cb0b5f757f7ca2eb36e652316363e544",
+    "completion_subsystems": "45aea9db3155c09982daa26f7ae2ba41",
+    "completion_boundaries": "0148cf9bf619918d3f82bd0975464acc",
+    "completion_mappings": "5974ddc1d48fcab337304a3588ffeea5",
+    "completion_packages": "93d58009a8b6b2f5b876479d269d6f2d",
+    "completion_items": "091a7a92a8cb05fd745e1e39b490524a",
+    "completion_requirements": "014edb1679b21cad2831b685791047fb",
+    "completion_check_sheet_templates": "25d8e98af0520fe8986d9cdd47870066",
+    "completion_check_sheet_executions": "d429239e451ee164d1f3dee08847a35d",
+    "completion_punch_items": "b2bd72b32541ecb57b4c3ebbef671f64",
+    "mechanical_completion_certificates": "5ae1fdc29b14adac3c27ab6bb6db7dc6",
+    "completion_history": "aad9b1d6127908c273a272dcc82e0b47",
+    "precommissioning_packages": "19d412918a9d7a17ed6174681f126e46",
+    "precommissioning_procedures": "1fb070057dad87be72550f5e389e90b3",
+    "precommissioning_executions": "51a3abb968bd76f98c539668cebe554a",
+    "commissioning_packages": "262df74185d7f9dadd9b509e5a47a9f8",
+    "commissioning_procedures": "d1305e707182240274bb9758f41db8f5",
+    "commissioning_executions": "46501fc952e97238325626316ddd02e5",
+    "commissioning_tests": "ec7fd70123b27fa7959b6529756638d5",
+    "commissioning_test_executions": "b8509ec42e8f5455288bf3e0b8379ac2",
+    "commissioning_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "commissioning_deficiencies": "2535b0c2463185b9ccb4523481bb27b4",
+    "ready_for_commissioning_certificates": "f9ebc70b9880d1ae1e665996ef6d5936",
+    "ready_for_startup_certificates": "e0bc597e9babe6ac27b3395a56492d34",
+    "energization_authorizations": "d41d8cd98f00b204e9800998ecf8427e",
+    "energization_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "startup_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "turnover_packages": "73367f31cad643dff4841b2b9323b3ae",
+    "turnover_dossiers": "1521e14b2ea6d07af27859ca78b6c01f",
+    "completion_vendor_document_requirements": "d41d8cd98f00b204e9800998ecf8427e",
+    "turnover_acceptances": "72c68db080a1ed3a15db29c761aae25b",
+    "completion_readiness_assessments": "d41d8cd98f00b204e9800998ecf8427e",
+    "completion_consumer_decisions": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "native_after": {
+    "contracts": "d41d8cd98f00b204e9800998ecf8427e",
+    "purchase_orders": "d41d8cd98f00b204e9800998ecf8427e",
+    "warehouse_receipts": "d41d8cd98f00b204e9800998ecf8427e",
+    "cost_budget_versions": "69e3477f484a781191fa26288b855d79",
+    "cost_commitment_references": "d41d8cd98f00b204e9800998ecf8427e",
+    "cost_actual_entries": "d685786be8a4d935161f0de710c47184",
+    "progress_measurements": "f99389147b30653981c24d261bc7f2bc",
+    "forecast_versions": "8c100abb6554a21e81aca85bfd51a1dc",
+    "forecast_assumptions": "95e8fad7f8b5ae72c8bca8555d506783",
+    "forecast_components": "e8c7475ec1bf76ffa035401e19184696",
+    "awp_work_packages": "905a36e0289be70c4930f02125345c1d",
+    "awp_execution_constraints": "d41d8cd98f00b204e9800998ecf8427e",
+    "awp_readiness_assessments": "62fa510f34ea2fa6504da74372352e5b",
+    "field_consumer_decisions": "d41d8cd98f00b204e9800998ecf8427e",
+    "engineering_deliverables": "b1a0ad1ca3774b74bfdb176990f47cce",
+    "engineering_revisions": "c8d9afe435a44c8929210ccbd02195ee",
+    "engineering_releases": "fde953b0ee190d998585052bed00c29f",
+    "field_production_records": "2b9d2f7c589303853bb1236a6e0b73bc",
+    "field_daily_reports": "7b5de7bcc4c2550ec4e6cd03f12746a5",
+    "field_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "field_site_instructions": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_itps": "337287697af451d54cd80b740020c944",
+    "quality_inspection_records": "20987645bdd35118291a0074ea40163c",
+    "quality_test_records": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_ncrs": "d41d8cd98f00b204e9800998ecf8427e",
+    "quality_acceptances": "545ad00411d8b7175d1785d8fa0e04eb",
+    "procurement_material_receipt_lines": "1efdbaa1dd5d8e4bea6bab421da346e9",
+    "procurement_material_acceptances": "64174f7461dd6c34a7a3083639af4892",
+    "procurement_material_allocations": "8764f69115607fa6c0407f6938af5571",
+    "operational_contracts": "d41d8cd98f00b204e9800998ecf8427e",
+    "commercial_commitments": "d41d8cd98f00b204e9800998ecf8427e",
+    "schedule_versions": "4a621a8fb14748cc7580fa5c185183b6",
+    "documents": "403dad2c307de3968484b48a9c53daeb",
+    "document_attachments": "8867bb8280ed6fdbe3e3c80442f506bb",
+    "completion_systemization_plans": "7f87274694ed56d083e4f37f7e580c4d",
+    "completion_systems": "cb0b5f757f7ca2eb36e652316363e544",
+    "completion_subsystems": "45aea9db3155c09982daa26f7ae2ba41",
+    "completion_boundaries": "0148cf9bf619918d3f82bd0975464acc",
+    "completion_mappings": "5974ddc1d48fcab337304a3588ffeea5",
+    "completion_packages": "93d58009a8b6b2f5b876479d269d6f2d",
+    "completion_items": "091a7a92a8cb05fd745e1e39b490524a",
+    "completion_requirements": "014edb1679b21cad2831b685791047fb",
+    "completion_check_sheet_templates": "25d8e98af0520fe8986d9cdd47870066",
+    "completion_check_sheet_executions": "d429239e451ee164d1f3dee08847a35d",
+    "completion_punch_items": "b2bd72b32541ecb57b4c3ebbef671f64",
+    "mechanical_completion_certificates": "5ae1fdc29b14adac3c27ab6bb6db7dc6",
+    "completion_history": "aad9b1d6127908c273a272dcc82e0b47",
+    "precommissioning_packages": "19d412918a9d7a17ed6174681f126e46",
+    "precommissioning_procedures": "1fb070057dad87be72550f5e389e90b3",
+    "precommissioning_executions": "51a3abb968bd76f98c539668cebe554a",
+    "commissioning_packages": "262df74185d7f9dadd9b509e5a47a9f8",
+    "commissioning_procedures": "d1305e707182240274bb9758f41db8f5",
+    "commissioning_executions": "46501fc952e97238325626316ddd02e5",
+    "commissioning_tests": "ec7fd70123b27fa7959b6529756638d5",
+    "commissioning_test_executions": "b8509ec42e8f5455288bf3e0b8379ac2",
+    "commissioning_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "commissioning_deficiencies": "2535b0c2463185b9ccb4523481bb27b4",
+    "ready_for_commissioning_certificates": "f9ebc70b9880d1ae1e665996ef6d5936",
+    "ready_for_startup_certificates": "e0bc597e9babe6ac27b3395a56492d34",
+    "energization_authorizations": "d41d8cd98f00b204e9800998ecf8427e",
+    "energization_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "startup_events": "d41d8cd98f00b204e9800998ecf8427e",
+    "turnover_packages": "73367f31cad643dff4841b2b9323b3ae",
+    "turnover_dossiers": "1521e14b2ea6d07af27859ca78b6c01f",
+    "completion_vendor_document_requirements": "d41d8cd98f00b204e9800998ecf8427e",
+    "turnover_acceptances": "72c68db080a1ed3a15db29c761aae25b",
+    "completion_readiness_assessments": "d41d8cd98f00b204e9800998ecf8427e",
+    "completion_consumer_decisions": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "native_unchanged": true,
+  "asset_before": {
+    "asset_functional_locations": "409dcf14a7be564a1fb96e8783bf1128",
+    "asset_functional_location_versions": "0400d42c4f9b53119586cafda4d3b98b",
+    "asset_classes": "8e6fd03a7679ccedecb42345d5654f41",
+    "asset_class_attribute_definitions": "e8f8d65ba85d886387dea3cf3f3ba994",
+    "asset_candidates": "cd11a5b72ebd573f5cb169b489dcbc15",
+    "asset_equipment": "4c8e5394a23257d4b8c043a80048df85",
+    "asset_versions": "def15374eed5946d514ca646bbbfb55b",
+    "asset_source_mappings": "48a4dde56e30a326c12643b2818a4583",
+    "asset_technical_data": "79a46e36edb877fe44f5c1e7f8b8ae57",
+    "asset_attribute_values": "6fe5d74ebcfc077acb9fe4c89c50ae97",
+    "asset_data_conflicts": "9a455568ad2700d58f4daaea1e88a95d",
+    "asset_criticality_assessments": "6ca9598574197d27b5100cc6a648bd60",
+    "asset_warranties": "dda64965fd83a999a0c6c4fe98a59b98",
+    "asset_document_requirements": "cda24172fcbeb3df25b747835d631ef4",
+    "asset_document_mappings": "c0f508ed6448a9feced9b1bfee777ed8",
+    "asset_spare_part_requirements": "72caf560a939cb65f2ffdd75b63dac92",
+    "asset_spare_mappings": "5c92e59daa22df333e1bee477baad59b",
+    "asset_boms": "cd925a8ad3ba9def4e99d5780fbc35df",
+    "asset_maintenance_strategies": "7ca6047bcdf4241c7cbc72e5d7d04c36",
+    "asset_maintenance_task_templates": "f786e668091269799b27906d063f35cb",
+    "asset_maintenance_plan_templates": "b1a91d51c38f9ef7f9f659d72624338b",
+    "asset_meter_definitions": "d41d8cd98f00b204e9800998ecf8427e",
+    "asset_training_requirements": "9f52b5ae377c5e599d6bf265d626f773",
+    "asset_training_evidence": "c648ae25a97ff6f472335a42654683b5",
+    "asset_operating_procedure_requirements": "df1cdde221fff4a8f21c54884a8a4b00",
+    "asset_staffing_gaps": "d41d8cd98f00b204e9800998ecf8427e",
+    "asset_readiness_assessments": "9a22afe42270e26a6f475f064c439f18",
+    "operations_readiness_assessments": "73e04f202e27c5e4b8ecd5c6e2c7bcf2",
+    "cmms_handover_readiness_assessments": "84ceab87ea77a0b5d703aaccbbc725e9",
+    "operations_acceptance_preparations": "1d845d0bf135b24ff5f486a289cb13d7",
+    "operations_acceptances": "8941d68e87803722cbc25da258fbe098",
+    "cmms_handover_validations": "380db9165529bf1dceae7d259e6d92cf",
+    "cmms_export_artifacts": "ab40bde478f25746d3a1c9f7772e9e83",
+    "cmms_activation_decisions": "40723492a2d5df35724637ab827c14ae",
+    "cmms_integration_profiles": "82299eeaba247944c166647b38223cd7",
+    "cmms_field_mappings": "aaf868ac613806e90ad2d01fc51c8e44",
+    "cmms_handover_packages": "dd0e0a9946890965cbc0c4eafc1687ed",
+    "asset_history": "ee21668c4c7d27a24f93db0455d39caa"
+  },
+  "asset_after": {
+    "asset_functional_locations": "409dcf14a7be564a1fb96e8783bf1128",
+    "asset_functional_location_versions": "0400d42c4f9b53119586cafda4d3b98b",
+    "asset_classes": "8e6fd03a7679ccedecb42345d5654f41",
+    "asset_class_attribute_definitions": "e8f8d65ba85d886387dea3cf3f3ba994",
+    "asset_candidates": "cd11a5b72ebd573f5cb169b489dcbc15",
+    "asset_equipment": "4c8e5394a23257d4b8c043a80048df85",
+    "asset_versions": "def15374eed5946d514ca646bbbfb55b",
+    "asset_source_mappings": "48a4dde56e30a326c12643b2818a4583",
+    "asset_technical_data": "79a46e36edb877fe44f5c1e7f8b8ae57",
+    "asset_attribute_values": "6fe5d74ebcfc077acb9fe4c89c50ae97",
+    "asset_data_conflicts": "9a455568ad2700d58f4daaea1e88a95d",
+    "asset_criticality_assessments": "6ca9598574197d27b5100cc6a648bd60",
+    "asset_warranties": "dda64965fd83a999a0c6c4fe98a59b98",
+    "asset_document_requirements": "cda24172fcbeb3df25b747835d631ef4",
+    "asset_document_mappings": "c0f508ed6448a9feced9b1bfee777ed8",
+    "asset_spare_part_requirements": "72caf560a939cb65f2ffdd75b63dac92",
+    "asset_spare_mappings": "5c92e59daa22df333e1bee477baad59b",
+    "asset_boms": "cd925a8ad3ba9def4e99d5780fbc35df",
+    "asset_maintenance_strategies": "7ca6047bcdf4241c7cbc72e5d7d04c36",
+    "asset_maintenance_task_templates": "f786e668091269799b27906d063f35cb",
+    "asset_maintenance_plan_templates": "b1a91d51c38f9ef7f9f659d72624338b",
+    "asset_meter_definitions": "d41d8cd98f00b204e9800998ecf8427e",
+    "asset_training_requirements": "9f52b5ae377c5e599d6bf265d626f773",
+    "asset_training_evidence": "c648ae25a97ff6f472335a42654683b5",
+    "asset_operating_procedure_requirements": "df1cdde221fff4a8f21c54884a8a4b00",
+    "asset_staffing_gaps": "d41d8cd98f00b204e9800998ecf8427e",
+    "asset_readiness_assessments": "9a22afe42270e26a6f475f064c439f18",
+    "operations_readiness_assessments": "73e04f202e27c5e4b8ecd5c6e2c7bcf2",
+    "cmms_handover_readiness_assessments": "84ceab87ea77a0b5d703aaccbbc725e9",
+    "operations_acceptance_preparations": "1d845d0bf135b24ff5f486a289cb13d7",
+    "operations_acceptances": "8941d68e87803722cbc25da258fbe098",
+    "cmms_handover_validations": "380db9165529bf1dceae7d259e6d92cf",
+    "cmms_export_artifacts": "ab40bde478f25746d3a1c9f7772e9e83",
+    "cmms_activation_decisions": "40723492a2d5df35724637ab827c14ae",
+    "cmms_integration_profiles": "82299eeaba247944c166647b38223cd7",
+    "cmms_field_mappings": "aaf868ac613806e90ad2d01fc51c8e44",
+    "cmms_handover_packages": "dd0e0a9946890965cbc0c4eafc1687ed",
+    "asset_history": "ee21668c4c7d27a24f93db0455d39caa"
+  },
+  "asset_unchanged": true
+}

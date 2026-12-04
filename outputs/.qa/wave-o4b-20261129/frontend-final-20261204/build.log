@@ -1,0 +1,23 @@
+vite v8.0.12 building client environment for production...
+[2K
+transforming...âœ“ 2634 modules transformed.
+rendering chunks...
+computing gzip size...
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/index.html                               1.00 kB â”‚ gzip:   0.44 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/web-ifc-DaBphSR1.wasm         1,303.94 kB â”‚ gzip: 483.17 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/index-D5BPO6jV.css              365.29 kB â”‚ gzip:  62.08 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/rolldown-runtime-S-ySWqyJ.js      0.69 kB â”‚ gzip:   0.42 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/vendor-icons-CsPc1CfB.js         30.62 kB â”‚ gzip:   9.79 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/vendor-react-tDpHMTze.js        217.02 kB â”‚ gzip:  69.06 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/vendor-charts-sXYB2eBj.js       351.49 kB â”‚ gzip: 102.82 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/bim-three-yYmNTDrP.js           539.08 kB â”‚ gzip: 135.21 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/index-CbZd2fWK.js             2,144.03 kB â”‚ gzip: 480.09 kB
+../outputs/.qa/wave-o4b-20261129/frontend-final-20261204/dist/assets/bim-ifc-engine-Ahg7jM4H.js    3,539.85 kB â”‚ gzip: 391.53 kB
+
+âœ“ built in 5.24s
+
+(!) outDir C:\Users\Ricardo\Documents\GitHub\pypmis-ia-sas\outputs\.qa\wave-o4b-20261129\frontend-final-20261204\dist is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] Warning:[0m src/components/BimIfcModelViewer.tsx is dynamically imported by src/App.tsx but also statically imported by src/features/scope-foundation/ModelWorkspace.tsx, src/features/scope-foundation/PlanItemsWorkspace.tsx, dynamic import will not move module into another chunk.
+

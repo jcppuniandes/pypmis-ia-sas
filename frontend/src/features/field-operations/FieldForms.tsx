@@ -325,15 +325,18 @@ export function FieldCommandForm({
   environment,
   busy,
   submit,
+  initialValues,
 }: {
   label: string;
   spec: FormSpec;
   environment: Environment;
   busy: boolean;
   submit: (body: Row) => Promise<Row | null>;
+  initialValues?: Record<string, Value>;
 }) {
   const fields = spec.fields ?? [];
-  const initial = () => Object.fromEntries(fields.map((field) => [field.key, field.initial ?? ""]));
+  const initial = () =>
+    Object.fromEntries(fields.map((field) => [field.key, initialValues?.[field.key] ?? field.initial ?? ""]));
   const [values, setValues] = useState<Record<string, Value>>(initial);
   const [reason, setReason] = useState("");
   const [error, setError] = useState("");

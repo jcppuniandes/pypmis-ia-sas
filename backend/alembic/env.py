@@ -6,6 +6,7 @@ from sqlalchemy import engine_from_config, pool
 from app.core.config import get_settings
 from app.database.session import Base
 from app.domain import models  # noqa: F401
+from app.modules.asset_information import migration_schema as asset_information_migration_schema  # noqa: F401
 from app.modules.awp import models as awp_models  # noqa: F401
 from app.modules.basic_data import models as basic_data_models  # noqa: F401
 from app.modules.business_analysis import models as business_analysis_models  # noqa: F401
@@ -29,6 +30,7 @@ from app.modules.forecast_foundation import reporting_models as forecast_reporti
 from app.modules.funds_manager import models as funds_manager_models  # noqa: F401
 from app.modules.idea_demand import models as idea_demand_models  # noqa: F401
 from app.modules.investment_decision import models as investment_decision_models  # noqa: F401
+from app.modules.maintenance_management import migration_schema as maintenance_management_migration_schema  # noqa: F401
 from app.modules.operational_context import models as operational_context_models  # noqa: F401
 from app.modules.owner_capability import models as owner_capability_models  # noqa: F401
 from app.modules.permit_readiness import models as permit_readiness_models  # noqa: F401
@@ -58,6 +60,7 @@ from app.modules.schedule_foundation import models as schedule_foundation_models
 from app.modules.scope_foundation import models as scope_foundation_models  # noqa: F401
 from app.modules.strategic_benefits import models as strategic_benefits_models  # noqa: F401
 from app.modules.strategic_gate import models as strategic_gate_models  # noqa: F401
+from app.modules.systems_completion import migration_schema as systems_completion_migration_schema  # noqa: F401
 from app.modules.workspace_context import models as workspace_context_models  # noqa: F401
 
 config = context.config

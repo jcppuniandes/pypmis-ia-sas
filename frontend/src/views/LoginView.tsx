@@ -9,6 +9,7 @@ export default function LoginView() {
   const { login: setAuth } = useAuthStore();
   const [email, setEmail] = useState("admin");
   const [password, setPassword] = useState("1234");
+  const [tenant, setTenant] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -17,7 +18,10 @@ export default function LoginView() {
     setError(null);
     setLoading(true);
     try {
-      const result = await login(email, password);
+      const tenantId = tenant.trim() ? Number(tenant) : undefined;
+      if (tenantId !== undefined && (!Number.isSafeInteger(tenantId) || tenantId < 1))
+        throw new Error("Tenant ID debe ser un entero positivo.");
+      const result = await login(email, password, tenantId);
       setAuth(result.access_token, result.user);
       navigate("/app");
     } catch (err) {
@@ -42,6 +46,17 @@ export default function LoginView() {
               {error}
             </div>
           )}
+          <div className="fieldStack">
+            <label htmlFor="tenant">Tenant ID (opcional)</label>
+            <input
+              id="tenant"
+              type="number"
+              min="1"
+              step="1"
+              value={tenant}
+              onChange={(e) => setTenant(e.target.value)}
+            />
+          </div>
           <div className="fieldStack">
             <label htmlFor="email">User</label>
             <input id="email" type="text" value={email} onChange={(e) => setEmail(e.target.value)} required />
