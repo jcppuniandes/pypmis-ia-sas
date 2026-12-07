@@ -56,6 +56,33 @@ afterEach(() => {
 });
 
 describe("O4B governed maintenance workspace", () => {
+  it("lets the operator reach immutable history beyond the first bounded page", async () => {
+    const fetcher = mockApi();
+    fetcher.mockImplementation(async (input: unknown) => {
+      const url = String(input);
+      if (url.endsWith("/configuration")) return send({ allowed_actions: ["read"], profile: { code: "O4A" } });
+      if (url.endsWith("/targets")) return send(targets);
+      if (url.includes("/history?") && url.includes("after_id=50"))
+        return send({
+          items: [{ id: 51, entity_type: "WorkOrder", entity_id: 7, event_type: "work.return-service" }],
+          next_after_id: null,
+        });
+      if (url.includes("/history?"))
+        return send({
+          items: [{ id: 1, entity_type: "WorkOrder", entity_id: 7, event_type: "work.prepared" }],
+          next_after_id: 50,
+        });
+      return send({ items: [] });
+    });
+    render(<MaintenanceManagementWorkspace token="token" workspaceId={27} initialTab="Historial" />);
+    await screen.findByText("work.prepared");
+    fireEvent.click(screen.getByRole("button", { name: "Página siguiente del historial" }));
+    await screen.findByText("work.return-service");
+    expect(fetcher.mock.calls.some(([url]) => String(url).includes("after_id=50"))).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: "Primera página del historial" }));
+    await screen.findByText("work.prepared");
+  });
+
   it("exposes requests work orders preventive readings failures execution history and bounded signals", () => {
     expect(maintenanceTabs).toEqual([
       "Resumen",

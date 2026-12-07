@@ -79,13 +79,18 @@ function TargetField({
   disabled: boolean;
 }) {
   const path = field.target ? localTargets[field.target] : undefined;
+  const [userCursor, setUserCursor] = useState("");
+  const [priorUsers, setPriorUsers] = useState<Row[]>([]);
+  const pagingUsers = field.target === "users" && Boolean(userCursor);
   const references = useRead(
     environment.token,
     environment.base,
-    path ? query(path, { limit: 200 }) : null,
+    path ? query(path, { limit: 200 }) : pagingUsers ? query("/targets", { after_user_id: userCursor }) : null,
     environment.revision
   );
-  const options = path ? rows(references.data) : targetOptions(field.target ?? "", environment.targets);
+  const targetData = pagingUsers ? references.data : environment.targets;
+  const options = path ? rows(references.data) : [...priorUsers, ...targetOptions(field.target ?? "", targetData)];
+  const nextUser = text(targetData?.next_user_id);
   return (
     <div className="maintenanceReference">
       <Select
@@ -97,6 +102,18 @@ function TargetField({
         options={options.map((row) => ({ ...row, title: optionLabel(row) }))}
       />
       <ReadState {...references} retry={environment.reload} />
+      {field.target === "users" && positiveId(nextUser) && nextUser !== userCursor ? (
+        <button
+          type="button"
+          disabled={disabled || references.loading}
+          onClick={() => {
+            setPriorUsers(options);
+            setUserCursor(nextUser);
+          }}
+        >
+          Más usuarios: {field.label}
+        </button>
+      ) : null}
     </div>
   );
 }
@@ -428,7 +445,14 @@ function EntityPanel({ entity, scope }: { entity: MaintenanceEntity; scope: Envi
 }
 
 function QueryPanel({ tab, scope }: { tab: string; scope: Environment }) {
-  const result = useRead(scope.token, scope.base, queryPaths[tab] ?? "/dashboard", scope.revision);
+  const [after, setAfter] = useState("");
+  const path = queryPaths[tab] ?? "/dashboard";
+  const result = useRead(
+    scope.token,
+    scope.base,
+    tab === "Historial" ? query(path, { limit: 50, after_id: after }) : path,
+    scope.revision
+  );
   const data = result.data;
   const facts: [string, unknown][] = data
     ? Object.entries(isRow(data.counts) ? data.counts : data)
@@ -465,6 +489,20 @@ function QueryPanel({ tab, scope }: { tab: string; scope: Environment }) {
                     ]
               }
             />
+          ) : null}
+          {tab === "Historial" ? (
+            <div className="maintenanceActions" aria-label="Paginación del historial">
+              {after ? (
+                <button type="button" onClick={() => setAfter("")} disabled={result.loading}>
+                  Primera página del historial
+                </button>
+              ) : null}
+              {positiveId(data.next_after_id) ? (
+                <button type="button" onClick={() => setAfter(text(data.next_after_id))} disabled={result.loading}>
+                  Página siguiente del historial
+                </button>
+              ) : null}
+            </div>
           ) : null}
           {tab === "Cumplimiento PM" ? (
             <p>

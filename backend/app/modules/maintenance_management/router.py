@@ -33,8 +33,9 @@ def dashboard(workspace_id: int, service=Depends(owner())):
 
 
 @router.get(ROOT + "/targets")
-def targets(workspace_id: int, limit: int = Query(100, ge=1, le=200), service=Depends(owner())):
-    return service.targets(workspace_id, limit)
+def targets(workspace_id: int, limit: int = Query(100, ge=1, le=200),
+            after_user_id: int = Query(0, ge=0), service=Depends(owner())):
+    return service.targets(workspace_id, limit, after_user_id)
 
 
 @router.get(ROOT + "/backlog")

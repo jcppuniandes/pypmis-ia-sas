@@ -94,3 +94,5 @@ outputs/.qa/wave-o3a-*/
 outputs/.qa/wave-o3b-*/
 outputs/.qa/wave-o3c-*/
 outputs/.qa/wave-o4a-*/
+# Isolated maintenance closeout: fixture credentials, snapshots and private HTTP evidence.
+outputs/.qa/wave-o4b-close-*/

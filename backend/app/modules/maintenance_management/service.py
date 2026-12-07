@@ -299,7 +299,7 @@ class MaintenanceManagementService(BaseAssetService):
             "automatic_native_writes": False,
         }
 
-    def targets(self, workspace, limit=100):
+    def targets(self, workspace, limit=100, after_user_id=0):
         self._read_project(workspace)
         models = {
             "assets": AssetEquipment,
@@ -315,15 +315,12 @@ class MaintenanceManagementService(BaseAssetService):
             ]
             for name, model in models.items()
         }
-        data["users"] = [
-            {"id": row.id, "full_name": row.full_name}
-            for row in self.db.scalars(
-                select(UserAccount)
-                .where(UserAccount.tenant_id == self.tenant_id, UserAccount.status == "active")
-                .order_by(UserAccount.id)
-                .limit(limit)
-            )
-        ]
+        users = self.db.scalars(
+            select(UserAccount).where(UserAccount.tenant_id == self.tenant_id, UserAccount.status == "active",
+                                      UserAccount.id > after_user_id).order_by(UserAccount.id).limit(limit + 1)
+        ).all()
+        data["users"] = [{"id": row.id, "full_name": row.full_name} for row in users[:limit]]
+        data["next_user_id"] = users[limit - 1].id if len(users) > limit else None
         data["documents"] = self.document_targets(workspace, limit, 0)
         return data
 
