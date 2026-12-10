@@ -2545,11 +2545,25 @@ td span {
   line-height: 1.55;
 }
 
+.workspaceViewport {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+}
+
+.workspaceViewport > header,
+.workspaceViewport > .tenantCommandBar {
+  flex: none;
+}
+
 .projectWorkspace {
-  align-items: start;
+  align-items: stretch;
   display: grid;
+  flex: 1 1 0;
   gap: 16px;
   grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
   margin: 0 auto 18px;
   max-width: 1480px;
   order: 2;
@@ -2562,6 +2576,7 @@ td span {
 
 .projectWorkspaceRailDock {
   align-self: stretch;
+  min-height: 0;
   min-width: 0;
   position: relative;
 }
@@ -2574,8 +2589,10 @@ td span {
 }
 
 .projectWorkspaceRail {
+  align-content: start;
   display: grid;
   gap: 14px;
+  height: 100%;
   min-width: 0;
 }
 
@@ -2641,9 +2658,17 @@ td span {
   min-height: 0;
 }
 
+.projectWorkspaceRail,
 .projectDashboardArea {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.projectDashboardArea {
+  align-content: start;
   display: grid;
   gap: 14px;
+  min-height: 0;
   min-width: 0;
 }
 
@@ -7545,17 +7570,21 @@ td span {
 
   .projectWorkspace.moduleRailCollapsed {
     grid-template-columns: 1fr;
+    grid-template-rows: 36px minmax(0, 1fr);
+  }
+
+  .projectWorkspace {
+    grid-template-rows: minmax(0, 0.36fr) minmax(0, 0.64fr);
   }
 
   .projectWorkspace.moduleRailCollapsed .projectWorkspaceRailDock {
-    min-height: 42px;
+    min-height: 0;
   }
 
   .projectWorkspaceRailToggleDock {
-    height: auto;
-    position: fixed;
-    right: 18px;
-    top: 142px;
+    position: absolute;
+    right: 0;
+    top: 0;
     z-index: 40;
   }
 

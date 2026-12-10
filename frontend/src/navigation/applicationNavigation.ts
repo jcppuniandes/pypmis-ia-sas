@@ -2,7 +2,7 @@ import { buildStrategicMacroprocess } from "../features/enterprise-strategy/navi
 import type { StrategicControlClassification } from "../features/enterprise-strategy/navigation/strategicControlClassification";
 
 export const SCOPE_MANAGER_MODULE_LABEL = "Scope Manager";
-export const BIM_MANAGER_SUBMODULE_LABEL = "BIM Manager";
+export const BIM_MANAGER_SUBMODULE_LABEL = "3D Model";
 
 export type ControlFlowView =
   | "dashboard"

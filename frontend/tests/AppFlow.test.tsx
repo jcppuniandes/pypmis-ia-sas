@@ -668,7 +668,7 @@ describe("served project control flow", () => {
           items: [
             {
               key: "bim_quantity_takeoff",
-              label: "BIM Manager",
+              label: "3D Model",
               status: "review_required",
               owner_role: "BIM / Workface Planner",
               evidence: "1 run(s); 2 line(s); 1 mapped; 1 need mapping.",
@@ -1385,10 +1385,10 @@ describe("served project control flow", () => {
     const scopeManagerModule = within(validationNav).getByRole("button", { name: /scope manager/i });
     expect(scopeManagerModule).toHaveAccessibleName("Scope Manager");
     expect(scopeManagerModule).toHaveAttribute("aria-expanded", "false");
-    expect(within(validationNav).queryByRole("button", { name: /bim manager/i })).not.toBeInTheDocument();
+    expect(within(validationNav).queryByRole("button", { name: /3d model/i })).not.toBeInTheDocument();
     fireEvent.click(scopeManagerModule);
     expect(scopeManagerModule).toHaveAttribute("aria-expanded", "true");
-    expect(within(validationNav).getByRole("button", { name: /bim manager/i })).toBeInTheDocument();
+    expect(within(validationNav).getByRole("button", { name: /3d model/i })).toBeInTheDocument();
     [
       "Project Manager",
       "Scope Manager",
@@ -1514,8 +1514,8 @@ describe("served project control flow", () => {
     expect(within(projectCreator).getByRole("button", { name: /delete project/i })).toBeInTheDocument();
 
     fireEvent.click(within(validationNav).getByRole("button", { name: /scope manager/i }));
-    fireEvent.click(within(validationNav).getByRole("button", { name: /bim manager/i }));
-    expect(await screen.findByRole("region", { name: /bim manager module/i })).toBeInTheDocument();
+    fireEvent.click(within(validationNav).getByRole("button", { name: /3d model/i }));
+    expect(await screen.findByRole("region", { name: /3d model module/i })).toBeInTheDocument();
   }, 420_000);
 
   it("opens the blocking cost and currency gate from the next controlled action", async () => {
@@ -2191,7 +2191,7 @@ describe("served project control flow", () => {
     expect(activitySheetWbsRows).toHaveBeenCalledWith("tok", 1, 11);
   });
 
-  it("keeps BIM and Excel quantity takeoff in BIM Manager instead of Project Setup", async () => {
+  it("keeps BIM and Excel quantity takeoff in 3D Model instead of Project Setup", async () => {
     const user = userEvent.setup();
 
     render(
@@ -2207,10 +2207,10 @@ describe("served project control flow", () => {
     expect(screen.queryByLabelText(/load bim\/ifc or excel quantities/i)).not.toBeInTheDocument();
 
     await user.click(screen.getByRole("button", { name: /scope manager/i }));
-    await user.click(screen.getByRole("button", { name: /bim manager/i }));
+    await user.click(screen.getByRole("button", { name: /3d model/i }));
 
     const quantityPanel = await screen.findByRole("region", {
-      name: /bim manager module/i,
+      name: /3d model module/i,
     });
     const quantityRibbonMenus = await within(quantityPanel).findByRole(
       "navigation",
@@ -2231,7 +2231,7 @@ describe("served project control flow", () => {
     expect(quantityTakeoffLines).toHaveBeenCalledWith("tok", 1, 61);
   });
 
-  it("opens BIM Manager with AWP validation and 3D viewer", async () => {
+  it("opens 3D Model with AWP validation and 3D viewer", async () => {
     const user = userEvent.setup();
 
     render(
@@ -2242,10 +2242,10 @@ describe("served project control flow", () => {
 
     await screen.findByRole("heading", { name: /piloto vial awp/i });
     await user.click(screen.getByRole("button", { name: /scope manager/i }));
-    await user.click(screen.getByRole("button", { name: /bim manager/i }));
+    await user.click(screen.getByRole("button", { name: /3d model/i }));
 
-    const module = await screen.findByRole("region", { name: /bim manager module/i });
-    expect(within(module).getAllByRole("heading", { name: /bim manager/i }).length).toBeGreaterThan(0);
+    const module = await screen.findByRole("region", { name: /3d model module/i });
+    expect(within(module).getAllByRole("heading", { name: /3d model/i }).length).toBeGreaterThan(0);
     const ribbonMenus = await within(module).findByRole(
       "navigation",
       { name: /menus superiores ifc/i },
@@ -2298,9 +2298,9 @@ describe("served project control flow", () => {
 
     await screen.findByRole("heading", { name: /piloto vial awp/i });
     await user.click(screen.getByRole("button", { name: /scope manager/i }));
-    await user.click(screen.getByRole("button", { name: /bim manager/i }));
+    await user.click(screen.getByRole("button", { name: /3d model/i }));
 
-    const module = await screen.findByRole("region", { name: /bim manager module/i });
+    const module = await screen.findByRole("region", { name: /3d model module/i });
     const ribbonMenus = await within(module).findByRole(
       "navigation",
       { name: /menus superiores ifc/i },
@@ -2348,9 +2348,9 @@ describe("served project control flow", () => {
 
     await screen.findByRole("heading", { name: /piloto vial awp/i });
     await user.click(screen.getByRole("button", { name: /scope manager/i }));
-    await user.click(screen.getByRole("button", { name: /bim manager/i }));
+    await user.click(screen.getByRole("button", { name: /3d model/i }));
 
-    const module = await screen.findByRole("region", { name: /bim manager module/i });
+    const module = await screen.findByRole("region", { name: /3d model module/i });
     const ribbonMenus = await within(module).findByRole(
       "navigation",
       { name: /menus superiores ifc/i },
@@ -2384,9 +2384,9 @@ describe("served project control flow", () => {
 
     await screen.findByRole("heading", { name: /piloto vial awp/i });
     await user.click(screen.getByRole("button", { name: /scope manager/i }));
-    await user.click(screen.getByRole("button", { name: /bim manager/i }));
+    await user.click(screen.getByRole("button", { name: /3d model/i }));
 
-    const module = await screen.findByRole("region", { name: /bim manager module/i });
+    const module = await screen.findByRole("region", { name: /3d model module/i });
     const ribbonMenus = await within(module).findByRole(
       "navigation",
       { name: /menus superiores ifc/i },

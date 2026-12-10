@@ -211,7 +211,7 @@ export default function BimBudgetPanel({
         <article className={summary.missingAssignmentCount ? "risk" : ""}>
           <span>Sin partida/APU</span>
           <strong>{summary.missingAssignmentCount}</strong>
-          <small>Se completan desde BIM Manager</small>
+          <small>Se completan desde 3D Model</small>
         </article>
         <article className={summary.duplicateLineCount || summary.unitConflictCount ? "risk" : ""}>
           <span>Control de calidad</span>
@@ -383,10 +383,10 @@ export default function BimBudgetPanel({
           <span>
             {summary.rows.length
               ? "Limpia el filtro para ver las partidas consolidadas."
-              : "Asigna una partida APU y precio unitario desde BIM Manager para construir el presupuesto."}
+              : "Asigna una partida APU y precio unitario desde 3D Model para construir el presupuesto."}
           </span>
           <button className="workflowAction" onClick={onOpenQuantities} type="button">
-            Abrir BIM Manager
+            Abrir 3D Model
           </button>
         </div>
       )}

@@ -3766,7 +3766,7 @@ function AppShell() {
     guidedFlow && visibleControlView === "dashboard" ? guidedFlow.next_action.target_view : visibleControlView;
 
   return (
-    <main>
+    <main className="workspaceViewport">
       {guidedFlow && (
         <header className="appBrandBar" aria-label="Application brand">
           <ProductLogo compact />
@@ -3870,7 +3870,13 @@ function AppShell() {
               {moduleNavigationCollapsed ? <ChevronRight size={18} /> : <ChevronLeft size={18} />}
             </button>
           </div>
-          <aside className="projectWorkspaceRail" hidden={moduleNavigationCollapsed} id="project-module-navigation">
+          <aside
+            aria-label="Navegación de módulos"
+            className="projectWorkspaceRail"
+            hidden={moduleNavigationCollapsed}
+            id="project-module-navigation"
+            tabIndex={0}
+          >
             {guidedFlow ? (
               <>
                 <WorkspaceNavigation
@@ -4150,7 +4156,7 @@ function AppShell() {
           </aside>
         </div>
 
-        <section className="projectDashboardArea" aria-label="Control dashboard">
+        <section className="projectDashboardArea" aria-label="Control dashboard" tabIndex={0}>
           {showOverviewChrome && (
             <section className="controlSummary">
               <div>
