@@ -32,11 +32,11 @@ export function CalendarCompliance({ scope }: { scope: Scope }) {
         </label>
         <label>
           Fin del período
-          <input type="datetime-local" name="end" required />
+          <input type="datetime-local" name="end" step="any" required />
         </label>
         <label>
           Fecha de corte
-          <input type="datetime-local" name="cutoff" required />
+          <input type="datetime-local" name="cutoff" step="any" required />
         </label>
         <button>Consultar al corte</button>
       </form>

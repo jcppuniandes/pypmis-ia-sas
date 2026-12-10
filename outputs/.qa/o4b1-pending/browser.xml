@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="77.36398299999999">
+<testsuite name="maintenance-meter-exchange.spec.ts" timestamp="2026-12-10T21:13:50.427Z" hostname="chromium" tests="1" failures="0" skipped="0" time="67.527" errors="0">
+<testcase name="O4B.1: sustituir instrumento físico, conservar acumulado y conciliar exigibles" classname="maintenance-meter-exchange.spec.ts" time="67.527">
+</testcase>
+</testsuite>
+</testsuites>

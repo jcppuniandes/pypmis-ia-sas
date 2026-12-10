@@ -9,6 +9,8 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[2]
 qa=root/"outputs/.qa/o4b1-revision-1210"
 audit="--audit" in sys.argv
+pending="--pending" in sys.argv
+if pending:qa=root/"outputs/.qa/o4b1-pending"
 if audit:qa=root/"outputs/.qa/auditoria-operativa-1210"
 qa.mkdir(parents=True,exist_ok=True)
 node=shutil.which("node")
@@ -41,6 +43,7 @@ try:
             time.sleep(.3)
         else:raise RuntimeError("Servidor aislado no disponible")
     spec="e2e/operational-navigation-audit.spec.ts" if audit else "e2e/maintenance-recurrence-revalidation.spec.ts"
+    if pending:spec="e2e/maintenance-meter-exchange.spec.ts"
     subprocess.run([node,"node_modules/@playwright/test/cli.js","test",spec,
                     "--project=chromium","--workers=1","--reporter=line,junit","--output",str(qa/"browser-artifacts")],
                    cwd=root/"frontend",env=env,check=True)

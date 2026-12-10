@@ -1,0 +1,124 @@
+.systemsCompletion,
+.systemsCompletion > *,
+.systemsCompletion .progressPanel,
+.completionForm,
+.completionGroup,
+.completionGroupRow {
+  min-width: 0;
+}
+.completionTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.completionViewSelect {
+  display: none;
+}
+.completionBoundary {
+  margin: 14px 0;
+  padding: 12px;
+  background: #eff6fa;
+  border-inline-start: 3px solid #245f78;
+  color: #183c50;
+}
+.completionGroup {
+  border: 1px solid #cbdce5;
+  border-radius: 8px;
+  padding: 14px;
+  margin: 12px 0;
+}
+.completionGroup legend {
+  font-weight: 650;
+}
+.completionGroupRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #dce7ee;
+}
+.completionGroupRow:last-child {
+  border-bottom: 0;
+}
+.completionGroupRow > h4,
+.completionGroupRow > p,
+.completionWide {
+  grid-column: 1/-1;
+}
+.completionActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.completionDetail {
+  border-top: 1px solid #d5e3ea;
+  margin-top: 16px;
+  padding-top: 16px;
+}
+.completionFilters {
+  margin: 10px 0 16px;
+}
+.systemsCompletion input,
+.systemsCompletion select,
+.systemsCompletion button {
+  min-height: 42px;
+  max-width: 100%;
+}
+.systemsCompletion fieldset[disabled] {
+  opacity: 0.75;
+}
+.systemsCompletion pre {
+  max-height: 32rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.systemsCompletion .progressFacts dd,
+.systemsCompletion p,
+.systemsCompletion h3,
+.systemsCompletion td {
+  overflow-wrap: anywhere;
+}
+.completionProfileSection {
+  margin: 12px 0;
+  padding: 10px;
+  border: 1px solid #d5e3ea;
+  border-radius: 6px;
+}
+.completionProfileSection > summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 8px;
+}
+.completionProfileGroup {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  padding: 10px 0;
+}
+.completionProfileArray {
+  display: grid;
+  gap: 8px;
+}
+@media (max-width: 680px) {
+  .completionViewSelect {
+    display: block;
+    margin: 12px 0;
+  }
+  .completionTabs {
+    display: none;
+  }
+  .systemsCompletion .progressForm,
+  .completionGroupRow,
+  .completionProfileGroup,
+  .systemsCompletion .qualitySource {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .completionGroup {
+    padding: 10px;
+  }
+  .systemsCompletion textarea {
+    min-height: 96px;
+  }
+}

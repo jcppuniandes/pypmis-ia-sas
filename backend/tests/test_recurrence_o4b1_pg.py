@@ -86,6 +86,11 @@ def run_calendar_flow(early=False, monkeypatch=None):
         post(wp+"/complete",857,complete,409,3)
         decision=post(root+"/task-recovery/authorize",856,docs|{"task_id":failed},200,3)
         attempted=docs|{"task_id":failed,"parent_id":decision["id"],"result":"PASS"}
+        retry=post(root+"/task-recovery/attempt",857,attempted|{"result":"FAIL"},200,3)
+        post(wp+"/complete",857,complete,409,3)
+        post(root+"/task-recovery/attempt",857,attempted,409,3)
+        second=post(root+"/task-recovery/authorize",856,docs|{"task_id":failed,"parent_id":retry["id"]},200,3)
+        attempted["parent_id"]=second["id"]
         post(root+"/task-recovery/attempt",857,attempted,200,3)
         post(root+"/task-recovery/attempt",857,attempted,409,3)
         post(wp+"/complete",857,complete,200,3)
@@ -93,7 +98,8 @@ def run_calendar_flow(early=False, monkeypatch=None):
         post(wp+"/return-service",857,ret,403,4)
         post(wp+"/return-service",858,ret,200,4)
         chain=c.get(root+"/task-recovery/"+str(failed),headers=headers(859)).json()
-        assert chain["task"]["result"]=="FAIL" and [x["kind"] for x in chain["items"]]==["AUTHORIZE","PASS"]
+        assert chain["task"]["result"]=="FAIL" and [x["kind"] for x in chain["items"]]==["AUTHORIZE","FAIL","AUTHORIZE","PASS"]
+        assert [x["parent_id"] for x in chain["items"]]==[None,decision["id"],retry["id"],second["id"]]
         result=c.get(root+"/recurrence/calendar-compliance",headers=headers(859), params={
             "start":body["starts_at"],"end":body["ends_at"],"cutoff":datetime.now(UTC).isoformat()})
         assert result.status_code==200,result.text

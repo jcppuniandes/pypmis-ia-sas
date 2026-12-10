@@ -1,0 +1,146 @@
+export type InvestmentGateEvidence = {
+  id: number;
+  preparation_id: number;
+  requirement_key: string;
+  evidence_type: string;
+  classification: "A" | "B" | "C" | null;
+  blocking: boolean;
+  provider_key: string | null;
+  coverage_requirement: number | null;
+  scope_type: string;
+  scope_id: number | null;
+  evidence_origin: "GOVERNED_SOURCE" | "MANUAL_REFERENCE";
+  status: string;
+  source_record_id: string | null;
+  scope_reference_hash: string | null;
+  evidence_date: string | null;
+  valid_until: string | null;
+  issuer: string | null;
+  owner: string | null;
+  summary: string;
+  evidence_refs: Array<Record<string, unknown>>;
+  validation_note: string | null;
+  warnings: string[];
+  blockers: string[];
+  source_current: boolean | null;
+  source_readiness_status: string | null;
+  evidence_quality?: string | null;
+  evidence_confidence?: string | number | null;
+  quality_origin?: string | null;
+  source_version?: string | number | null;
+  source_hash?: string | null;
+  as_of?: string | null;
+  resolution_status: string;
+  revision_version: number;
+  qra_applicability?: Record<string, unknown> | null;
+  qra_summary?: Record<string, unknown> | null;
+};
+
+export type CriterionEvaluationResult = {
+  criterion_id?: string | number;
+  criterion_code: string;
+  criterion_name?: string;
+  criterion_type: "READINESS_CHECK" | "MUST_MEET" | "DECISION_HURDLE" | "PRIORITIZATION" | "SUCCESS_CRITERION";
+  source_reference?: Record<string, unknown> | string | null;
+  source_value?: unknown;
+  operator?: string;
+  threshold_or_expected_value?: unknown;
+  threshold?: unknown;
+  expected_value?: unknown;
+  result: "SATISFIED" | "NOT_SATISFIED" | "NOT_APPLICABLE" | "NOT_EVALUABLE" | "STALE" | string;
+  blocking?: boolean;
+  required?: boolean;
+  evaluated_at?: string | null;
+  policy_revision?: number | string | null;
+  policy_hash?: string | null;
+  [key: string]: unknown;
+};
+
+export type InvestmentGateReadiness = {
+  preparation_id: number;
+  status: string;
+  readiness_status: "READY" | "BLOCKED" | "STALE";
+  source_current: boolean;
+  required_requirement_count: number;
+  valid_requirement_count: number;
+  required_project_count: number;
+  valid_project_count: number;
+  blocked_project_count: number;
+  coverage_percent: number;
+  category_summary: Record<string, Record<string, unknown>>;
+  evidence_coverage: Record<string, Record<string, unknown>>;
+  evidence_readiness_status?: string;
+  business_evaluation_status?: string;
+  portfolio_context_status?: string;
+  decision_package_status?: string;
+  criterion_evaluations?: CriterionEvaluationResult[];
+  unresolved_mandatory_criteria?: string[];
+  cross_source_consistency?: Array<Record<string, unknown>>;
+  success_criteria_candidates?: Array<Record<string, unknown>>;
+  criterion_policy?: Record<string, unknown>;
+  warnings: string[];
+  blockers: string[];
+  investment_gate_preparation_ready: boolean;
+  can_enter_investment_decision: boolean;
+  can_enter_fid: false;
+  final_output: string;
+};
+
+export type InvestmentGatePreparation = {
+  id: number;
+  portfolio_workspace_id: number;
+  preparation_number: string;
+  revision: number;
+  name: string;
+  description: string;
+  investment_gate_profile_id: number;
+  profile_code: string;
+  profile_revision: number;
+  profile_hash: string;
+  status: "DRAFT" | "IN_PREPARATION" | "READY_FOR_REVIEW" | "FROZEN" | "SUPERSEDED" | "VOIDED";
+  readiness_status: "READY" | "BLOCKED" | "STALE";
+  source_snapshot: Record<string, unknown>;
+  evidence_summary: Record<string, Record<string, unknown>>;
+  criterion_policy_snapshot?: Record<string, unknown>;
+  criterion_evaluations?: CriterionEvaluationResult[];
+  portfolio_context_snapshot?: Record<string, unknown>;
+  success_criteria_candidates?: Array<Record<string, unknown>>;
+  conditions: Array<Record<string, unknown>>;
+  warnings: string[];
+  blockers: string[];
+  preparation_source_hash: string;
+  preparation_hash: string | null;
+  revision_version: number;
+  evidence: InvestmentGateEvidence[];
+  readiness: InvestmentGateReadiness;
+  allowed_actions: string[];
+};
+
+export type InvestmentGateOverview = {
+  portfolio_workspace_id: number;
+  governance_eligible: boolean;
+  source_contract: Record<string, unknown> | null;
+  profiles: Array<Record<string, unknown>>;
+  preparations: InvestmentGatePreparation[];
+  boundaries: string[];
+};
+
+export type ProjectReadiness = {
+  preparation_id: number;
+  required_project_count: number;
+  valid_project_count: number;
+  blocked_project_count: number;
+  coverage_percent: number;
+  projects: Array<Record<string, unknown>>;
+};
+
+export type InvestmentGateConfiguration = {
+  id: number;
+  name: string;
+  description: string;
+  status: string;
+  revision: number;
+  version: number;
+  content_json: Record<string, unknown>;
+  content_hash: string;
+};

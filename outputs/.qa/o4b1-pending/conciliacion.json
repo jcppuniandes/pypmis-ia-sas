@@ -1,0 +1,13 @@
+{
+  "total": 17,
+  "estados": {
+    "contador": {
+      "pending": 3
+    },
+    "calendario": {
+      "pending": 4,
+      "late": 10
+    }
+  },
+  "corte": "2026-12-10T21:15:04.084000+00:00"
+}
