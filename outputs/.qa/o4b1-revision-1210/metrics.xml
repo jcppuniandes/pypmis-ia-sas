@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="123.431" timestamp="2026-12-10T15:11:01.223224-05:00" hostname="LAPTOP-4TR3E31D"><testcase classname="tests.test_o4b1_read_metrics" name="test_get_read_metrics" time="7.436" /></testsuite></testsuites>

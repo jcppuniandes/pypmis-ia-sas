@@ -3,7 +3,7 @@
 from copy import deepcopy
 
 from fastapi import HTTPException
-from sqlalchemy import func, select
+from sqlalchemy import func, inspect, select, text
 
 from app.core.time import utc_now
 from app.domain.models import SecurityEvent, UserAccount, WorkspaceModuleSetting
@@ -238,6 +238,10 @@ class MaintenanceManagementService(BaseAssetService):
         return fact
 
     def _fresh_work_origins(self, row):
+        recurring = row.origin_snapshot.get("recurrence_due_id")
+        occurrence = row.origin_snapshot.get("occurrence_id")
+        if (recurring or occurrence) and self._recurring_origin(row.project_workspace_id, recurring, row.asset_id, None if recurring else occurrence) != row.origin_snapshot:
+            self._error(409, "MAINTENANCE_RECURRING_ORIGIN_STALE")
         for field, model in (
             ("request_id", MaintenanceRequest),
             ("due_event_id", PMDueEvent),
@@ -279,6 +283,8 @@ class MaintenanceManagementService(BaseAssetService):
         project = self._read_project(workspace)
         profile = self._asset_profile(project)
         return {
+            "recurrence_available": inspect(self.db.connection()).has_table("maintenance_counter_segments"),
+            "recovery_available": inspect(self.db.connection()).has_table("maintenance_task_successors"),
             "allowed_actions": self.allowed_actions(project),
             "profile": self._profile_out(profile) if profile else None,
             "profile_authority": "O4A_PROVENANCE_ONLY",
@@ -420,12 +426,34 @@ class MaintenanceManagementService(BaseAssetService):
 
         return self._run(duty, workspace, payload, key, expected, apply, identity)
 
+    def _recurring_origin(self, workspace, due_id, asset_id, occurrence_id=None):
+        if not inspect(self.db.connection()).has_table("maintenance_recurrence_dues"):
+            self._error(409, "PM_RECURRENCE_MIGRATION_REQUIRED")
+        if occurrence_id and not self.db.scalar(text("SELECT to_regclass('uq_o4b1_occurrence_order') IS NOT NULL")):
+            self._error(409, "PM_ADVANCE_MIGRATION_REQUIRED")
+        lookup = "o.id=:id" if occurrence_id else "d.id=:id"
+        row = self.db.execute(text("SELECT r.schedule_id,r.source_version,r.source_hash,r.id rule_id,o.id occurrence_id "
+            "FROM maintenance_recurrence_occurrences o LEFT JOIN maintenance_recurrence_dues d ON o.id=d.occurrence_id "
+            "JOIN maintenance_recurrence_rules r ON r.id=o.rule_id WHERE r.version=2 AND "+lookup+" AND o.tenant_id=:tenant "
+            "AND o.workspace_id=:w"), {"id": occurrence_id or due_id, "tenant": self.tenant_id, "w": workspace}).mappings().first()
+        if not row:
+            self._error(404, "PM_RECURRING_DUE_NOT_FOUND")
+        source = self._get(PreventiveMaintenanceSchedule, workspace, row["schedule_id"])
+        self._fresh_subject(source)
+        if source.asset_id != asset_id or (source.version, source.source_hash) != (row["source_version"], row["source_hash"]):
+            self._error(409, "PM_RECURRING_SOURCE_MISMATCH")
+        job = self._template(workspace, source.template_id, self._get(AssetEquipment, workspace, asset_id))
+        if job != source.template_snapshot:
+            self._error(409, "MAINTENANCE_TEMPLATE_STALE")
+        return {**({"recurrence_due_id": due_id} if due_id else {}), "recurrence_rule_id": row["rule_id"],
+                "occurrence_id": row["occurrence_id"], "job_plan": job}
+
     def create_work_order(self, workspace, payload, key, expected):
         def apply(profile):
             self._version(0, expected)
             subject = self._subject_values(workspace, payload.asset_id, payload.functional_location_id)
             self._user(payload.responsible_user_id, workspace)
-            origins = {}
+            origins = self._recurring_origin(workspace, payload.recurrence_due_id, payload.asset_id, payload.recurrence_occurrence_id) if payload.recurrence_due_id or payload.recurrence_occurrence_id else {}
             for field, model in (
                 ("request_id", MaintenanceRequest),
                 ("due_event_id", PMDueEvent),
@@ -502,7 +530,10 @@ class MaintenanceManagementService(BaseAssetService):
                 tasks = list(
                     self.db.scalars(self._scoped(TaskExecution, workspace).where(TaskExecution.work_order_id == row.id))
                 )
-                if not tasks or any(task.result == "FAIL" for task in tasks):
+                from app.modules.maintenance_management.recovery import history
+
+                recoveries = {str(task.id): history(self, task) for task in tasks if task.result == "FAIL"}
+                if not tasks or any(not events or events[-1]["kind"] != "PASS" for events in recoveries.values()):
                     self._error(409, "MAINTENANCE_SUCCESSFUL_TASK_EXECUTION_REQUIRED")
                 planned = row.origin_snapshot.get("job_plan", {}).get("tasks", [])
                 if planned and not {item["code"] for item in planned}.issubset({task.task_code for task in tasks}):
@@ -513,6 +544,10 @@ class MaintenanceManagementService(BaseAssetService):
                 )
                 for fact in [*tasks, *usage]:
                     self._documents(workspace, fact.evidence_documents)
+                for events in recoveries.values():
+                    for event in events:
+                        self._documents(workspace, event["evidence"])
+                        event["recorded_at"] = event["recorded_at"].isoformat()
                 completion = WorkCompletion(
                     **self._new(
                         workspace,
@@ -523,6 +558,7 @@ class MaintenanceManagementService(BaseAssetService):
                         completion_summary=payload.completion_summary,
                         evidence_documents=evidence,
                         execution_snapshot={
+                            **({"task_recovery": recoveries} if recoveries else {}),
                             "tasks": [self._out(task) for task in tasks],
                             "usages": [self._out(item) for item in usage],
                             "subject": deepcopy(row.subject_snapshot),
@@ -539,6 +575,9 @@ class MaintenanceManagementService(BaseAssetService):
                 if completion is None:
                     self._error(409, "MAINTENANCE_COMPLETION_REQUIRED")
                 self._documents(workspace, completion.evidence_documents)
+                for events in completion.execution_snapshot.get("task_recovery", {}).values():
+                    for event in events:
+                        self._documents(workspace, event["evidence"])
                 for fact in [
                     *completion.execution_snapshot.get("tasks", []),
                     *completion.execution_snapshot.get("usages", []),

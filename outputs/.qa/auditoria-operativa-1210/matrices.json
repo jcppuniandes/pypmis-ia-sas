@@ -1,0 +1,2460 @@
+{
+  "routes": [
+    [
+      "FOCO-01",
+      "maintenance_executor",
+      "Process Configuration",
+      "/app",
+      "Restringida por diseño",
+      "ADMIN MODE requiere permiso can_configure",
+      "audit/contraste.json #1"
+    ],
+    [
+      "FOCO-02",
+      "maintenance_executor",
+      "Risk Register",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Risk Register",
+      "audit/contraste.json #2"
+    ],
+    [
+      "FOCO-03",
+      "maintenance_executor",
+      "Issues",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Issues",
+      "audit/contraste.json #3"
+    ],
+    [
+      "FOCO-04",
+      "maintenance_executor",
+      "scope-manager",
+      "/workspaces/177375994/scope-manager",
+      "Contexto observado",
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer",
+      "audit/contraste.json #4"
+    ],
+    [
+      "FOCO-05",
+      "maintenance_executor",
+      "cost-manager",
+      "/workspaces/177375994/cost-manager",
+      "Contexto observado",
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer",
+      "audit/contraste.json #5"
+    ],
+    [
+      "FOCO-06",
+      "maintenance_executor",
+      "progress-manager",
+      "/workspaces/177375994/progress-manager",
+      "Contexto observado",
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer",
+      "audit/contraste.json #6"
+    ],
+    [
+      "FOCO-07",
+      "maintenance_executor",
+      "contracts",
+      "/workspaces/177375994/contracts",
+      "Contexto observado",
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer",
+      "audit/contraste.json #7"
+    ],
+    [
+      "FOCO-08",
+      "maintenance_executor",
+      "quality",
+      "/workspaces/177375994/quality",
+      "Contexto observado",
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer",
+      "audit/contraste.json #8"
+    ],
+    [
+      "NAV-009",
+      "maintenance_preparer",
+      " > USER",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "Legacy O1A primary; Dashboard EVM; Resumen EVM; Curva S acumulada; Control Core Status; Control Flow Snapshot",
+      "audit/maintenance_preparer.json #1"
+    ],
+    [
+      "NAV-010",
+      "maintenance_preparer",
+      "Project Manager > Operational Setup",
+      "/app/strategy/workspace-context",
+      "Vista observada; operación sin verificar",
+      "Legacy O1A primary; My Workspaces",
+      "audit/maintenance_preparer.json #2"
+    ],
+    [
+      "NAV-011",
+      "maintenance_preparer",
+      "Project Manager > Meeting Minutes",
+      "/app/strategy/workspace-context",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Meeting Minutes",
+      "audit/maintenance_preparer.json #3"
+    ],
+    [
+      "NAV-012",
+      "maintenance_preparer",
+      "Project Manager > Communications",
+      "/app/strategy/workspace-context",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Communications",
+      "audit/maintenance_preparer.json #4"
+    ],
+    [
+      "NAV-013",
+      "maintenance_preparer",
+      "Project Manager > Issues",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Legacy O1A primary; My Workspaces",
+      "audit/maintenance_preparer.json #5"
+    ],
+    [
+      "NAV-014",
+      "maintenance_preparer",
+      "Project Manager > Lessons Learned",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lessons Learned",
+      "audit/maintenance_preparer.json #6"
+    ],
+    [
+      "NAV-015",
+      "maintenance_preparer",
+      "Project Manager > Punch List Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Punch List Items",
+      "audit/maintenance_preparer.json #7"
+    ],
+    [
+      "NAV-016",
+      "maintenance_preparer",
+      "Project Manager > AI Assistant",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; AI Assistant",
+      "audit/maintenance_preparer.json #8"
+    ],
+    [
+      "NAV-017",
+      "maintenance_preparer",
+      "Scope Manager > 3D Model",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #9"
+    ],
+    [
+      "NAV-018",
+      "maintenance_preparer",
+      "Scope Manager > Scope Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Scope Items",
+      "audit/maintenance_preparer.json #10"
+    ],
+    [
+      "NAV-019",
+      "maintenance_preparer",
+      "Scope Manager > Strategy&Path of Execution",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #11"
+    ],
+    [
+      "NAV-020",
+      "maintenance_preparer",
+      "Scope Manager > Plan Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Plan Items",
+      "audit/maintenance_preparer.json #12"
+    ],
+    [
+      "NAV-021",
+      "maintenance_preparer",
+      "Scope Manager > Work Packages",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #13"
+    ],
+    [
+      "NAV-022",
+      "maintenance_preparer",
+      "Scope Manager > Scope Changes",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #14"
+    ],
+    [
+      "NAV-023",
+      "maintenance_preparer",
+      "Schedule Manager > Activity Sheet",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #15"
+    ],
+    [
+      "NAV-024",
+      "maintenance_preparer",
+      "Schedule Manager > Schedule",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #16"
+    ],
+    [
+      "NAV-025",
+      "maintenance_preparer",
+      "Schedule Manager > 4D Model",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; 4D Model",
+      "audit/maintenance_preparer.json #17"
+    ],
+    [
+      "NAV-026",
+      "maintenance_preparer",
+      "Schedule Manager > Schedule Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Schedule Changes",
+      "audit/maintenance_preparer.json #18"
+    ],
+    [
+      "NAV-027",
+      "maintenance_preparer",
+      "Cost Manager > Cost Items",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #19"
+    ],
+    [
+      "NAV-028",
+      "maintenance_preparer",
+      "Cost Manager > Estimates",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Estimates",
+      "audit/maintenance_preparer.json #20"
+    ],
+    [
+      "NAV-029",
+      "maintenance_preparer",
+      "Cost Manager > Budget",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #21"
+    ],
+    [
+      "NAV-030",
+      "maintenance_preparer",
+      "Cost Manager > Fund",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #22"
+    ],
+    [
+      "NAV-031",
+      "maintenance_preparer",
+      "Cost Manager > Cash Flow",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Cash Flow",
+      "audit/maintenance_preparer.json #23"
+    ],
+    [
+      "NAV-032",
+      "maintenance_preparer",
+      "Cost Manager > Budget Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Budget Changes",
+      "audit/maintenance_preparer.json #24"
+    ],
+    [
+      "NAV-033",
+      "maintenance_preparer",
+      "Cost Manager > Budget Transfer",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Budget Transfer",
+      "audit/maintenance_preparer.json #25"
+    ],
+    [
+      "NAV-034",
+      "maintenance_preparer",
+      "Risk Manager > Risk Register",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Register",
+      "audit/maintenance_preparer.json #26"
+    ],
+    [
+      "NAV-035",
+      "maintenance_preparer",
+      "Risk Manager > Risk Evaluation Matrix",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Evaluation Matrix",
+      "audit/maintenance_preparer.json #27"
+    ],
+    [
+      "NAV-036",
+      "maintenance_preparer",
+      "Risk Manager > Risk Quantification Analysis",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Quantification Analysis",
+      "audit/maintenance_preparer.json #28"
+    ],
+    [
+      "NAV-037",
+      "maintenance_preparer",
+      "Risk Manager > Contingency Quantification",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contingency Quantification",
+      "audit/maintenance_preparer.json #29"
+    ],
+    [
+      "NAV-038",
+      "maintenance_preparer",
+      "Procurement Manager > Request for Bid",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Request for Bid",
+      "audit/maintenance_preparer.json #30"
+    ],
+    [
+      "NAV-039",
+      "maintenance_preparer",
+      "Procurement Manager > Contracts",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contracts",
+      "audit/maintenance_preparer.json #31"
+    ],
+    [
+      "NAV-040",
+      "maintenance_preparer",
+      "Procurement Manager > Contracts Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contracts Changes",
+      "audit/maintenance_preparer.json #32"
+    ],
+    [
+      "NAV-041",
+      "maintenance_preparer",
+      "Procurement Manager > Contract Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contract Payments",
+      "audit/maintenance_preparer.json #33"
+    ],
+    [
+      "NAV-042",
+      "maintenance_preparer",
+      "Procurement Manager > Purchase Order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Purchase Order",
+      "audit/maintenance_preparer.json #34"
+    ],
+    [
+      "NAV-043",
+      "maintenance_preparer",
+      "Procurement Manager > PO Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; PO Changes",
+      "audit/maintenance_preparer.json #35"
+    ],
+    [
+      "NAV-044",
+      "maintenance_preparer",
+      "Procurement Manager > PO Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; PO Payments",
+      "audit/maintenance_preparer.json #36"
+    ],
+    [
+      "NAV-045",
+      "maintenance_preparer",
+      "Progress&Performance Manager > Measuring Progress",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #37"
+    ],
+    [
+      "NAV-046",
+      "maintenance_preparer",
+      "Progress&Performance Manager > Earned Value Analysis",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Earned Value Analysis",
+      "audit/maintenance_preparer.json #38"
+    ],
+    [
+      "NAV-047",
+      "maintenance_preparer",
+      "Resource Manager > Master Rate Sheet",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #39"
+    ],
+    [
+      "NAV-048",
+      "maintenance_preparer",
+      "Claim Manager > Reclamaciones",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #40"
+    ],
+    [
+      "NAV-049",
+      "maintenance_preparer",
+      "Claim Manager > Ventanas 3.7",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #41"
+    ],
+    [
+      "NAV-050",
+      "maintenance_preparer",
+      "Document Manager > Document Approval",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Document Approval",
+      "audit/maintenance_preparer.json #42"
+    ],
+    [
+      "NAV-051",
+      "maintenance_preparer",
+      "Document Manager > Submittals",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Submittals",
+      "audit/maintenance_preparer.json #43"
+    ],
+    [
+      "NAV-052",
+      "maintenance_preparer",
+      "Asset Manager > Asset Inventory",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Inventory",
+      "audit/maintenance_preparer.json #44"
+    ],
+    [
+      "NAV-053",
+      "maintenance_preparer",
+      "Asset Manager > Asset Warranty",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Warranty",
+      "audit/maintenance_preparer.json #45"
+    ],
+    [
+      "NAV-054",
+      "maintenance_preparer",
+      "Asset Manager > Asset Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Meter",
+      "audit/maintenance_preparer.json #46"
+    ],
+    [
+      "NAV-055",
+      "maintenance_preparer",
+      "Maintenance Manager > Service Request",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Service Request",
+      "audit/maintenance_preparer.json #47"
+    ],
+    [
+      "NAV-056",
+      "maintenance_preparer",
+      "Maintenance Manager > Work Order Request",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Work Order Request",
+      "audit/maintenance_preparer.json #48"
+    ],
+    [
+      "NAV-057",
+      "maintenance_preparer",
+      "Maintenance Manager > Preventive Work order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Preventive Work order",
+      "audit/maintenance_preparer.json #49"
+    ],
+    [
+      "NAV-058",
+      "maintenance_preparer",
+      "Maintenance Manager > Corrective Work order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Corrective Work order",
+      "audit/maintenance_preparer.json #50"
+    ],
+    [
+      "NAV-059",
+      "maintenance_preparer",
+      "Maintenance Manager > Preventive Maintenance",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Preventive Maintenance",
+      "audit/maintenance_preparer.json #51"
+    ],
+    [
+      "NAV-060",
+      "maintenance_preparer",
+      "Maintenance Manager > Job Plans",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Job Plans",
+      "audit/maintenance_preparer.json #52"
+    ],
+    [
+      "NAV-061",
+      "maintenance_preparer",
+      "Condition Assessment Manager > Facility Inspections",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Facility Inspections",
+      "audit/maintenance_preparer.json #53"
+    ],
+    [
+      "NAV-062",
+      "maintenance_preparer",
+      "Condition Assessment Manager > Facility Condiction Assessment",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Facility Condiction Assessment",
+      "audit/maintenance_preparer.json #54"
+    ],
+    [
+      "NAV-063",
+      "maintenance_preparer",
+      "Lease Manager > Lease",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease",
+      "audit/maintenance_preparer.json #55"
+    ],
+    [
+      "NAV-064",
+      "maintenance_preparer",
+      "Lease Manager > Lease Contact",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Contact",
+      "audit/maintenance_preparer.json #56"
+    ],
+    [
+      "NAV-065",
+      "maintenance_preparer",
+      "Lease Manager > Lease Invoice",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Invoice",
+      "audit/maintenance_preparer.json #57"
+    ],
+    [
+      "NAV-066",
+      "maintenance_preparer",
+      "Lease Manager > Lease Payment",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Payment",
+      "audit/maintenance_preparer.json #58"
+    ],
+    [
+      "NAV-067",
+      "maintenance_preparer",
+      "Lease Manager > Lease Termination",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Termination",
+      "audit/maintenance_preparer.json #59"
+    ],
+    [
+      "NAV-068",
+      "maintenance_preparer",
+      "Property Transaction Manager > Prospective Property",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Property",
+      "audit/maintenance_preparer.json #60"
+    ],
+    [
+      "NAV-069",
+      "maintenance_preparer",
+      "Property Transaction Manager > Prospective Selection",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Selection",
+      "audit/maintenance_preparer.json #61"
+    ],
+    [
+      "NAV-070",
+      "maintenance_preparer",
+      "Property Transaction Manager > Prospective Disposition",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Disposition",
+      "audit/maintenance_preparer.json #62"
+    ],
+    [
+      "NAV-071",
+      "maintenance_preparer",
+      "Property Transaction Manager > Prospective Creation",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Creation",
+      "audit/maintenance_preparer.json #63"
+    ],
+    [
+      "NAV-072",
+      "maintenance_preparer",
+      "Property Information Manager > Deed",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Deed",
+      "audit/maintenance_preparer.json #64"
+    ],
+    [
+      "NAV-073",
+      "maintenance_preparer",
+      "Property Information Manager > Easements",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Easements",
+      "audit/maintenance_preparer.json #65"
+    ],
+    [
+      "NAV-074",
+      "maintenance_preparer",
+      "Property Information Manager > Parcels",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Parcels",
+      "audit/maintenance_preparer.json #66"
+    ],
+    [
+      "NAV-075",
+      "maintenance_preparer",
+      "Property Information Manager > Property Tax",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Property Tax",
+      "audit/maintenance_preparer.json #67"
+    ],
+    [
+      "NAV-076",
+      "maintenance_preparer",
+      "Property Information Manager > Property Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Property Payments",
+      "audit/maintenance_preparer.json #68"
+    ],
+    [
+      "NAV-077",
+      "maintenance_preparer",
+      "Property Utilities Manager > Energy Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Energy Meter",
+      "audit/maintenance_preparer.json #69"
+    ],
+    [
+      "NAV-078",
+      "maintenance_preparer",
+      "Property Utilities Manager > Water Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Water Meter",
+      "audit/maintenance_preparer.json #70"
+    ],
+    [
+      "NAV-079",
+      "maintenance_preparer",
+      " > recarga",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_preparer.json #71"
+    ],
+    [
+      "NAV-080",
+      "maintenance_preparer",
+      "Workspace Navigator > HomeREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #72"
+    ],
+    [
+      "NAV-081",
+      "maintenance_preparer",
+      "Workspace Navigator > OverviewREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #73"
+    ],
+    [
+      "NAV-082",
+      "maintenance_preparer",
+      "Workspace Navigator > Project Governance ContextREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #74"
+    ],
+    [
+      "NAV-083",
+      "maintenance_preparer",
+      "Workspace Navigator > Authorization SourceREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #75"
+    ],
+    [
+      "NAV-084",
+      "maintenance_preparer",
+      "Workspace Navigator > Initialization ReadinessREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #76"
+    ],
+    [
+      "NAV-085",
+      "maintenance_preparer",
+      "Workspace Navigator > Activation ReadinessREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #77"
+    ],
+    [
+      "NAV-086",
+      "maintenance_preparer",
+      "Workspace Navigator > Operational SetupREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #78"
+    ],
+    [
+      "NAV-087",
+      "maintenance_preparer",
+      "Workspace Navigator > Maintenance Work ManagementREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #79"
+    ],
+    [
+      "NAV-088",
+      "maintenance_preparer",
+      "Workspace Navigator > DocumentsREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #80"
+    ],
+    [
+      "NAV-089",
+      "maintenance_preparer",
+      "Workspace Navigator > ReportsREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_preparer.json #81"
+    ],
+    [
+      "NAV-090",
+      "maintenance_reader",
+      " > USER",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "Legacy O1A primary; Dashboard EVM; Resumen EVM; Curva S acumulada; Control Core Status; Control Flow Snapshot",
+      "audit/maintenance_reader.json #1"
+    ],
+    [
+      "NAV-091",
+      "maintenance_reader",
+      "Project Manager > Operational Setup",
+      "/app/strategy/workspace-context",
+      "Vista observada; operación sin verificar",
+      "Legacy O1A primary; My Workspaces",
+      "audit/maintenance_reader.json #2"
+    ],
+    [
+      "NAV-092",
+      "maintenance_reader",
+      "Project Manager > Meeting Minutes",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Legacy O1A primary; My Workspaces",
+      "audit/maintenance_reader.json #3"
+    ],
+    [
+      "NAV-093",
+      "maintenance_reader",
+      "Project Manager > Communications",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Communications",
+      "audit/maintenance_reader.json #4"
+    ],
+    [
+      "NAV-094",
+      "maintenance_reader",
+      "Project Manager > Issues",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Issues",
+      "audit/maintenance_reader.json #5"
+    ],
+    [
+      "NAV-095",
+      "maintenance_reader",
+      "Project Manager > Lessons Learned",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lessons Learned",
+      "audit/maintenance_reader.json #6"
+    ],
+    [
+      "NAV-096",
+      "maintenance_reader",
+      "Project Manager > Punch List Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Punch List Items",
+      "audit/maintenance_reader.json #7"
+    ],
+    [
+      "NAV-097",
+      "maintenance_reader",
+      "Project Manager > AI Assistant",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; AI Assistant",
+      "audit/maintenance_reader.json #8"
+    ],
+    [
+      "NAV-098",
+      "maintenance_reader",
+      "Scope Manager > 3D Model",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #9"
+    ],
+    [
+      "NAV-099",
+      "maintenance_reader",
+      "Scope Manager > Scope Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Scope Items",
+      "audit/maintenance_reader.json #10"
+    ],
+    [
+      "NAV-100",
+      "maintenance_reader",
+      "Scope Manager > Strategy&Path of Execution",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #11"
+    ],
+    [
+      "NAV-101",
+      "maintenance_reader",
+      "Scope Manager > Plan Items",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Plan Items",
+      "audit/maintenance_reader.json #12"
+    ],
+    [
+      "NAV-102",
+      "maintenance_reader",
+      "Scope Manager > Work Packages",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #13"
+    ],
+    [
+      "NAV-103",
+      "maintenance_reader",
+      "Scope Manager > Scope Changes",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #14"
+    ],
+    [
+      "NAV-104",
+      "maintenance_reader",
+      "Schedule Manager > Activity Sheet",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #15"
+    ],
+    [
+      "NAV-105",
+      "maintenance_reader",
+      "Schedule Manager > Schedule",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #16"
+    ],
+    [
+      "NAV-106",
+      "maintenance_reader",
+      "Schedule Manager > 4D Model",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; 4D Model",
+      "audit/maintenance_reader.json #17"
+    ],
+    [
+      "NAV-107",
+      "maintenance_reader",
+      "Schedule Manager > Schedule Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Schedule Changes",
+      "audit/maintenance_reader.json #18"
+    ],
+    [
+      "NAV-108",
+      "maintenance_reader",
+      "Cost Manager > Cost Items",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #19"
+    ],
+    [
+      "NAV-109",
+      "maintenance_reader",
+      "Cost Manager > Estimates",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Estimates",
+      "audit/maintenance_reader.json #20"
+    ],
+    [
+      "NAV-110",
+      "maintenance_reader",
+      "Cost Manager > Budget",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #21"
+    ],
+    [
+      "NAV-111",
+      "maintenance_reader",
+      "Cost Manager > Fund",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #22"
+    ],
+    [
+      "NAV-112",
+      "maintenance_reader",
+      "Cost Manager > Cash Flow",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Cash Flow",
+      "audit/maintenance_reader.json #23"
+    ],
+    [
+      "NAV-113",
+      "maintenance_reader",
+      "Cost Manager > Budget Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Budget Changes",
+      "audit/maintenance_reader.json #24"
+    ],
+    [
+      "NAV-114",
+      "maintenance_reader",
+      "Cost Manager > Budget Transfer",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Budget Transfer",
+      "audit/maintenance_reader.json #25"
+    ],
+    [
+      "NAV-115",
+      "maintenance_reader",
+      "Risk Manager > Risk Register",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Register",
+      "audit/maintenance_reader.json #26"
+    ],
+    [
+      "NAV-116",
+      "maintenance_reader",
+      "Risk Manager > Risk Evaluation Matrix",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Evaluation Matrix",
+      "audit/maintenance_reader.json #27"
+    ],
+    [
+      "NAV-117",
+      "maintenance_reader",
+      "Risk Manager > Risk Quantification Analysis",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Risk Quantification Analysis",
+      "audit/maintenance_reader.json #28"
+    ],
+    [
+      "NAV-118",
+      "maintenance_reader",
+      "Risk Manager > Contingency Quantification",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contingency Quantification",
+      "audit/maintenance_reader.json #29"
+    ],
+    [
+      "NAV-119",
+      "maintenance_reader",
+      "Procurement Manager > Request for Bid",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Request for Bid",
+      "audit/maintenance_reader.json #30"
+    ],
+    [
+      "NAV-120",
+      "maintenance_reader",
+      "Procurement Manager > Contracts",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contracts",
+      "audit/maintenance_reader.json #31"
+    ],
+    [
+      "NAV-121",
+      "maintenance_reader",
+      "Procurement Manager > Contracts Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contracts Changes",
+      "audit/maintenance_reader.json #32"
+    ],
+    [
+      "NAV-122",
+      "maintenance_reader",
+      "Procurement Manager > Contract Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Contract Payments",
+      "audit/maintenance_reader.json #33"
+    ],
+    [
+      "NAV-123",
+      "maintenance_reader",
+      "Procurement Manager > Purchase Order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Purchase Order",
+      "audit/maintenance_reader.json #34"
+    ],
+    [
+      "NAV-124",
+      "maintenance_reader",
+      "Procurement Manager > PO Changes",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; PO Changes",
+      "audit/maintenance_reader.json #35"
+    ],
+    [
+      "NAV-125",
+      "maintenance_reader",
+      "Procurement Manager > PO Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; PO Payments",
+      "audit/maintenance_reader.json #36"
+    ],
+    [
+      "NAV-126",
+      "maintenance_reader",
+      "Progress&Performance Manager > Measuring Progress",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #37"
+    ],
+    [
+      "NAV-127",
+      "maintenance_reader",
+      "Progress&Performance Manager > Earned Value Analysis",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Earned Value Analysis",
+      "audit/maintenance_reader.json #38"
+    ],
+    [
+      "NAV-128",
+      "maintenance_reader",
+      "Resource Manager > Master Rate Sheet",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #39"
+    ],
+    [
+      "NAV-129",
+      "maintenance_reader",
+      "Claim Manager > Reclamaciones",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #40"
+    ],
+    [
+      "NAV-130",
+      "maintenance_reader",
+      "Claim Manager > Ventanas 3.7",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #41"
+    ],
+    [
+      "NAV-131",
+      "maintenance_reader",
+      "Document Manager > Document Approval",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Document Approval",
+      "audit/maintenance_reader.json #42"
+    ],
+    [
+      "NAV-132",
+      "maintenance_reader",
+      "Document Manager > Submittals",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Submittals",
+      "audit/maintenance_reader.json #43"
+    ],
+    [
+      "NAV-133",
+      "maintenance_reader",
+      "Asset Manager > Asset Inventory",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Inventory",
+      "audit/maintenance_reader.json #44"
+    ],
+    [
+      "NAV-134",
+      "maintenance_reader",
+      "Asset Manager > Asset Warranty",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Warranty",
+      "audit/maintenance_reader.json #45"
+    ],
+    [
+      "NAV-135",
+      "maintenance_reader",
+      "Asset Manager > Asset Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Asset Meter",
+      "audit/maintenance_reader.json #46"
+    ],
+    [
+      "NAV-136",
+      "maintenance_reader",
+      "Maintenance Manager > Service Request",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Service Request",
+      "audit/maintenance_reader.json #47"
+    ],
+    [
+      "NAV-137",
+      "maintenance_reader",
+      "Maintenance Manager > Work Order Request",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Work Order Request",
+      "audit/maintenance_reader.json #48"
+    ],
+    [
+      "NAV-138",
+      "maintenance_reader",
+      "Maintenance Manager > Preventive Work order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Preventive Work order",
+      "audit/maintenance_reader.json #49"
+    ],
+    [
+      "NAV-139",
+      "maintenance_reader",
+      "Maintenance Manager > Corrective Work order",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Corrective Work order",
+      "audit/maintenance_reader.json #50"
+    ],
+    [
+      "NAV-140",
+      "maintenance_reader",
+      "Maintenance Manager > Preventive Maintenance",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Preventive Maintenance",
+      "audit/maintenance_reader.json #51"
+    ],
+    [
+      "NAV-141",
+      "maintenance_reader",
+      "Maintenance Manager > Job Plans",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Job Plans",
+      "audit/maintenance_reader.json #52"
+    ],
+    [
+      "NAV-142",
+      "maintenance_reader",
+      "Condition Assessment Manager > Facility Inspections",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Facility Inspections",
+      "audit/maintenance_reader.json #53"
+    ],
+    [
+      "NAV-143",
+      "maintenance_reader",
+      "Condition Assessment Manager > Facility Condiction Assessment",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Facility Condiction Assessment",
+      "audit/maintenance_reader.json #54"
+    ],
+    [
+      "NAV-144",
+      "maintenance_reader",
+      "Lease Manager > Lease",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease",
+      "audit/maintenance_reader.json #55"
+    ],
+    [
+      "NAV-145",
+      "maintenance_reader",
+      "Lease Manager > Lease Contact",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Contact",
+      "audit/maintenance_reader.json #56"
+    ],
+    [
+      "NAV-146",
+      "maintenance_reader",
+      "Lease Manager > Lease Invoice",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Invoice",
+      "audit/maintenance_reader.json #57"
+    ],
+    [
+      "NAV-147",
+      "maintenance_reader",
+      "Lease Manager > Lease Payment",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Payment",
+      "audit/maintenance_reader.json #58"
+    ],
+    [
+      "NAV-148",
+      "maintenance_reader",
+      "Lease Manager > Lease Termination",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Lease Termination",
+      "audit/maintenance_reader.json #59"
+    ],
+    [
+      "NAV-149",
+      "maintenance_reader",
+      "Property Transaction Manager > Prospective Property",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Property",
+      "audit/maintenance_reader.json #60"
+    ],
+    [
+      "NAV-150",
+      "maintenance_reader",
+      "Property Transaction Manager > Prospective Selection",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Selection",
+      "audit/maintenance_reader.json #61"
+    ],
+    [
+      "NAV-151",
+      "maintenance_reader",
+      "Property Transaction Manager > Prospective Disposition",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Disposition",
+      "audit/maintenance_reader.json #62"
+    ],
+    [
+      "NAV-152",
+      "maintenance_reader",
+      "Property Transaction Manager > Prospective Creation",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Prospective Creation",
+      "audit/maintenance_reader.json #63"
+    ],
+    [
+      "NAV-153",
+      "maintenance_reader",
+      "Property Information Manager > Deed",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Deed",
+      "audit/maintenance_reader.json #64"
+    ],
+    [
+      "NAV-154",
+      "maintenance_reader",
+      "Property Information Manager > Easements",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Easements",
+      "audit/maintenance_reader.json #65"
+    ],
+    [
+      "NAV-155",
+      "maintenance_reader",
+      "Property Information Manager > Parcels",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Parcels",
+      "audit/maintenance_reader.json #66"
+    ],
+    [
+      "NAV-156",
+      "maintenance_reader",
+      "Property Information Manager > Property Tax",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Property Tax",
+      "audit/maintenance_reader.json #67"
+    ],
+    [
+      "NAV-157",
+      "maintenance_reader",
+      "Property Information Manager > Property Payments",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Property Payments",
+      "audit/maintenance_reader.json #68"
+    ],
+    [
+      "NAV-158",
+      "maintenance_reader",
+      "Property Utilities Manager > Energy Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Energy Meter",
+      "audit/maintenance_reader.json #69"
+    ],
+    [
+      "NAV-159",
+      "maintenance_reader",
+      "Property Utilities Manager > Water Meter",
+      "/app",
+      "Sin función utilizable en esta ruta",
+      "Legacy O1A primary; Water Meter",
+      "audit/maintenance_reader.json #70"
+    ],
+    [
+      "NAV-160",
+      "maintenance_reader",
+      " > recarga",
+      "/app",
+      "Contexto o clic sin acreditar",
+      "",
+      "audit/maintenance_reader.json #71"
+    ],
+    [
+      "NAV-161",
+      "maintenance_reader",
+      "Workspace Navigator > HomeREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_reader.json #72"
+    ],
+    [
+      "NAV-162",
+      "maintenance_reader",
+      "Workspace Navigator > OverviewREADY",
+      "/workspaces/177375994/home",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Home; Enabled Modules; Planned Modules; Recent Activity; Recent Documents; My Tasks; Related Workspaces",
+      "audit/maintenance_reader.json #73"
+    ],
+    [
+      "NAV-163",
+      "maintenance_reader",
+      "Workspace Navigator > Project Governance ContextREADY",
+      "/workspaces/177375994/overview",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Overview; Overview",
+      "audit/maintenance_reader.json #74"
+    ],
+    [
+      "NAV-164",
+      "maintenance_reader",
+      "Workspace Navigator > Authorization SourceREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #75"
+    ],
+    [
+      "NAV-165",
+      "maintenance_reader",
+      "Workspace Navigator > Initialization ReadinessREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #76"
+    ],
+    [
+      "NAV-166",
+      "maintenance_reader",
+      "Workspace Navigator > Activation ReadinessREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #77"
+    ],
+    [
+      "NAV-167",
+      "maintenance_reader",
+      "Workspace Navigator > Operational SetupREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #78"
+    ],
+    [
+      "NAV-168",
+      "maintenance_reader",
+      "Workspace Navigator > Maintenance Work ManagementREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #79"
+    ],
+    [
+      "NAV-169",
+      "maintenance_reader",
+      "Workspace Navigator > DocumentsREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #80"
+    ],
+    [
+      "NAV-170",
+      "maintenance_reader",
+      "Workspace Navigator > ReportsREADY",
+      "/workspaces/177375994/authorization-source",
+      "Vista observada; operación sin verificar",
+      "O1A Direct ea83d70e208f; Authorization Source; Authorization Source",
+      "audit/maintenance_reader.json #81"
+    ],
+    [
+      "NAV-171",
+      "maintenance_preparer (reintento)",
+      "Scope Manager > 3D Model",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " 3D Model; Object Explorer;  Properties;  Tabla de cantidades controladas;  Medicion geometrica masiva;  Revisión masiva de APU; Catalogo de reglas de cantidad;  Calculador de cantidades BIM; Elementos constructivos y cantidades",
+      "audit/maintenance_preparer (reintento).json #1"
+    ],
+    [
+      "NAV-172",
+      "maintenance_preparer (reintento)",
+      "Scope Manager > Strategy&Path of Execution",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Strategy&Path of Execution",
+      "audit/maintenance_preparer (reintento).json #2"
+    ],
+    [
+      "NAV-173",
+      "maintenance_preparer (reintento)",
+      "Scope Manager > Work Packages",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Work Packages; Package Coding Rule;  AWP Package Tree; Path of Construction Route; Package Definition Register; Constraint Register",
+      "audit/maintenance_preparer (reintento).json #3"
+    ],
+    [
+      "NAV-174",
+      "maintenance_preparer (reintento)",
+      "Scope Manager > Scope Changes",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Scope Changes",
+      "audit/maintenance_preparer (reintento).json #4"
+    ],
+    [
+      "NAV-175",
+      "maintenance_preparer (reintento)",
+      "Schedule Manager > Activity Sheet",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " Activity Sheet; WBS Sheet",
+      "audit/maintenance_preparer (reintento).json #5"
+    ],
+    [
+      "NAV-176",
+      "maintenance_preparer (reintento)",
+      "Schedule Manager > Schedule",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Dashboard EVM; Resumen EVM; Curva S acumulada; Control Core Status; Control Flow Snapshot",
+      "audit/maintenance_preparer (reintento).json #6"
+    ],
+    [
+      "NAV-177",
+      "maintenance_preparer (reintento)",
+      "Cost Manager > Cost Items",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Cost Items; Cost and Funding Traceability",
+      "audit/maintenance_preparer (reintento).json #7"
+    ],
+    [
+      "NAV-178",
+      "maintenance_preparer (reintento)",
+      "Cost Manager > Budget",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " Budget",
+      "audit/maintenance_preparer (reintento).json #8"
+    ],
+    [
+      "NAV-179",
+      "maintenance_preparer (reintento)",
+      "Cost Manager > Fund",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Fund;  WBS Master Structure; WBS Control Alignment; WBS Traceability Matrix; Crear FBS; Funding Alerts; Crear CBS; Vincular WBS + CBS + FBS; SOV Funding; Rate / Recost; BP Permissions; Line Versions; AI Control Auditor; Traceability; Reconciliation",
+      "audit/maintenance_preparer (reintento).json #9"
+    ],
+    [
+      "NAV-180",
+      "maintenance_preparer (reintento)",
+      "Progress&Performance Manager > Measuring Progress",
+      "/app",
+      "Vista observada; operación sin verificar",
+      "Measuring Progress",
+      "audit/maintenance_preparer (reintento).json #10"
+    ],
+    [
+      "NAV-181",
+      "maintenance_preparer (reintento)",
+      "Resource Manager > Master Rate Sheet",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " Master Rate Sheet; Base de datos APU Colombia",
+      "audit/maintenance_preparer (reintento).json #11"
+    ],
+    [
+      "NAV-182",
+      "maintenance_preparer (reintento)",
+      "Claim Manager > Reclamaciones",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " Reclamaciones; Claim register; Impactos y avisos",
+      "audit/maintenance_preparer (reintento).json #12"
+    ],
+    [
+      "NAV-183",
+      "maintenance_preparer (reintento)",
+      "Claim Manager > Ventanas 3.7",
+      "/app",
+      "Vista observada; operación sin verificar",
+      " Ventanas 3.7; Fuentes y calidad CPM; Ventanas detectadas; Actividades candidatas de impacto; Lineamientos RAG aplicados",
+      "audit/maintenance_preparer (reintento).json #13"
+    ]
+  ],
+  "codes": [
+    [
+      "PPMIS-PCM-PJM-001",
+      "Meeting Minutes",
+      "Sin función utilizable en la entrada observada",
+      "Preparar un acta con asistentes, decisión, responsable y fecha.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:391",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-007",
+      "Meeting Minutes",
+      "Sin función utilizable en la entrada observada",
+      "Seguir un compromiso del acta hasta su cierre por el responsable.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:391",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-002",
+      "Communications",
+      "Sin función utilizable en la entrada observada",
+      "Registrar correspondencia, consecutivo, destinatario y respuesta.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:392",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-008",
+      "Communications",
+      "Sin función utilizable en la entrada observada",
+      "Vincular la carta con un contrato y seguir el vencimiento.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:392",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-003",
+      "Issues",
+      "Sin función utilizable en la entrada observada",
+      "Crear un asunto, asignar prioridad, responsable y vencimiento.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:393",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-009",
+      "Issues",
+      "Sin función utilizable en la entrada observada",
+      "Escalar, resolver y cerrar el asunto con su evidencia.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:393",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-004",
+      "Lessons Learned",
+      "Sin función utilizable en la entrada observada",
+      "Clasificar, aprobar y publicar una lección aprendida.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:394",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-010",
+      "Lessons Learned",
+      "Sin función utilizable en la entrada observada",
+      "Recuperar la lección desde otro proyecto autorizado.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:394",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-005",
+      "Punch List Items",
+      "Sin función utilizable en la entrada observada",
+      "Asignar un pendiente de calidad y verificar la corrección.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:395",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-011",
+      "Punch List Items",
+      "Sin función utilizable en la entrada observada",
+      "Aprobar o devolver un pendiente de entrega como receptor.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:395",
+      2
+    ],
+    [
+      "PPMIS-PCM-PJM-006",
+      "AI Assistant",
+      "Sin función utilizable en la entrada observada",
+      "Si está habilitado en el clon, contrastar una consulta con datos",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:396",
+      2
+    ],
+    [
+      "PPMIS-PCM-SCM-001",
+      "BIM Manager",
+      "Parcial: apertura observada",
+      "Abrir un modelo y seguir un objeto por versión, ubicación y vínculo",
+      "No se acreditó la transacción completa",
+      "Catálogo y menú",
+      3
+    ],
+    [
+      "PPMIS-PCM-SCM-002",
+      "Scope Items",
+      "Sin función utilizable en la entrada observada",
+      "Verificar la cantidad, unidad y versión aprobada del ítem.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:404",
+      2
+    ],
+    [
+      "PPMIS-PCM-SCM-003",
+      "Strategy & Path of Execution",
+      "Parcial: apertura observada",
+      "Configurar una secuencia de frentes y revisar qué restricciones",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:405",
+      3
+    ],
+    [
+      "PPMIS-PCM-SCM-004",
+      "Plan Items",
+      "Sin función utilizable en la entrada observada",
+      "Repartir cantidades entre unidades sin duplicar el total.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:406",
+      2
+    ],
+    [
+      "PPMIS-PCM-SCM-005",
+      "Work Packages",
+      "Parcial: apertura observada",
+      "Vincular un paquete con actividades y materiales. Verificar",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:408",
+      3
+    ],
+    [
+      "PPMIS-PCM-SCM-006",
+      "Scope Changes",
+      "Parcial: apertura observada",
+      "Solicitar un cambio y comparar la versión aprobada con la anterior y",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:413",
+      3
+    ],
+    [
+      "PPMIS-PCM-DCM-001",
+      "Document Approval",
+      "Sin función utilizable en la entrada observada",
+      "Remitir una versión a revisión, devolverla y aprobar la siguiente",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:489",
+      2
+    ],
+    [
+      "PPMIS-PCM-DCM-002",
+      "Submittals",
+      "Sin función utilizable en la entrada observada",
+      "Seguir el envío del contratista, su respuesta y nueva revisión hasta el",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:490",
+      2
+    ],
+    [
+      "PPMIS-PCM-SCH-001",
+      "Activity Sheet",
+      "Parcial: apertura observada",
+      "Filtrar actividades y probar fechas, relaciones y edición.",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:422",
+      3
+    ],
+    [
+      "PPMIS-PCM-SCH-002",
+      "Schedule",
+      "Parcial: apertura observada",
+      "Consultar la línea base y la actualización. Identificar cómo se importa",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:423",
+      3
+    ],
+    [
+      "PPMIS-PCM-SCH-003",
+      "4D Model",
+      "Sin función utilizable en la entrada observada",
+      "Cambiar la fecha y verificar el objeto 3D y su actividad.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:424",
+      2
+    ],
+    [
+      "PPMIS-PCM-SCH-004",
+      "Schedule Changes",
+      "Sin función utilizable en la entrada observada",
+      "Rastrear las fechas modificadas hasta la aprobación.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:425",
+      2
+    ],
+    [
+      "PPMIS-PCM-CSM-001",
+      "Cost Items",
+      "Parcial: apertura observada",
+      "Vincular la partida con alcance, cuenta y presupuesto.",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:432",
+      3
+    ],
+    [
+      "PPMIS-PCM-CSM-002",
+      "Estimates",
+      "Sin función utilizable en la entrada observada",
+      "Recalcular una estimación a partir de cantidades y tarifas.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:433",
+      2
+    ],
+    [
+      "PPMIS-PCM-CSM-003",
+      "Budget",
+      "Parcial: apertura observada",
+      "Conciliar presupuesto inicial, vigente y reservas aprobadas.",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:434",
+      3
+    ],
+    [
+      "PPMIS-PCM-CSM-004",
+      "Fund",
+      "Parcial: apertura observada",
+      "Comprobar el origen y el saldo de fondos del proyecto.",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:435",
+      3
+    ],
+    [
+      "PPMIS-PCM-CSM-005",
+      "Cash Flow",
+      "Sin función utilizable en la entrada observada",
+      "Seguir la distribución temporal y comprobar qué importes son plan,",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:436",
+      2
+    ],
+    [
+      "PPMIS-PCM-CSM-006",
+      "Budget Changes",
+      "Sin función utilizable en la entrada observada",
+      "Verificar la variación aprobada en las cuentas afectadas.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:437",
+      2
+    ],
+    [
+      "PPMIS-PCM-CSM-007",
+      "Budget Transfer",
+      "Sin función utilizable en la entrada observada",
+      "Transferir entre cuentas y conciliar el total controlado.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:438",
+      2
+    ],
+    [
+      "PPMIS-PCM-RSK-001",
+      "Risk Register",
+      "Sin función utilizable en la entrada observada",
+      "Registrar causa, evento, efecto, propietario, respuesta y fecha.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:445",
+      2
+    ],
+    [
+      "PPMIS-PCM-RSK-002",
+      "Risk Evaluation Matrix",
+      "Sin función utilizable en la entrada observada",
+      "Aplicar escalas de probabilidad e impacto. Abrir el detalle de la",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:446",
+      2
+    ],
+    [
+      "PPMIS-PCM-RSK-003",
+      "Risk Quantification Analysis",
+      "Sin función utilizable en la entrada observada",
+      "Rastrear una estimación de incertidumbre de costo o plazo hasta sus",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:447",
+      2
+    ],
+    [
+      "PPMIS-PCM-RSK-004",
+      "Contingency Quantification",
+      "Sin función utilizable en la entrada observada",
+      "Trazar la contingencia hasta la exposición y su versión.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:448",
+      2
+    ],
+    [
+      "PPMIS-PCM-PPM-001",
+      "Measuring Progress",
+      "Parcial: apertura observada",
+      "Medir una cantidad y verificar su aprobación en el período.",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:468",
+      3
+    ],
+    [
+      "PPMIS-PCM-PPM-002",
+      "Earned Value Analysis",
+      "Sin función utilizable en la entrada observada",
+      "Conciliar valor planificado, ganado y costo real con un corte común y",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:469",
+      2
+    ],
+    [
+      "PPMIS-PCM-RSM-001",
+      "Master Rate Sheet",
+      "Parcial: apertura observada",
+      "Localizar la tarifa por recurso, vigencia y moneda. Comprobar la vía",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:475",
+      3
+    ],
+    [
+      "PPMIS-PCM-CLM-001",
+      "Reclamaciones",
+      "Parcial: apertura observada",
+      "Vincular evento, fundamento, evidencia e impacto con la decisión y",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:481",
+      3
+    ],
+    [
+      "PPMIS-PCM-CLM-002",
+      "Ventanas 3.7",
+      "Parcial: apertura observada",
+      "Abrir dos cortes de análisis, revisar ruta crítica, eventos y",
+      "No se acreditó la transacción completa",
+      "frontend/src/navigation/applicationNavigation.ts:482",
+      3
+    ],
+    [
+      "PPMIS-PCM-PRC-001",
+      "Request for Bid",
+      "Sin función utilizable en la entrada observada",
+      "Preparar una solicitud de cotización de prueba, revisar las ofertas y",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:455",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-002",
+      "Contracts",
+      "Sin función utilizable en la entrada observada",
+      "Consultar contrato vigente, obligaciones y requisitos de cierre.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:456",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-003",
+      "Contracts Changes",
+      "Sin función utilizable en la entrada observada",
+      "Evaluar una modificación en valor o plazo. Seguir el efecto en la",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:457",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-004",
+      "Contract Payments",
+      "Sin función utilizable en la entrada observada",
+      "Relacionar solicitud, certificado, retención, pago externo y saldo.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:458",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-005",
+      "Purchase Order",
+      "Sin función utilizable en la entrada observada",
+      "Preparar una compra y verificar su aprobación y emisión local.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:459",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-006",
+      "PO Changes",
+      "Sin función utilizable en la entrada observada",
+      "Revisar la versión de la orden y el ajuste de precio y plazo.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:460",
+      2
+    ],
+    [
+      "PPMIS-PCM-PRC-007",
+      "PO Payments",
+      "Sin función utilizable en la entrada observada",
+      "Vincular factura y referencia de pago. Verificar retenciones y saldo",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:461",
+      2
+    ],
+    [
+      "PPMIS-FAM-ASM-001",
+      "Asset Inventory",
+      "Sin función utilizable en la entrada observada",
+      "Verificar equipo, ubicación y custodio tras la entrega.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:503",
+      2
+    ],
+    [
+      "PPMIS-FAM-ASM-002",
+      "Asset Warranty",
+      "Sin función utilizable en la entrada observada",
+      "Comprobar proveedor, cobertura, vigencia y fecha inicial.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:504",
+      2
+    ],
+    [
+      "PPMIS-FAM-ASM-003",
+      "Asset Meter",
+      "Sin función utilizable en la entrada observada",
+      "Consultar la lectura por activo y medidor. Seguir el acumulado antes",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:505",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-001",
+      "Service Request",
+      "Sin función utilizable en la entrada observada",
+      "Crear un aviso y consultar la respuesta como solicitante.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:512",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-002",
+      "Work Order Request",
+      "Sin función utilizable en la entrada observada",
+      "Verificar la decisión explícita que origina la orden.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:513",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-003",
+      "Preventive Work order",
+      "Sin función utilizable en la entrada observada",
+      "Seguir una obligación preventiva hasta la orden, su asignación,",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:514",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-004",
+      "Corrective Work order",
+      "Sin función utilizable en la entrada observada",
+      "Vincular una falla con la orden. Verificar retrabajo, cierre y retorno",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:515",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-005",
+      "Preventive Maintenance",
+      "Sin función utilizable en la entrada observada",
+      "Consultar las siguientes fechas y cruces de contador. Verificar",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:516",
+      2
+    ],
+    [
+      "PPMIS-FAM-MTM-006",
+      "Job Plans",
+      "Sin función utilizable en la entrada observada",
+      "Abrir la plantilla y verificar tareas, recursos y criterios.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:517",
+      2
+    ],
+    [
+      "PPMIS-FAM-CAM-001",
+      "Facility Inspections",
+      "Sin función utilizable en la entrada observada",
+      "Vincular el hallazgo con una corrección y su verificación.",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:524",
+      2
+    ],
+    [
+      "PPMIS-FAM-CAM-002",
+      "Facility Condition Assessment",
+      "Sin función utilizable en la entrada observada",
+      "Registrar una evaluación de condición y seguir sus efectos en vida",
+      "El destino genérico renderiza solo el título",
+      "frontend/src/navigation/applicationNavigation.ts:525",
+      2
+    ]
+  ],
+  "processes": [
+    [
+      "P01",
+      "Activación",
+      "Autorización y proyecto canónico",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P02",
+      "Configuración",
+      "Perfil publicado y período",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P03",
+      "Líneas base",
+      "Versiones de alcance, tiempo y costo",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P04",
+      "Plan de ejecución",
+      "Decisión de liberar paquete",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P05",
+      "Ingeniería y compras",
+      "Entregable, compra y contrato",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P06",
+      "Ejecución de obra",
+      "Parte de campo y calidad",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P07",
+      "Avance",
+      "Aprobación en el período",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P08",
+      "Actualización",
+      "Costos, P6 y recursos",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P09",
+      "Riesgos y cambios",
+      "Riesgo, asunto, cambio y aplicación",
+      "Parcial: corte en el primer registro",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P10",
+      "Pronóstico",
+      "Costo por completar y al cierre",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P11",
+      "Informes",
+      "Cifra al período con fuente",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P12",
+      "Puesta en marcha",
+      "Prueba y aceptación por sistema",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P13",
+      "Entrega de activos",
+      "Pendientes y recepción del activo",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ],
+    [
+      "P14",
+      "Cierre de proyecto",
+      "Obligaciones y aceptación final",
+      "Sin verificación integral",
+      "No inferir cierre por presencia del módulo"
+    ]
+  ],
+  "evidence": [
+    [
+      "audit/maintenance_preparer.json",
+      41559,
+      "fd419df6dc1bf16be2fd05a5f61f9f4333c170b308c322218538a59009d00c20",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader.json",
+      41145,
+      "e6ac028a3d12b944cb6d371de3b1b4f99a2af23935ed5b647fa1cb3e209dd82b",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer (reintento).json",
+      3966,
+      "04af108ff578f9c5acaedc5b39b1ef710c9b5125e1929b3e09b657350d19caeb",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/clone.txt",
+      21,
+      "0f39dfb2a6611cf4578b96e9184a94fe71bc6e67242ac8e69d6787dd64ae21fe",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/browser.xml",
+      552,
+      "99a1b4e888e1493701a2ef4021d11e2b9622095f309400c33572abbb324e6081",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/componentes.xml",
+      11495,
+      "33e77a4b02aa95d97859ce25eaaa378da81f340405e40c119db416f39be247c8",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/contraste.json",
+      1886,
+      "b7168b80db0901173f6654583e2dff4a9ae140cdd2657ef39820b1b224560290",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/contraste.xml",
+      433,
+      "19eae7696249cef25c48733242b81c2434943d531863a1cc5ca41f90cafde3c6",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/reintento.xml",
+      441,
+      "8e40737a31b13eefc2a8b3e641413698bdd298e171762333daf739cee78bd7bf",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/contraste-Issues.png",
+      79847,
+      "94141989b19557cc5b3055b03a5bf8bc2375d35a40bb1d08eaf215ba051b4b97",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/contraste-Risk-Register.png",
+      79437,
+      "f24d373a6bf00a958de92a012e59dd43022370de51d9bc8dc92b25e64d6fd5df",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer-26.png",
+      46118,
+      "a9dec79e806e0e0e2837466751d0ec5291efde0b2e8db3d071ae3e5e9d024aab",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer-31.png",
+      45411,
+      "5d2620b3cd89400419276b8be23561e87489883e368b7bb662398d4e32f901e5",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer-32.png",
+      46735,
+      "1275ee115dd85c22a4e54b9f50209d64ac18a67c842eeef3c08fa5e99b58b335",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer-5.png",
+      102211,
+      "37d5a48a4660d2a738d832dd3cdcaa3e8b618bb8485d575f7278fd09edf09d86",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_preparer-menu.png",
+      79391,
+      "7d891534eca0f2dbbcdc9a1ff95be233920ec0e1ca082c71963efc0084552849",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader-26.png",
+      45959,
+      "9aba2bfb2b90a34fb2cc984aa89bd9d75c84d6dcc8bd25fd3af5ac1a4a2667c0",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader-31.png",
+      45251,
+      "f3bcaba56bbedebb5ac330425c182c4a646db1eec14285090ac6e231b5fa8509",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader-32.png",
+      46595,
+      "b67921580dedc68a7a624121c977048302a3bf9bdb6ca3a241c370b46fb4efd4",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader-5.png",
+      48403,
+      "39f06688453a6f99158405b9d4c15da75078d8790892f6042db1e4e8ed5227f9",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/maintenance_reader-menu.png",
+      79248,
+      "9f6a65e6eb3241ef6a18ca818530339a7e64fc09532d6d3dbfbe29ce699a2c70",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/matrix.png",
+      18515,
+      "53464a8a9616e1835a0703266ed3e67409f139246860264fb09886b526d76db3",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/page-1.png",
+      97443,
+      "8d07ab536dee8f9fd36179c7d6cf84ee3c84a0c9dfb30b8500ff9d60860a7f88",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/page-2.png",
+      112127,
+      "80e6fda89b73e1310712e6af223cd48840ac67dca2796c829017b7d6e8bd0da5",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/page-3.png",
+      90602,
+      "c548f0089207ab207e774b4a6c6ef6072d5a76c4faac95f1b8c05730c82e7dc3",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "O4B1/pg-final.xml",
+      370,
+      "3a2a83cd76fb9f8d6544b898fdde23cb75790d0b869435a12e6acf8f5efe824a",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "O4B1/ui.xml",
+      5539,
+      "8052c97b854a26e7667622c00d0dd88e0e9796ec9a331c507f763209d7c7828b",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "O4B1/primer-intento.json",
+      748,
+      "41e404e41b693c8ddc88db2d451b033e8b28cfb1df4003cc47f63896c1c68e58",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/catalogo.json",
+      14897,
+      "0fb83194d9227283c40b1691df4b98c1ec5e0d0cc099af590a55326013471c14",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "audit/procesos.json",
+      1946,
+      "a9e4c0249c3123d085ddc1a6b1ba33e8cb661f881187877c5acd651fe502a4a0",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "O4B1/contraste.sql",
+      441,
+      "4bc4736baebf3cb0eec93ce36282681588b317bf37cc11b40fce2cc1907a3de3",
+      "2026-12-10T20:44:37.257358+00:00"
+    ],
+    [
+      "O4B1/resultado.txt",
+      81,
+      "0959d8a5b3a5e6edc86fd17a8433b17b80698cd45f9a4f933ae83183bc5da1f0",
+      "2026-12-10T20:44:37.257358+00:00"
+    ]
+  ]
+}

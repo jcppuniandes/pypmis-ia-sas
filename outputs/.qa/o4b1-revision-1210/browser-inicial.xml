@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="33.208233">
+<testsuite name="maintenance-recurrence-revalidation.spec.ts" timestamp="2026-12-10T20:15:33.507Z" hostname="chromium" tests="1" failures="0" skipped="0" time="25.719" errors="0">
+<testcase name="O4B1: abrir recurrencia, consultar obligaciones y verificar las acciones de contador" classname="maintenance-recurrence-revalidation.spec.ts" time="25.719">
+</testcase>
+</testsuite>
+</testsuites>

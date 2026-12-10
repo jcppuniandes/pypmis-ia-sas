@@ -1,0 +1,101 @@
+{
+  "projection": {
+    "samples": [
+      {
+        "ms": 1097.15,
+        "bytes": 428,
+        "statements": 72,
+        "rows": 3,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 754.31,
+        "bytes": 428,
+        "statements": 72,
+        "rows": 3,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 670.12,
+        "bytes": 428,
+        "statements": 72,
+        "rows": 3,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      }
+    ],
+    "median_ms": 754.31,
+    "path": "/recurrence/rules/1/preview"
+  },
+  "recovery_history": {
+    "samples": [
+      {
+        "ms": 207.14,
+        "bytes": 1998,
+        "statements": 21,
+        "rows": 2,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 202.63,
+        "bytes": 1998,
+        "statements": 21,
+        "rows": 2,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 218.83,
+        "bytes": 1998,
+        "statements": 21,
+        "rows": 2,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      }
+    ],
+    "median_ms": 207.14,
+    "path": "/task-recovery/24"
+  },
+  "compliance": {
+    "samples": [
+      {
+        "ms": 378.69,
+        "bytes": 1420,
+        "statements": 21,
+        "rows": 6,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 235.68,
+        "bytes": 1420,
+        "statements": 21,
+        "rows": 6,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      },
+      {
+        "ms": 237.62,
+        "bytes": 1420,
+        "statements": 21,
+        "rows": 6,
+        "sql_verbs": [
+          "SELECT"
+        ]
+      }
+    ],
+    "median_ms": 237.62,
+    "path": "/recurrence/calendar-compliance"
+  }
+}

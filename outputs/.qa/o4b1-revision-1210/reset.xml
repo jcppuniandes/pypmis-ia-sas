@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="77.727" timestamp="2026-12-10T15:21:42.718504-05:00" hostname="LAPTOP-4TR3E31D"><testcase classname="tests.test_o4b1_counter_reset_pg" name="test_physical_reset_persists_balance_and_original_readings" time="6.900" /></testsuite></testsuites>

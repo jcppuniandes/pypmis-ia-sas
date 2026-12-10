@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="65.70423199999999">
+<testsuite name="operational-audit-retry.spec.ts" timestamp="2026-12-10T20:41:46.398Z" hostname="chromium" tests="1" failures="0" skipped="0" time="42.958" errors="0">
+<testcase name="Repetir las opciones con contador usando la etiqueta visible" classname="operational-audit-retry.spec.ts" time="42.958">
+</testcase>
+</testsuite>
+</testsuites>

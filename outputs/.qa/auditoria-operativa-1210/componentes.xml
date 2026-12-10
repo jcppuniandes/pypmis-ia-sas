@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="42" failures="0" errors="0" time="58.247">
+    <testsuite name="src/navigation/applicationNavigation.test.ts" timestamp="2026-12-10T20:39:13.405Z" hostname="LAPTOP-4TR3E31D" tests="5" failures="0" errors="0" skipped="0" time="0.0567563">
+        <testcase classname="src/navigation/applicationNavigation.test.ts" name="application navigation composition &gt; keeps the Schedule canonical workspace boundary explicit without deleting legacy schedule adapters" time="0.0143177">
+        </testcase>
+        <testcase classname="src/navigation/applicationNavigation.test.ts" name="application navigation composition &gt; reuses canonical Workspace navigation for Operational Setup and the existing ADMIN process configuration" time="0.0064295">
+        </testcase>
+        <testcase classname="src/navigation/applicationNavigation.test.ts" name="application navigation composition &gt; uses one strategic source and preserves the alternate project/commercial modules" time="0.012269">
+        </testcase>
+        <testcase classname="src/navigation/applicationNavigation.test.ts" name="application navigation composition &gt; does not duplicate strategic configuration under platform administration" time="0.005948">
+        </testcase>
+        <testcase classname="src/navigation/applicationNavigation.test.ts" name="application navigation composition &gt; projects Wave 2A USER transactions and ADMIN Bucket configuration from the canonical strategic blueprint" time="0.0101523">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/cost-foundation/costFoundation.test.tsx" timestamp="2026-12-10T20:39:13.426Z" hostname="LAPTOP-4TR3E31D" tests="36" failures="0" errors="0" skipped="0" time="8.3985319">
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Foundation workspace and authority boundaries &gt; includes explicit commercial adoption without funding/payment controls" time="2.0161135">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Foundation workspace and authority boundaries &gt; shows deferred accrual contract without functional mutation form" time="1.1682926">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Foundation workspace and authority boundaries &gt; hides mutation forms from read-only actors" time="0.5941132">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Foundation workspace and authority boundaries &gt; keeps an archived Workspace read-only even when role permissions include edit" time="0.4130241">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Foundation workspace and authority boundaries &gt; presents backend failures without an empty working-looking Cost UI" time="0.035733">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; creates CBS through the dedicated Cost writer" time="0.16197">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; updates CBS with the selected record ETag and not Schedule" time="0.1013136">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; uses published Cost Code dictionary rather than unconfigured categories" time="0.0673059">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; requires explicit owner for a Control Account" time="0.0951397">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; maps SCOPE explicitly without changing its source" time="0.1893164">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; maps PLAN explicitly without changing its source" time="0.103694">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; maps PACKAGE explicitly without changing its source" time="0.1024959">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; maps WBS from immutable Schedule version" time="0.1911901">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; maps ACTIVITY from immutable Schedule version" time="0.2117532">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost structure and explicit source-first mappings &gt; requires one explicit Cost target before saving mappings" time="0.0652841">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; constructs resource-aware APU components, not a direct approved Budget" time="0.4093571">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; shows rates as immutable published historical records" time="0.1536712">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; creates Budget with explicit pricing date and source references" time="0.3188312">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; creates Scope × APU candidate using original quantity authority and Budget ETag" time="0.3818403">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; performs governed DRAFT Budget lifecycle transition" time="0.1218163">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; performs governed SUBMITTED Budget lifecycle transition" time="0.064613">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; performs governed UNDER_REVIEW Budget lifecycle transition" time="0.0558581">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; approved Budget exposes successor but no editable candidate" time="0.0551614">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="APU, rates, currency and budget candidates &gt; never displays a sum for currencies without governed FX" time="0.0017915">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Baseline and phasing governance &gt; creates baseline only from approved Budget selector" time="0.015782">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Baseline and phasing governance &gt; approves baseline with explicit independent command and ETag" time="0.0461798">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Baseline and phasing governance &gt; phases using existing Activity dates without manual date authority" time="0.0587674">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Baseline and phasing governance &gt; does not expose published period as a phasing mutation target" time="0.0292769">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Cost Baseline and phasing governance &gt; approved baseline is absent from editable phasing targets" time="0.0247268">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; recognizes Actual independently with source record ETag" time="0.1020806">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; excludes published O1A periods from Actual import" time="0.0572147">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; verifies projection independently, without Contract award" time="0.1659034">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; exposes all four governed inclusion modes" time="0.2629031">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; publishes FX with exact record ETag and no historical overwrite" time="0.0714484">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; publishes Cost configuration via dedicated ADMIN authority" time="0.43187">
+        </testcase>
+        <testcase classname="src/features/cost-foundation/costFoundation.test.tsx" name="Recognition, reconciliation and administrative separation &gt; overview retains Forecast/Progress/Treasury boundaries" time="0.043665">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/workspace-context/WorkspaceOperationalPage.test.tsx" timestamp="2026-12-10T20:39:13.454Z" hostname="LAPTOP-4TR3E31D" tests="1" failures="0" errors="0" skipped="0" time="1.9306667">
+        <testcase classname="src/features/workspace-context/WorkspaceOperationalPage.test.tsx" name="WorkspaceOperationalPage &gt; renders the backend-derived Header, Breadcrumb, Navigator and planned state" time="1.9274477">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+    </testsuite>
+</testsuites>

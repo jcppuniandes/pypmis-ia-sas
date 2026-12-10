@@ -1,0 +1,23 @@
+{
+  "commit_base": "cf4b1a2faa1e8f2170527ebdf8130558425c488e",
+  "utc": "2026-12-10T19:56:48.636735+00:00",
+  "files": {
+    "backend/alembic/versions/20261210_0085_pm_recurrence.py": "c58a2f79b0828727d1b9cf34861890749069f04c15674e3024380f65667ed030",
+    "backend/alembic/versions/20261210_0086_recurrence_decisions.py": "03fa6b62c03d146d4326dc92a96b4276b6a94b7b97d5ca7c6b415d7f1cbf6a97",
+    "backend/alembic/versions/20261210_0087_task_successors.py": "3b4bcbe7992ccb684878c45b08b2b698a5dc79f0badd324d09dc775ebd7f0394",
+    "backend/alembic/versions/20261210_0088_counter_segments.py": "e3e8b1c9f9bb76e4b407a07daf259de466aa19007040ac9da631ac885f53511f",
+    "backend/app/modules/maintenance_management/counter.py": "9dfbcafc62f369cbc54811c234835b771dc59343368bfce15032313e0756269f",
+    "backend/app/modules/maintenance_management/recovery.py": "0f2ad1210c92fcee37551ad2d25b48c30de4dd0386d8fdcc391b7dae2da04bd9",
+    "backend/app/modules/maintenance_management/recurrence.py": "633793072c24cf888cb5cda15157fb1a32318b85e6c51db61e358a7fc5e37c6e",
+    "backend/app/modules/maintenance_management/recurrence_api.py": "f4b9dce08d4e66e6f185da4084631ecc585995d5fdf7c2364940f253989e74fe",
+    "backend/app/modules/maintenance_management/router.py": "fcf2b0505650d8fb2130983403a136c34dab5b794642a53554cea517f80069ab",
+    "backend/app/modules/maintenance_management/schemas.py": "29fcebc26ea4af45861a0e0ebc083fdd1eb1e095596c6228e25ca1bcd1595d3c",
+    "backend/app/modules/maintenance_management/service.py": "811ba05604793c6b4a9072f6cc7d63af636cb32171cbbb61605f165921cd10d7",
+    "backend/tests/conftest.py": "162bb07bcdaa2b5e594919ac6ff5c4c58bb048ef03f0fb3a22703267a178743e",
+    "backend/tests/test_recurrence_o4b1.py": "98291117cb619fa4d51489dcefe2e545f40286d0910671626c521acbba7a8efb",
+    "backend/tests/test_recurrence_o4b1_pg.py": "74623013cf8a69afee3492b3462d966daf39a8239539f70cc404d7e2b3fd7bb7",
+    "frontend/src/features/maintenance-management/CalendarRules.tsx": "74ca2cafd93c4a000c7fe09ef9e12fa490ff9510228e9aec22c890882095e9fb",
+    "frontend/src/features/maintenance-management/MaintenanceManagementWorkspace.tsx": "f48649bf4b49a2f628a06e03111d568f4b67e8864091b8350914487c14fdce1a",
+    "frontend/src/features/maintenance-management/forms.ts": "74afb6992180a171bf3214c606361ffcea24c49847cc52dcdc3980db4f73d712"
+  }
+}

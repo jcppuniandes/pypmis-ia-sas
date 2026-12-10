@@ -39,6 +39,11 @@ else:
     os.environ["DATABASE_URL"] = f"sqlite:///{test_db_path.as_posix()}"
 o2c_explicit_fixture = (
     (
+        os.getenv("O4B1_PG") == "isolated"
+        and postgres_test_url == "postgresql+psycopg://o4a:o4a@127.0.0.1:5571/o4b1_validation_1210"
+    )
+    or
+    (
         os.getenv("PYPMIS_O2C_FIXTURE") == "disposable-only"
         and postgres_test_url
         in {

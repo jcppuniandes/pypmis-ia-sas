@@ -2664,10 +2664,33 @@ td span {
   overscroll-behavior: contain;
 }
 
+.workspaceContextMenu {
+  border-bottom: 1px solid #d8dee5;
+  color: #344450;
+}
+
+.workspaceContextMenu > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 5px 8px;
+  width: fit-content;
+}
+
+.workspaceContextBody {
+  display: grid;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.workspaceContextBody > section {
+  margin: 0;
+  width: 100%;
+}
+
 .projectDashboardArea {
   align-content: start;
   display: grid;
-  gap: 14px;
+  gap: 6px;
   min-height: 0;
   min-width: 0;
 }

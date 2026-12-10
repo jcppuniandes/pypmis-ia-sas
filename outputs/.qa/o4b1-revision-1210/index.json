@@ -1,0 +1,1026 @@
+{
+  "entries": [
+    {
+      "file": "inicial/final-pg.xml",
+      "sha256": "cae0e8a0697eeeccc15df5cb70d0e326e69d41c8470582bc1136ebf1f723a8c8",
+      "bytes": 16268,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/run2.xml",
+      "sha256": "2b320449d99e8eea4868d228149f02a349028630ab74c465e2a1d4a5c92a359a",
+      "bytes": 1332,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/run3.xml",
+      "sha256": "085d8cd4475a897489466c3696502238de86b901e1be825d84fe09ce176e1fbe",
+      "bytes": 16268,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/run4.xml",
+      "sha256": "960cccc228243af0a90698f057cf1560f50060b0257e724af29cc78cfd5763af",
+      "bytes": 16268,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/ui-final.xml",
+      "sha256": "a6eb885c42d913f8c4f22d7f87d0e22bab42657368ff4214aefd4c793376e064",
+      "bytes": 5536,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/ui.xml",
+      "sha256": "bb4d6c1e9dbf27f07a8414ab97f526f5e53769e9c5ed7295b1e1418a84133042",
+      "bytes": 5539,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/decision.json",
+      "sha256": "4707286e42193fab3378e11e2392f0e3845adff88ae271f74a9e0ae9553f3d43",
+      "bytes": 671,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/sql.json",
+      "sha256": "84dd258881b2d3455220fec18a5d8843ae9e36a970b522b465edfd10c347d725",
+      "bytes": 890,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "inicial/source.json",
+      "sha256": "6d2ef0bba29c033a7b6d19f64caf7e7743146c44dcc1def6009415b2a79e8101",
+      "bytes": 2348,
+      "run": "inicial",
+      "utc": "2026-12-10T19:57:19.794679+00:00",
+      "control": "Histórico"
+    },
+    {
+      "file": "actual/checks.xml",
+      "sha256": "02baba5b34af7d52f5995380a54a2ff696e6ca309511afae6189b9eab6140559",
+      "bytes": 1474,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "checks.xml"
+    },
+    {
+      "file": "actual/metrics.xml",
+      "sha256": "c5708cc768262b1094b9e34746df0d3710b6ff1859a74920769275d9d09954d3",
+      "bytes": 328,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "metrics.xml"
+    },
+    {
+      "file": "actual/metrics.json",
+      "sha256": "830df6df68ab7eb95a9d6fbfe93d13409fb06066c35834eca494b0da7bc916bd",
+      "bytes": 1870,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "metrics.json"
+    },
+    {
+      "file": "actual/kpi.sql.txt",
+      "sha256": "51777bc6cd6cea7a4fccd50bac1fa938d4bb0f265e0b0c5a32ada5fcc897051e",
+      "bytes": 2097,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "kpi.sql.txt"
+    },
+    {
+      "file": "actual/contador.png",
+      "sha256": "b65eca7da9a25899d6442ca83bf02955d1444d980cca80b9ecfe6848c6d16b01",
+      "bytes": 111573,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "contador.png"
+    },
+    {
+      "file": "actual/cumplimiento.png",
+      "sha256": "14e53805b2e764bc4eeac95d6c8d2638a1ebb9d0d51d0efaf1ab087a3f7102ee",
+      "bytes": 108009,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "cumplimiento.png"
+    },
+    {
+      "file": "actual/autorizacion.png",
+      "sha256": "d65ff5dd1f63df8239bde62e29936d0ed1dc2a5f6ad64c61220245b73aa26e00",
+      "bytes": 105970,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "autorizacion.png"
+    },
+    {
+      "file": "actual/chromium.json",
+      "sha256": "979dd5f1e379a227498ad269644f8d3f9f097254c781e9ef003dba0de34ad5fd",
+      "bytes": 172,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "chromium.json"
+    },
+    {
+      "file": "actual/browser.xml",
+      "sha256": "1aedd15fedafd3c8b37eb3ebf296315495dbda388c4363465df937aa0c78dfea",
+      "bytes": 527,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "browser.xml"
+    },
+    {
+      "file": "actual/browser-inicial.xml",
+      "sha256": "e61b90bc7525825e808642083de74f4364197ec2dee81b2e77c6d977f80dc886",
+      "bytes": 519,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "browser-inicial.xml"
+    },
+    {
+      "file": "actual/ui.xml",
+      "sha256": "e48df2479ec9352503ae7e140b9058b86e0a39c5595b32ec1f425acac723e1b9",
+      "bytes": 5537,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "ui.xml"
+    },
+    {
+      "file": "actual/native.xml",
+      "sha256": "b6dd1bea1a37333a07b6bead0726e9d7a4776842bccf142d52176193c1a0672e",
+      "bytes": 15273,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "native.xml"
+    },
+    {
+      "file": "actual/migration.json",
+      "sha256": "66dd755f110ecf3dcfd330bbeeec27a32afe388fb0a706abbfc9b02340edc38d",
+      "bytes": 2967,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "migration.json"
+    },
+    {
+      "file": "actual/guard.json",
+      "sha256": "fc1d4c0c180aa5b656c44f9153491e424d10fbbdb65884d678d5f6e6dcf79d30",
+      "bytes": 648,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "guard.json"
+    },
+    {
+      "file": "actual/reset.xml",
+      "sha256": "941979820ca8706b1f18193031d388df63fe8893f4e6812e6be1ada5d3a1e73d",
+      "bytes": 368,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "reset.xml"
+    },
+    {
+      "file": "actual/reset.json",
+      "sha256": "06dd2ceb99f773ae0d418826cef5447d8520c66a40baa5d1508213d5fcf64029",
+      "bytes": 150,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "reset.json"
+    },
+    {
+      "file": "actual/contraste.sql",
+      "sha256": "c8c93ea77c66f96049a44a2c2da76806c07e0f74630893a1f70ecdb078e3be33",
+      "bytes": 1518,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "contraste.sql"
+    },
+    {
+      "file": "actual/codigo.json",
+      "sha256": "08d4600e5bb205f3fd6d92f092087f12338106a2836ec55c747eeb8f71a0a2bd",
+      "bytes": 3937,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "codigo.json"
+    },
+    {
+      "file": "actual/ejecuciones.json",
+      "sha256": "b7a4722bb8218a067aa0831ced2d44c79c7e08363fc331906e0840b373de2220",
+      "bytes": 3305,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "ejecuciones.json"
+    },
+    {
+      "file": "actual/decision.json",
+      "sha256": "7e15f80626fb421883bc4f5e31f9b525d5b79380c54ae07e300421e320d5234b",
+      "bytes": 932,
+      "run": "actual",
+      "utc": "2026-12-10T20:24:23.932017+00:00",
+      "control": "decision.json"
+    }
+  ],
+  "cases": [
+    {
+      "control": "OT/FAIL",
+      "name": "test_competing_commands[same-key]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "OT/FAIL",
+      "name": "test_competing_commands[different-keys]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CAL",
+      "name": "test_calendar_anchor_timezone_and_inclusive_paging[2027-28]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CAL",
+      "name": "test_calendar_anchor_timezone_and_inclusive_paging[2028-29]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_counter_replacement_and_jump",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_counter_rejects_invalid_input[initial0-reading0-h]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_counter_rejects_invalid_input[initial1-reading1-km]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_counter_rejects_invalid_input[initial2-0.1-h]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_counter_rejects_invalid_input[initial3-reading3-h]",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "KPI",
+      "name": "test_obligations_without_orders_and_future_exclusions",
+      "file": "actual/checks.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "PERF",
+      "name": "test_get_read_metrics",
+      "file": "actual/metrics.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B1: abrir recurrencia, consultar obligaciones y verificar las acciones de contador",
+      "file": "actual/browser.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B1: abrir recurrencia, consultar obligaciones y verificar las acciones de contador",
+      "file": "actual/browser-inicial.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > lets the operator reach immutable history beyond the first bounded page",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > exposes requests work orders preventive readings failures execution history and bounded signals",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > does not infer maintenance permissions from O4A or native domains",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > encodes only declared fields and preserves paired canonical subject identities",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > rejects invalid numeric identities and quantities without inventing defaults",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > uses aware timestamps and refuses reversed or equal planning dates",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > keeps each work transition separate and evidence mandatory at technical completion and return",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > records exactly the typed resource selected and drops stale hidden fields",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > keeps 24 digit decimals exact and permits signed condition measurements",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > reads the current executing work version for tasks and usage rather than sending version zero",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > does not record execution against draft work or invent a missing optimistic version",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > does not send an unpaired measured condition value or unit",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > opening the workspace only reads and never provisions or mutates lifecycle",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > read only mode keeps register accessible and hides creation",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > missing read authorization never exposes register or mutation controls",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > creates a request with explicit version zero idempotency and selected canonical asset",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > shows only draft decisions and approval never starts work automatically",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > completion carries technical evidence without offering return before completion",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > shows scoped error without pretending unavailable data is empty or successful",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "UI",
+      "name": "O4B governed maintenance workspace > queries PM signals read only and labels their limited reliability scope",
+      "file": "actual/ui.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_decisions_have_distinct_explicit_source_and_destination[approve-pair0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_decisions_have_distinct_explicit_source_and_destination[start-pair1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_decisions_have_distinct_explicit_source_and_destination[complete-pair2]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_decisions_have_distinct_explicit_source_and_destination[return-service-pair3]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[approve-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[start-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[complete-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[return-service-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[cancel-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[adopt-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-DRAFT]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-IN_PROGRESS]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-COMPLETED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-RETURNED_TO_SERVICE]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_unlisted_or_out_of_sequence_work_transitions_fail_closed[inventory-issue-CANCELLED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_completion_is_not_return_to_service_and_approval_is_not_start",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_same_actor_cannot_make_independent_owner_decision[preparers0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_same_actor_cannot_make_independent_owner_decision[preparers1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_same_actor_cannot_make_independent_owner_decision[preparers2]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_same_actor_cannot_make_independent_owner_decision[preparers3]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_requires_a_positive_canonical_subject[payload0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_requires_a_positive_canonical_subject[payload1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_requires_a_positive_canonical_subject[payload2]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_can_target_asset_or_functional_location_or_explicit_both[subject0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_can_target_asset_or_functional_location_or_explicit_both[subject1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_request_can_target_asset_or_functional_location_or_explicit_both[subject2]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[status-APPROVED]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[created_by-1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[tenant_id-7]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[source_hash-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[actual_cost-100]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[inventory_transaction_id-1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[cmms_writeback-True]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_input_cannot_inject_authority_or_native_write_metadata[p6_activity_id-1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch2]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch3]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch4]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_work_order_rejects_ambiguous_or_unordered_planning_data[patch5]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_schedule_requires_exact_template_and_does_not_become_work_order",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_requires_nonnegative_finite_supported_precision[NaN]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_requires_nonnegative_finite_supported_precision[Infinity]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_requires_nonnegative_finite_supported_precision[-1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_requires_nonnegative_finite_supported_precision[1.000000001]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_requires_nonnegative_finite_supported_precision[True]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_meter_reading_preserves_value_unit_and_timezone_without_creating_work_order",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_condition_value_and_unit_must_be_paired[patch0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_condition_value_and_unit_must_be_paired[patch1]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_failure_event_is_not_a_work_order_or_automatic_work_request",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_usage_requires_exactly_its_typed_canonical_resource[LABOR-resource_user_id]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_usage_requires_exactly_its_typed_canonical_resource[EQUIPMENT-equipment_asset_id]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_usage_requires_exactly_its_typed_canonical_resource[MATERIAL-material_item_id]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_task_execution_completion_and_service_return_require_documentary_evidence",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_compliance_reports_observed_ratio_without_inventing_zero_population_success[0-0-None]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_compliance_reports_observed_ratio_without_inventing_zero_population_success[1-0-0]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_compliance_reports_observed_ratio_without_inventing_zero_population_success[2-1-50]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_compliance_reports_observed_ratio_without_inventing_zero_population_success[3-2-66.67]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_pm_compliance_reports_observed_ratio_without_inventing_zero_population_success[5-5-100]",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "REG-O4B",
+      "name": "test_calendar_governed_http",
+      "file": "actual/native.xml",
+      "state": "PASS"
+    },
+    {
+      "control": "CTR",
+      "name": "test_physical_reset_persists_balance_and_original_readings",
+      "file": "actual/reset.xml",
+      "state": "PASS"
+    }
+  ],
+  "controls": [
+    [
+      "O4B1-CAL",
+      "PARCIAL",
+      "Fin de mes y bisiesto probados en dominio. Falta la revisión prospectiva en navegador.",
+      "actual/checks.xml"
+    ],
+    [
+      "O4B1-OT",
+      "PASS API",
+      "Dos clientes compiten con claves iguales y diferentes. Sin segunda OT activa.",
+      "actual/checks.xml"
+    ],
+    [
+      "O4B1-FAIL",
+      "PARCIAL",
+      "Sucesor único y retorno independiente por API. Falta la cadena con un segundo FAIL y CDE vencida.",
+      "actual/checks.xml"
+    ],
+    [
+      "O4B1-CTR",
+      "PARCIAL",
+      "Reinicio físico por API; falta reemplazo con dos instrumentos y recorrido completo en pantalla.",
+      "actual/reset.xml"
+    ],
+    [
+      "O4B1-KPI",
+      "PARCIAL",
+      "Ejemplo de marzo: 2/4 y 3/4 en SQL. No hay recorrido operativo acreditado para PM-01.",
+      "actual/kpi.sql.txt"
+    ],
+    [
+      "O4B1-PERF",
+      "PARCIAL",
+      "Tres muestras por GET de proyección, historial y cumplimiento. Falta vencimientos.",
+      "actual/metrics.json"
+    ]
+  ]
+}

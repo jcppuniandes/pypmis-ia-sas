@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-10T19:57:19.794679+00:00",
+  "zip_sha256": "39a26cca9111d53a6d0ea189a9606bc5e32b3af68010eb46fec29acd5bd105b9",
+  "evidence": [
+    {
+      "path": "final-pg.xml",
+      "bytes": 16268,
+      "sha256": "cae0e8a0697eeeccc15df5cb70d0e326e69d41c8470582bc1136ebf1f723a8c8"
+    },
+    {
+      "path": "run2.xml",
+      "bytes": 1332,
+      "sha256": "2b320449d99e8eea4868d228149f02a349028630ab74c465e2a1d4a5c92a359a"
+    },
+    {
+      "path": "run3.xml",
+      "bytes": 16268,
+      "sha256": "085d8cd4475a897489466c3696502238de86b901e1be825d84fe09ce176e1fbe"
+    },
+    {
+      "path": "run4.xml",
+      "bytes": 16268,
+      "sha256": "960cccc228243af0a90698f057cf1560f50060b0257e724af29cc78cfd5763af"
+    },
+    {
+      "path": "ui-final.xml",
+      "bytes": 5536,
+      "sha256": "a6eb885c42d913f8c4f22d7f87d0e22bab42657368ff4214aefd4c793376e064"
+    },
+    {
+      "path": "ui.xml",
+      "bytes": 5539,
+      "sha256": "bb4d6c1e9dbf27f07a8414ab97f526f5e53769e9c5ed7295b1e1418a84133042"
+    },
+    {
+      "path": "decision.json",
+      "bytes": 671,
+      "sha256": "4707286e42193fab3378e11e2392f0e3845adff88ae271f74a9e0ae9553f3d43"
+    },
+    {
+      "path": "sql.json",
+      "bytes": 890,
+      "sha256": "84dd258881b2d3455220fec18a5d8843ae9e36a970b522b465edfd10c347d725"
+    },
+    {
+      "path": "source.json",
+      "bytes": 2348,
+      "sha256": "6d2ef0bba29c033a7b6d19f64caf7e7743146c44dcc1def6009415b2a79e8101"
+    }
+  ],
+  "deliverables": {
+    "Informe_tecnico_O4B1.docx": "93682c4d08c39aa100fd1254746ecafc32d3877f81b14f16d4477f2361c98b11",
+    "Informe_tecnico_O4B1.pdf": "3b6673816d985b568d75e03aac2b9deed8ede2d1dd46da02d0b84f083e2a07e6",
+    "Matriz_O4B1.xlsx": "afc2dc45487601bf02b3c6dd164a45c909a0ff5e760b192efe8386bd06eebab8"
+  }
+}

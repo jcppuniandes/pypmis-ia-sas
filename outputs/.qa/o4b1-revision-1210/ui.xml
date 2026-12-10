@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="20" failures="0" errors="0" time="18.688">
+    <testsuite name="src/features/maintenance-management/maintenanceManagement.test.tsx" timestamp="2026-12-10T20:18:19.748Z" hostname="LAPTOP-4TR3E31D" tests="20" failures="0" errors="0" skipped="0" time="5.5447005">
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; lets the operator reach immutable history beyond the first bounded page" time="1.3443998">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; exposes requests work orders preventive readings failures execution history and bounded signals" time="0.0089502">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; does not infer maintenance permissions from O4A or native domains" time="0.0025491">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; encodes only declared fields and preserves paired canonical subject identities" time="0.0027046">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; rejects invalid numeric identities and quantities without inventing defaults" time="0.0074469">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; uses aware timestamps and refuses reversed or equal planning dates" time="0.0053964">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; keeps each work transition separate and evidence mandatory at technical completion and return" time="0.0035481">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; records exactly the typed resource selected and drops stale hidden fields" time="0.0057153">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; keeps 24 digit decimals exact and permits signed condition measurements" time="0.0047819">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; reads the current executing work version for tasks and usage rather than sending version zero" time="0.0106422">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; does not record execution against draft work or invent a missing optimistic version" time="0.0049598">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; does not send an unpaired measured condition value or unit" time="0.0039243">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; opening the workspace only reads and never provisions or mutates lifecycle" time="0.1402618">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; read only mode keeps register accessible and hides creation" time="0.4846654">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; missing read authorization never exposes register or mutation controls" time="0.0655348">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; creates a request with explicit version zero idempotency and selected canonical asset" time="1.2062286">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; shows only draft decisions and approval never starts work automatically" time="1.012177">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; completion carries technical evidence without offering return before completion" time="0.9473942">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; shows scoped error without pretending unavailable data is empty or successful" time="0.0652196">
+        </testcase>
+        <testcase classname="src/features/maintenance-management/maintenanceManagement.test.tsx" name="O4B governed maintenance workspace &gt; queries PM signals read only and labels their limited reliability scope" time="0.210732">
+        </testcase>
+    </testsuite>
+</testsuites>

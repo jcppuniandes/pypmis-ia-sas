@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="166.49664">
+<testsuite name="operational-audit-contrast.spec.ts" timestamp="2026-12-10T20:40:06.168Z" hostname="chromium" tests="1" failures="0" skipped="0" time="151.423" errors="0">
+<testcase name="Contraste focal: permiso ADMIN, P09 y ruta canónica" classname="operational-audit-contrast.spec.ts" time="151.423">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="12" time="177.148" timestamp="2026-12-10T15:29:42.150629-05:00" hostname="LAPTOP-4TR3E31D"><testcase classname="tests.test_recurrence_o4b1_pg" name="test_calendar_governed_http" time="25.210" /><testcase classname="tests.test_recurrence_o4b1_pg" name="test_prepare_complete_before_due_without_advancing_obligation" time="20.252"><failure message="AssertionError: {&quot;detail&quot;:{&quot;code&quot;:&quot;OPERATIONAL_CONCURRENT_CONFLICT&quot;}}&#10;assert 409 == 200&#10; +  where 409 = &lt;Response [409 Conflict]&gt;.status_code">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000017DB46832F0&gt;
+
+&gt;   ???
+
+tests\test_recurrence_o4b1_pg.py:126: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_recurrence_o4b1_pg.py:118: in run_calendar_flow
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = '/9/evaluate', actor = 855
+body = {'cutoff': '2027-01-07T02:17:54.360631+00:00', 'ordinals': [1]}
+status = 200, version = 2, key = None
+
+    def post(path, actor, body, status, version=0, key=None):
+        r = c.post(path if path.startswith("/api/") else base+path,json={"reason":"O4B1 synthetic validation",**body},headers=headers(actor,version,key))
+&gt;       assert r.status_code == status, r.text
+E       AssertionError: {"detail":{"code":"OPERATIONAL_CONCURRENT_CONFLICT"}}
+E       assert 409 == 200
+E        +  where 409 = &lt;Response [409 Conflict]&gt;.status_code
+
+tests\test_recurrence_o4b1_pg.py:33: AssertionError</failure></testcase><testcase classname="tests.test_recurrence_o4b1_revalidation" name="test_competing_commands[same-key]" time="17.738" /><testcase classname="tests.test_recurrence_o4b1_revalidation" name="test_competing_commands[different-keys]" time="16.090" /><testcase classname="tests.test_recurrence_o4b1" name="test_calendar_anchor_timezone_and_inclusive_paging[2027-28]" time="0.005" /><testcase classname="tests.test_recurrence_o4b1" name="test_calendar_anchor_timezone_and_inclusive_paging[2028-29]" time="0.003" /><testcase classname="tests.test_recurrence_o4b1" name="test_counter_replacement_and_jump" time="0.004" /><testcase classname="tests.test_recurrence_o4b1" name="test_counter_rejects_invalid_input[initial0-reading0-h]" time="0.005" /><testcase classname="tests.test_recurrence_o4b1" name="test_counter_rejects_invalid_input[initial1-reading1-km]" time="0.004" /><testcase classname="tests.test_recurrence_o4b1" name="test_counter_rejects_invalid_input[initial2-0.1-h]" time="0.003" /><testcase classname="tests.test_recurrence_o4b1" name="test_counter_rejects_invalid_input[initial3-reading3-h]" time="0.003" /><testcase classname="tests.test_recurrence_o4b1" name="test_obligations_without_orders_and_future_exclusions" time="0.003" /></testsuite></testsuites>

@@ -1,0 +1,185 @@
+[
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "3D Model",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " 3D Model",
+      "Object Explorer",
+      " Properties",
+      " Tabla de cantidades controladas",
+      " Medicion geometrica masiva",
+      " Revisión masiva de APU",
+      "Catalogo de reglas de cantidad",
+      " Calculador de cantidades BIM",
+      "Elementos constructivos y cantidades"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Strategy&Path of Execution",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Strategy&Path of Execution"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Work Packages",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Work Packages",
+      "Package Coding Rule",
+      " AWP Package Tree",
+      "Path of Construction Route",
+      "Package Definition Register",
+      "Constraint Register"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Scope Changes",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Scope Changes"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "Activity Sheet",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " Activity Sheet",
+      "WBS Sheet"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "Schedule",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Dashboard EVM",
+      "Resumen EVM",
+      "Curva S acumulada",
+      "Control Core Status",
+      "Control Flow Snapshot"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Cost Items",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Cost Items",
+      "Cost and Funding Traceability"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Budget",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " Budget"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Fund",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Fund",
+      " WBS Master Structure",
+      "WBS Control Alignment",
+      "WBS Traceability Matrix",
+      "Crear FBS",
+      "Funding Alerts",
+      "Crear CBS",
+      "Vincular WBS + CBS + FBS",
+      "SOV Funding",
+      "Rate / Recost",
+      "BP Permissions",
+      "Line Versions",
+      "AI Control Auditor",
+      "Traceability",
+      "Reconciliation"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Progress&Performance Manager",
+    "label": "Measuring Progress",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Measuring Progress"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Resource Manager",
+    "label": "Master Rate Sheet",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " Master Rate Sheet",
+      "Base de datos APU Colombia"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Claim Manager",
+    "label": "Reclamaciones",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " Reclamaciones",
+      "Claim register",
+      "Impactos y avisos"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Claim Manager",
+    "label": "Ventanas 3.7",
+    "stage": "vista",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      " Ventanas 3.7",
+      "Fuentes y calidad CPM",
+      "Ventanas detectadas",
+      "Actividades candidatas de impacto",
+      "Lineamientos RAG aplicados"
+    ]
+  }
+]

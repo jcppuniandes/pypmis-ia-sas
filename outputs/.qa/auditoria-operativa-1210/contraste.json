@@ -1,0 +1,79 @@
+[
+  {
+    "label": "Process Configuration",
+    "disabled": true,
+    "reason": "ADMIN MODE requiere permiso can_configure"
+  },
+  {
+    "mod": "Risk Manager",
+    "label": "Risk Register",
+    "reached": true,
+    "header": [
+      "Risk Register"
+    ],
+    "after": [
+      "Dashboard EVM",
+      "Resumen EVM",
+      "Curva S acumulada",
+      "Control Core Status",
+      "Control Flow Snapshot"
+    ],
+    "url": "/app"
+  },
+  {
+    "mod": "Project Manager",
+    "label": "Issues",
+    "reached": true,
+    "header": [
+      "Issues"
+    ],
+    "after": [
+      "Dashboard EVM",
+      "Resumen EVM",
+      "Curva S acumulada",
+      "Control Core Status",
+      "Control Flow Snapshot"
+    ],
+    "url": "/app"
+  },
+  {
+    "label": "scope-manager",
+    "url": "/workspaces/177375994/scope-manager",
+    "menu": [],
+    "headings": [
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer"
+    ]
+  },
+  {
+    "label": "cost-manager",
+    "url": "/workspaces/177375994/cost-manager",
+    "menu": [],
+    "headings": [
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer"
+    ]
+  },
+  {
+    "label": "progress-manager",
+    "url": "/workspaces/177375994/progress-manager",
+    "menu": [],
+    "headings": [
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer"
+    ]
+  },
+  {
+    "label": "contracts",
+    "url": "/workspaces/177375994/contracts",
+    "menu": [],
+    "headings": [
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer"
+    ]
+  },
+  {
+    "label": "quality",
+    "url": "/workspaces/177375994/quality",
+    "menu": [],
+    "headings": [
+      "Workspace unavailable{\"detail\":\"WORKSPACE_ROUTE_NOT_OPERATIONAL\"}Return to Enterprise Explorer"
+    ]
+  }
+]

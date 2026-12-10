@@ -63,6 +63,8 @@ export const entities: Record<string, MaintenanceEntity> = {
       priority,
       { key: "request_id", label: "Solicitud de origen", target: "requests" },
       { key: "due_event_id", label: "Evento preventivo de origen", target: "due_events" },
+      { key: "recurrence_occurrence_id", label: "ID de ocurrencia confirmada (sin esperar al vencimiento)", kind: "number", integer: true, positive: true },
+      { key: "recurrence_due_id", label: "ID de vencimiento recurrente (O4B.1)", kind: "number", integer: true, positive: true },
       { key: "failure_event_id", label: "Falla de origen", target: "failure_events" },
       { key: "responsible_user_id", label: "Responsable", target: "users", required: true },
       { key: "planned_start", label: "Inicio planificado", kind: "datetime", required: true },

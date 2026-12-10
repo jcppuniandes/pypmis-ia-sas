@@ -1,0 +1,1838 @@
+[
+  {
+    "stage": "USER",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Legacy O1A primary",
+      "Dashboard EVM",
+      "Resumen EVM",
+      "Curva S acumulada",
+      "Control Core Status",
+      "Control Flow Snapshot"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ]
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Operational Setup",
+    "url": "/app/strategy/workspace-context",
+    "empty": false,
+    "headings": [
+      "Legacy O1A primary",
+      "My Workspaces"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Meeting Minutes",
+    "url": "/app",
+    "empty": false,
+    "headings": [
+      "Legacy O1A primary",
+      "My Workspaces"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Communications",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Communications",
+    "headings": [
+      "Legacy O1A primary",
+      "Communications"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Issues",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Issues",
+    "headings": [
+      "Legacy O1A primary",
+      "Issues"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Lessons Learned",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lessons Learned",
+    "headings": [
+      "Legacy O1A primary",
+      "Lessons Learned"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "Punch List Items",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Punch List Items",
+    "headings": [
+      "Legacy O1A primary",
+      "Punch List Items"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [
+      [
+        "GET",
+        "/api/v1/workspaces/recent",
+        200
+      ]
+    ],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Project Manager",
+    "label": "AI Assistant",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "AI Assistant",
+    "headings": [
+      "Legacy O1A primary",
+      "AI Assistant"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "3D Model",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Scope Items",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Scope Items",
+    "headings": [
+      "Legacy O1A primary",
+      "Scope Items"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [
+      [
+        "GET",
+        "/api/v1/workspaces",
+        200
+      ]
+    ],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Strategy&Path of Execution",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Plan Items",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Plan Items",
+    "headings": [
+      "Legacy O1A primary",
+      "Plan Items"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Work Packages",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Scope Manager",
+    "label": "Scope Changes",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "Activity Sheet",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "Schedule",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "4D Model",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "4D Model",
+    "headings": [
+      "Legacy O1A primary",
+      "4D Model"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Schedule Manager",
+    "label": "Schedule Changes",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Schedule Changes",
+    "headings": [
+      "Legacy O1A primary",
+      "Schedule Changes"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Cost Items",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Estimates",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Estimates",
+    "headings": [
+      "Legacy O1A primary",
+      "Estimates"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Budget",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Fund",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Cash Flow",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Cash Flow",
+    "headings": [
+      "Legacy O1A primary",
+      "Cash Flow"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Budget Changes",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Budget Changes",
+    "headings": [
+      "Legacy O1A primary",
+      "Budget Changes"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Cost Manager",
+    "label": "Budget Transfer",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Budget Transfer",
+    "headings": [
+      "Legacy O1A primary",
+      "Budget Transfer"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Risk Manager",
+    "label": "Risk Register",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Risk Register",
+    "headings": [
+      "Legacy O1A primary",
+      "Risk Register"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Risk Manager",
+    "label": "Risk Evaluation Matrix",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Risk Evaluation Matrix",
+    "headings": [
+      "Legacy O1A primary",
+      "Risk Evaluation Matrix"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Risk Manager",
+    "label": "Risk Quantification Analysis",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Risk Quantification Analysis",
+    "headings": [
+      "Legacy O1A primary",
+      "Risk Quantification Analysis"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Risk Manager",
+    "label": "Contingency Quantification",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Contingency Quantification",
+    "headings": [
+      "Legacy O1A primary",
+      "Contingency Quantification"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "Request for Bid",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Request for Bid",
+    "headings": [
+      "Legacy O1A primary",
+      "Request for Bid"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "Contracts",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Contracts",
+    "headings": [
+      "Legacy O1A primary",
+      "Contracts"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "Contracts Changes",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Contracts Changes",
+    "headings": [
+      "Legacy O1A primary",
+      "Contracts Changes"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "Contract Payments",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Contract Payments",
+    "headings": [
+      "Legacy O1A primary",
+      "Contract Payments"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "Purchase Order",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Purchase Order",
+    "headings": [
+      "Legacy O1A primary",
+      "Purchase Order"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "PO Changes",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "PO Changes",
+    "headings": [
+      "Legacy O1A primary",
+      "PO Changes"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Procurement Manager",
+    "label": "PO Payments",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "PO Payments",
+    "headings": [
+      "Legacy O1A primary",
+      "PO Payments"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Progress&Performance Manager",
+    "label": "Measuring Progress",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Progress&Performance Manager",
+    "label": "Earned Value Analysis",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Earned Value Analysis",
+    "headings": [
+      "Legacy O1A primary",
+      "Earned Value Analysis"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Resource Manager",
+    "label": "Master Rate Sheet",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Claim Manager",
+    "label": "Reclamaciones",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Claim Manager",
+    "label": "Ventanas 3.7",
+    "stage": "clic no confirmado",
+    "url": "/app"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Document Manager",
+    "label": "Document Approval",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Document Approval",
+    "headings": [
+      "Legacy O1A primary",
+      "Document Approval"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "project-control-manager",
+    "mod": "Document Manager",
+    "label": "Submittals",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Submittals",
+    "headings": [
+      "Legacy O1A primary",
+      "Submittals"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Asset Manager",
+    "label": "Asset Inventory",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Asset Inventory",
+    "headings": [
+      "Legacy O1A primary",
+      "Asset Inventory"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Asset Manager",
+    "label": "Asset Warranty",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Asset Warranty",
+    "headings": [
+      "Legacy O1A primary",
+      "Asset Warranty"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Asset Manager",
+    "label": "Asset Meter",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Asset Meter",
+    "headings": [
+      "Legacy O1A primary",
+      "Asset Meter"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Service Request",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Service Request",
+    "headings": [
+      "Legacy O1A primary",
+      "Service Request"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Work Order Request",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Work Order Request",
+    "headings": [
+      "Legacy O1A primary",
+      "Work Order Request"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Preventive Work order",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Preventive Work order",
+    "headings": [
+      "Legacy O1A primary",
+      "Preventive Work order"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Corrective Work order",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Corrective Work order",
+    "headings": [
+      "Legacy O1A primary",
+      "Corrective Work order"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Preventive Maintenance",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Preventive Maintenance",
+    "headings": [
+      "Legacy O1A primary",
+      "Preventive Maintenance"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Maintenance Manager",
+    "label": "Job Plans",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Job Plans",
+    "headings": [
+      "Legacy O1A primary",
+      "Job Plans"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Condition Assessment Manager",
+    "label": "Facility Inspections",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Facility Inspections",
+    "headings": [
+      "Legacy O1A primary",
+      "Facility Inspections"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "facility-manager",
+    "mod": "Condition Assessment Manager",
+    "label": "Facility Condiction Assessment",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Facility Condiction Assessment",
+    "headings": [
+      "Legacy O1A primary",
+      "Facility Condiction Assessment"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Lease Manager",
+    "label": "Lease",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lease",
+    "headings": [
+      "Legacy O1A primary",
+      "Lease"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Lease Manager",
+    "label": "Lease Contact",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lease Contact",
+    "headings": [
+      "Legacy O1A primary",
+      "Lease Contact"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Lease Manager",
+    "label": "Lease Invoice",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lease Invoice",
+    "headings": [
+      "Legacy O1A primary",
+      "Lease Invoice"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Lease Manager",
+    "label": "Lease Payment",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lease Payment",
+    "headings": [
+      "Legacy O1A primary",
+      "Lease Payment"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Lease Manager",
+    "label": "Lease Termination",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Lease Termination",
+    "headings": [
+      "Legacy O1A primary",
+      "Lease Termination"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Transaction Manager",
+    "label": "Prospective Property",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Prospective Property",
+    "headings": [
+      "Legacy O1A primary",
+      "Prospective Property"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Transaction Manager",
+    "label": "Prospective Selection",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Prospective Selection",
+    "headings": [
+      "Legacy O1A primary",
+      "Prospective Selection"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Transaction Manager",
+    "label": "Prospective Disposition",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Prospective Disposition",
+    "headings": [
+      "Legacy O1A primary",
+      "Prospective Disposition"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Transaction Manager",
+    "label": "Prospective Creation",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Prospective Creation",
+    "headings": [
+      "Legacy O1A primary",
+      "Prospective Creation"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Information Manager",
+    "label": "Deed",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Deed",
+    "headings": [
+      "Legacy O1A primary",
+      "Deed"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Information Manager",
+    "label": "Easements",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Easements",
+    "headings": [
+      "Legacy O1A primary",
+      "Easements"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Information Manager",
+    "label": "Parcels",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Parcels",
+    "headings": [
+      "Legacy O1A primary",
+      "Parcels"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Information Manager",
+    "label": "Property Tax",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Property Tax",
+    "headings": [
+      "Legacy O1A primary",
+      "Property Tax"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Information Manager",
+    "label": "Property Payments",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Property Payments",
+    "headings": [
+      "Legacy O1A primary",
+      "Property Payments"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Utilities Manager",
+    "label": "Energy Meter",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Energy Meter",
+    "headings": [
+      "Legacy O1A primary",
+      "Energy Meter"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "key": "property-manager",
+    "mod": "Property Utilities Manager",
+    "label": "Water Meter",
+    "url": "/app",
+    "empty": true,
+    "emptyText": "Water Meter",
+    "headings": [
+      "Legacy O1A primary",
+      "Water Meter"
+    ],
+    "groups": [
+      "Enterprise Strategy Manager",
+      "Project Workspace Governance",
+      "Project Control Manager",
+      "Facility Manager",
+      "Property Manager"
+    ],
+    "actions": [
+      "MODO ACTUAL\nUSER MODE"
+    ],
+    "net": [],
+    "errors": [],
+    "stage": "vista"
+  },
+  {
+    "stage": "recarga",
+    "url": "/app",
+    "empty": false,
+    "headings": [],
+    "groups": [],
+    "actions": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "HomeREADY",
+    "url": "/workspaces/177375994/home",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Home",
+      "Enabled Modules",
+      "Planned Modules",
+      "Recent Activity",
+      "Recent Documents",
+      "My Tasks",
+      "Related Workspaces"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": [
+      [
+        "GET",
+        "/api/v1/workspaces",
+        200
+      ]
+    ]
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "OverviewREADY",
+    "url": "/workspaces/177375994/home",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Home",
+      "Enabled Modules",
+      "Planned Modules",
+      "Recent Activity",
+      "Recent Documents",
+      "My Tasks",
+      "Related Workspaces"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": [
+      [
+        "GET",
+        "/api/v1/workspaces",
+        200
+      ]
+    ]
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Project Governance ContextREADY",
+    "url": "/workspaces/177375994/overview",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Overview",
+      "Overview"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": [
+      [
+        "PUT",
+        "/api/v1/workspaces/177375994/last-route",
+        200
+      ],
+      [
+        "PUT",
+        "/api/v1/workspaces/177375994/last-route",
+        200
+      ]
+    ]
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Authorization SourceREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": [
+      [
+        "PUT",
+        "/api/v1/workspaces/177375994/last-route",
+        200
+      ],
+      [
+        "PUT",
+        "/api/v1/workspaces/177375994/last-route",
+        200
+      ]
+    ]
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Initialization ReadinessREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Activation ReadinessREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Operational SetupREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "Maintenance Work ManagementREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "DocumentsREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  },
+  {
+    "stage": "vista",
+    "mod": "Workspace Navigator",
+    "label": "ReportsREADY",
+    "url": "/workspaces/177375994/authorization-source",
+    "empty": false,
+    "headings": [
+      "O1A Direct ea83d70e208f",
+      "Authorization Source",
+      "Authorization Source"
+    ],
+    "groups": [],
+    "actions": [
+      "Home\nREADY",
+      "Overview\nREADY",
+      "Project Governance Context\nREADY",
+      "Authorization Source\nREADY",
+      "Initialization Readiness\nREADY",
+      "Activation Readiness\nREADY",
+      "Operational Setup\nREADY",
+      "Maintenance Work Management\nREADY",
+      "Documents\nREADY",
+      "Reports\nREADY"
+    ],
+    "net": []
+  }
+]

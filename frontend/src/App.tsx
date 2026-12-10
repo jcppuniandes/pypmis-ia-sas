@@ -3069,7 +3069,7 @@ function AppShell() {
     if (!strategicRoute && (FRONTEND_VALIDATION_MODE || nextView !== "schedule-control") && routedView) {
       navigate("/app");
     }
-    document.getElementById("control-flow-content")?.scrollIntoView?.({ block: "start", behavior: "smooth" });
+    document.getElementById("module-screen")?.scrollTo?.({ top: 0 });
   }
 
   function handleApplicationModeToggle() {
@@ -3082,7 +3082,7 @@ function AppShell() {
     // deep-link navigation. Flush it so a still-pending route transition from
     // the previous mode cannot restore the old USER/ADMIN pathname afterward.
     navigate("/app", { flushSync: true, replace: true });
-    document.getElementById("control-flow-content")?.scrollIntoView?.({ block: "start", behavior: "smooth" });
+    document.getElementById("module-screen")?.scrollTo?.({ top: 0 });
   }
 
   const constraintsByPackage = useMemo(() => {
@@ -3704,15 +3704,7 @@ function AppShell() {
           state: activeStrategicNode.isFoundation ? "Foundation prerequisite" : `Phase ${activeStrategicNode.phase}`,
           title: activeStrategicNode.label,
         }
-      : null) ??
-    (activeTemplateSubmodule
-      ? {
-          action: "",
-          objective: "",
-          state: "",
-          title: activeTemplateSubmodule.label,
-        }
-      : activeModuleGuide.dashboard!);
+      : null);
   const emptySubmoduleActive = EMPTY_SUBMODULE_VIEWS.has(visibleControlView);
   const formallyLinkedControlRows = wbsTraceabilityRows.filter(
     (row) => row.costCode !== "Cost code pending" && row.fbsCode !== "FBS pending"
@@ -3762,6 +3754,9 @@ function AppShell() {
   ];
   const showOverviewChrome =
     !FRONTEND_VALIDATION_MODE && (visibleControlView === "dashboard" || visibleControlView === "process-flow");
+  const showModuleGuide =
+    !emptySubmoduleActive && visibleControlView !== "enterprise-strategy-overview" && currentModuleGuide;
+  const showNextAction = !emptySubmoduleActive && !FRONTEND_VALIDATION_MODE && guidedFlow && nextActionStep;
   const guidedRailActiveKey =
     guidedFlow && visibleControlView === "dashboard" ? guidedFlow.next_action.target_view : visibleControlView;
 
@@ -4156,91 +4151,99 @@ function AppShell() {
           </aside>
         </div>
 
-        <section className="projectDashboardArea" aria-label="Control dashboard" tabIndex={0}>
-          {showOverviewChrome && (
-            <section className="controlSummary">
-              <div>
-                <span>PV</span>
-                <strong>{currency(projectEvm.pv, project.currency)}</strong>
-              </div>
-              <div>
-                <span>EV</span>
-                <strong>{currency(projectEvm.ev, project.currency)}</strong>
-              </div>
-              <div>
-                <span>AC</span>
-                <strong>{currency(projectEvm.ac, project.currency)}</strong>
-              </div>
-              <div>
-                <span>SPI</span>
-                <strong>{spiLabel}</strong>
-              </div>
-              <div>
-                <span>CPI</span>
-                <strong>{cpiLabel}</strong>
-              </div>
-              <div>
-                <span>AWP Ready</span>
-                <strong>{dashboard.awp_summary.readiness_score.toFixed(1)}%</strong>
-              </div>
-            </section>
-          )}
+        <section className="projectDashboardArea" aria-label="Control dashboard" id="module-screen" tabIndex={0}>
+          {(showModuleGuide || showOverviewChrome || showNextAction) && (
+            <details className="workspaceContextMenu" key={visibleControlView}>
+              <summary>Información y acciones del módulo</summary>
+              <div className="workspaceContextBody">
+                {showOverviewChrome && (
+                  <section className="controlSummary">
+                    <div>
+                      <span>PV</span>
+                      <strong>{currency(projectEvm.pv, project.currency)}</strong>
+                    </div>
+                    <div>
+                      <span>EV</span>
+                      <strong>{currency(projectEvm.ev, project.currency)}</strong>
+                    </div>
+                    <div>
+                      <span>AC</span>
+                      <strong>{currency(projectEvm.ac, project.currency)}</strong>
+                    </div>
+                    <div>
+                      <span>SPI</span>
+                      <strong>{spiLabel}</strong>
+                    </div>
+                    <div>
+                      <span>CPI</span>
+                      <strong>{cpiLabel}</strong>
+                    </div>
+                    <div>
+                      <span>AWP Ready</span>
+                      <strong>{dashboard.awp_summary.readiness_score.toFixed(1)}%</strong>
+                    </div>
+                  </section>
+                )}
 
-          {showOverviewChrome && (
-            <section className="flowBand informationFlowBand" aria-label="Project information flow map">
-              <div className="flowBandHeader">
-                <span>Project Information Flow</span>
-                <strong>Follow the data, not the menus</strong>
-              </div>
-              <div className="informationFlowTrack">
-                {informationFlowSteps.map((step, index) => (
-                  <button
-                    aria-label={`${index + 1} ${step.label}`}
-                    className={
-                      visibleControlView === step.targetView ? "informationFlowStep active" : "informationFlowStep"
-                    }
-                    key={step.label}
-                    onClick={() => handleControlFlowNavigate(step.targetView)}
-                    type="button"
-                  >
-                    <em>{index + 1}</em>
-                    <span>{step.label}</span>
-                    <strong>{step.status}</strong>
-                    <small>{step.detail}</small>
-                  </button>
-                ))}
-              </div>
-            </section>
-          )}
+                {showOverviewChrome && (
+                  <section className="flowBand informationFlowBand" aria-label="Project information flow map">
+                    <div className="flowBandHeader">
+                      <span>Project Information Flow</span>
+                      <strong>Follow the data, not the menus</strong>
+                    </div>
+                    <div className="informationFlowTrack">
+                      {informationFlowSteps.map((step, index) => (
+                        <button
+                          aria-label={`${index + 1} ${step.label}`}
+                          className={
+                            visibleControlView === step.targetView
+                              ? "informationFlowStep active"
+                              : "informationFlowStep"
+                          }
+                          key={step.label}
+                          onClick={() => handleControlFlowNavigate(step.targetView)}
+                          type="button"
+                        >
+                          <em>{index + 1}</em>
+                          <span>{step.label}</span>
+                          <strong>{step.status}</strong>
+                          <small>{step.detail}</small>
+                        </button>
+                      ))}
+                    </div>
+                  </section>
+                )}
 
-          {guidedFlow && nextActionStep && !FRONTEND_VALIDATION_MODE && (
-            <NextActionPanel
-              action={guidedFlow.next_action}
-              step={nextActionStep}
-              onNavigate={(targetView) => handleControlFlowNavigate(targetView as ControlFlowView)}
-            />
-          )}
+                {showNextAction && (
+                  <NextActionPanel
+                    action={guidedFlow.next_action}
+                    step={nextActionStep}
+                    onNavigate={(targetView) => handleControlFlowNavigate(targetView as ControlFlowView)}
+                  />
+                )}
 
-          {!emptySubmoduleActive && visibleControlView !== "enterprise-strategy-overview" && (
-            <section className="moduleGuide" aria-label="Current module guide">
-              <div className="moduleGuideIntro">
-                <span>Current module</span>
-                <strong className="moduleGuideTitle">{currentModuleGuide.title}</strong>
-                <p>{currentModuleGuide.objective}</p>
+                {showModuleGuide && (
+                  <section className="moduleGuide" aria-label="Current module guide">
+                    <div className="moduleGuideIntro">
+                      <span>Current module</span>
+                      <strong className="moduleGuideTitle">{currentModuleGuide.title}</strong>
+                      <p>{currentModuleGuide.objective}</p>
+                    </div>
+                    <div className="moduleGuideFacts">
+                      <article>
+                        <span>Status</span>
+                        <strong>{currentModuleGuide.state}</strong>
+                      </article>
+                      <article>
+                        <span>Next action</span>
+                        <strong>{currentModuleGuide.action}</strong>
+                      </article>
+                    </div>
+                  </section>
+                )}
               </div>
-              <div className="moduleGuideFacts">
-                <article>
-                  <span>Status</span>
-                  <strong>{currentModuleGuide.state}</strong>
-                </article>
-                <article>
-                  <span>Next action</span>
-                  <strong>{currentModuleGuide.action}</strong>
-                </article>
-              </div>
-            </section>
+            </details>
           )}
-
           <section aria-live="polite" className="viewPanel workspaceSection" id="control-flow-content">
             <StrategicViewOutlet
               canConfigure={canConfigure}

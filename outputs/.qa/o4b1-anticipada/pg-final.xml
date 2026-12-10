@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="120.948" timestamp="2026-12-10T15:33:05.225600-05:00" hostname="LAPTOP-4TR3E31D"><testcase classname="tests.test_recurrence_o4b1_pg" name="test_prepare_complete_before_due_without_advancing_obligation" time="24.886" /></testsuite></testsuites>

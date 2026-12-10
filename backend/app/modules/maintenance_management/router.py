@@ -4,6 +4,9 @@ from fastapi import APIRouter, Depends, Query, Response
 
 from app.modules.asset_information.contracts import ReasonIn
 from app.modules.maintenance_management.dependencies import expected, out, owner
+from app.modules.maintenance_management.counter import router as counter_router
+from app.modules.maintenance_management.recurrence_api import router as recurrence_router
+from app.modules.maintenance_management.recovery import router as recovery_router
 from app.modules.maintenance_management.schemas import (
     CompleteIn,
     ConditionReadingIn,
@@ -19,6 +22,9 @@ from app.modules.maintenance_management.schemas import (
 from app.modules.portfolio_review.router import _idempotency_key
 
 router = APIRouter()
+router.include_router(recurrence_router)
+router.include_router(recovery_router)
+router.include_router(counter_router)
 ROOT = "/projects/{workspace_id}"
 
 

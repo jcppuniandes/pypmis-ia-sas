@@ -1,0 +1,15 @@
+{
+  "clone": "o4b1_guard_261210202333",
+  "revision_after": "0088",
+  "refused": true,
+  "exit": 1,
+  "facts_before_and_after": {
+    "maintenance_counter_segments": "cf0b343f24b74dc33e2b728d8a135507",
+    "maintenance_segment_readings": "b6ed8c7228cfc26309efea2e3163579b",
+    "maintenance_recurrence_rules": "26ea31f104946e2bcc6f38ab625d1fdf",
+    "maintenance_recurrence_occurrences": "7b0e9c2631269882bd44dd219e74b99f",
+    "maintenance_recurrence_dues": "9da5af7120df5424e8fc5e9352d52b72",
+    "maintenance_task_successors": "321ef2a6417bce6288bdf0b4c933d19d"
+  },
+  "error": "RuntimeError: Refusing to discard counter history"
+}

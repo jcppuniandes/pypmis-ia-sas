@@ -1528,6 +1528,10 @@ describe("served project control flow", () => {
     );
 
     await screen.findByRole("heading", { name: /piloto vial awp/i });
+    const contextMenu = screen.getByText("Información y acciones del módulo").closest("details")!;
+    expect(contextMenu.open).toBe(false);
+    await user.click(within(contextMenu).getByText("Información y acciones del módulo"));
+    expect(contextMenu.open).toBe(true);
     await user.click(
       within(screen.getByRole("region", { name: /next controlled action/i })).getByRole("button", {
         name: /open baseline gate/i,
@@ -1536,6 +1540,7 @@ describe("served project control flow", () => {
 
     expect(await screen.findByRole("heading", { name: /baseline control/i })).toBeInTheDocument();
     expect(screen.getByRole("region", { name: /cost and currency gate/i })).toBeInTheDocument();
+    expect(screen.getByText("Información y acciones del módulo").closest("details")).not.toHaveAttribute("open");
   });
 
   it("expands project creation only when requested", async () => {

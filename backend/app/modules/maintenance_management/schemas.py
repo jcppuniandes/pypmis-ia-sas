@@ -31,6 +31,8 @@ class RequestIn(SubjectIn):
 
 
 class WorkOrderIn(RequestIn):
+    recurrence_due_id: Identity | None = None
+    recurrence_occurrence_id: Identity | None = None
     request_id: Identity | None = None
     due_event_id: Identity | None = None
     failure_event_id: Identity | None = None
@@ -40,6 +42,9 @@ class WorkOrderIn(RequestIn):
 
     @model_validator(mode="after")
     def ordered_dates(self):
+        if ((self.recurrence_due_id or self.recurrence_occurrence_id) and
+            sum(bool(x) for x in (self.recurrence_due_id,self.recurrence_occurrence_id,self.request_id,self.due_event_id,self.failure_event_id)) != 1):
+            raise ValueError("Use one recurring origin for the order")
         if self.planned_finish <= self.planned_start:
             raise ValueError("Planned finish must follow planned start")
         return self

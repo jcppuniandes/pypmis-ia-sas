@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="340.735891">
+<testsuite name="operational-navigation-audit.spec.ts" timestamp="2026-12-10T20:37:28.770Z" hostname="chromium" tests="2" failures="0" skipped="0" time="331.32" errors="0">
+<testcase name="Menú operativo: maintenance_preparer" classname="operational-navigation-audit.spec.ts" time="183.599">
+</testcase>
+<testcase name="Menú operativo: maintenance_reader" classname="operational-navigation-audit.spec.ts" time="147.721">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,18 @@
+{
+  "Evidencia.zip": {
+    "bytes": 333352,
+    "sha256": "a2a7d1a7ef4fb0fcb9f1656453d6e728b0c3dfba01b5c895d7479ed049198589"
+  },
+  "Informe_tecnico_revalidacion.docx": {
+    "bytes": 38570,
+    "sha256": "9f82b6ce1daf5a7d2c0bdc2e90d11b8fd89623b60dde437b04f799bb000cd2d6"
+  },
+  "Informe_tecnico_revalidacion.pdf": {
+    "bytes": 91259,
+    "sha256": "ea8de8ba04ed08b6351ab7da1e112f801f25c5fa139336444d4df05bfe2b2e48"
+  },
+  "Matriz_revalidada.xlsx": {
+    "bytes": 39577,
+    "sha256": "5f9479a0bd977845a4a252f6af5f9b6dd9942c18130c1dff381e88907b76ae4e"
+  }
+}

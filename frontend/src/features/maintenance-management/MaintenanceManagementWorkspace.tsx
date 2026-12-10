@@ -28,8 +28,9 @@ import {
 } from "./forms";
 import "../progress-foundation/progressFoundation.css";
 import "./maintenanceManagement.css";
+import CalendarRules, { CalendarCompliance } from "./CalendarRules";
 
-type Environment = Scope & { targets: Row | null };
+type Environment = Scope & { targets: Row | null; recoveryAvailable?: boolean };
 
 function ReadState({ loading, error, retry }: { loading: boolean; error: string; retry?: () => void }) {
   if (error)
@@ -118,6 +119,73 @@ function TargetField({
   );
 }
 
+function CounterContinuity({ scope }: { scope: Environment }) {
+  const [segment, setSegment] = useState("");
+  const [feedback, setFeedback] = useState("");
+  return (
+    <>
+      {scope.can("pm.approve") && (
+        <details>
+          <summary>Autorizar reinicio o reemplazo</summary>
+          <p>
+            Para un reinicio seleccione el mismo instrumento anterior y nuevo. Para un reemplazo seleccione el nuevo
+            instrumento del activo.
+          </p>
+          <MaintenanceCommandForm
+            scope={scope}
+            label="Registrar tramo de contador"
+            path="/counter/segments"
+            version={0}
+            evidence
+            onSaved={(saved) => {
+              setSegment(text(saved.id));
+              setFeedback("Tramo autorizado: " + text(saved.id) + ". Saldo acumulado: " + text(saved.balance));
+            }}
+            fields={[
+              { key: "asset_id", label: "Activo del contador", target: "assets", required: true },
+              ...[
+                ["original_meter", "Instrumento original de la serie"],
+                ["old_meter", "Instrumento anterior"],
+                ["new_meter", "Instrumento nuevo"],
+              ].map(([key, label]) => ({ key, label, target: "meters", required: true })),
+              { key: "final_value", label: "Lectura final anterior", kind: "decimal", min: 0, required: true },
+              { key: "initial_value", label: "Lectura inicial del tramo", kind: "decimal", min: 0, required: true },
+              { key: "uom", label: "Unidad del instrumento", required: true },
+              { key: "effective_at", label: "Fecha efectiva del cambio", kind: "datetime", required: true },
+            ]}
+          />
+        </details>
+      )}
+      {scope.can("reading.record") && (
+        <details>
+          <summary>Registrar lectura de un tramo</summary>
+          <label>
+            ID del tramo autorizado
+            <input value={segment} onChange={(e) => setSegment(e.target.value)} inputMode="numeric" />
+          </label>
+          {/^[1-9]\d*$/.test(segment) && (
+            <MaintenanceCommandForm
+              key={segment}
+              scope={scope}
+              label="Lectura posterior al cambio"
+              path={"/counter/segments/" + segment + "/readings"}
+              version={0}
+              evidence
+              onSaved={() => setFeedback("Lectura de tramo guardada.")}
+              fields={[
+                { key: "value", label: "Lectura del instrumento", kind: "decimal", min: 0, required: true },
+                { key: "uom", label: "Unidad de la lectura", required: true },
+                { key: "observed_at", label: "Fecha de observación", kind: "datetime", required: true },
+              ]}
+            />
+          )}
+        </details>
+      )}
+      {feedback && <p role="status">{feedback}</p>}
+    </>
+  );
+}
+
 export function MaintenanceCommandForm({
   label,
   fields = [],
@@ -126,6 +194,7 @@ export function MaintenanceCommandForm({
   path,
   evidence = false,
   onSaved,
+  fixed = {},
 }: {
   label: string;
   fields?: MaintenanceField[];
@@ -133,7 +202,8 @@ export function MaintenanceCommandForm({
   version: number;
   path: string;
   evidence?: boolean;
-  onSaved: () => void;
+  onSaved: (saved: Row) => void;
+  fixed?: Row;
 }) {
   const [values, setValues] = useState<Record<string, string>>({
     priority: "NORMAL",
@@ -158,7 +228,7 @@ export function MaintenanceCommandForm({
     setResolving(true);
     setError("");
     try {
-      const body: Row = { ...encodeMaintenanceFields(fields, values), reason: reason.trim() };
+      const body: Row = { ...encodeMaintenanceFields(fields, values), ...fixed, reason: reason.trim() };
       if (reason.trim().length < 8) throw new Error("Indique un motivo de al menos ocho caracteres.");
       if (
         fields.some((field) => field.key === "functional_location_id") &&
@@ -180,7 +250,8 @@ export function MaintenanceCommandForm({
         });
       }
       const currentVersion = antecedentVersion ? await creationVersion(scope.token, scope.base, path, body) : version;
-      if (await scope.command(path, body, currentVersion)) onSaved();
+      const saved = await scope.command(path, body, currentVersion);
+      if (saved) onSaved(saved);
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Revise los campos de la operación.");
     } finally {
@@ -438,8 +509,51 @@ function EntityPanel({ entity, scope }: { entity: MaintenanceEntity; scope: Envi
             />
           ) : null}
           <Evidence title="Identidad fuentes y evidencia del registro" value={record} />
+          {entity.path === "/task-executions" && record.result === "FAIL" && scope.recoveryAvailable && (
+            <RecoveryPanel key={selected} scope={scope} record={record} />
+          )}
         </section>
       ) : null}
+    </section>
+  );
+}
+
+function RecoveryPanel({ scope, record }: { scope: Environment; record: Row }) {
+  const chain = useRead(scope.token, scope.base, "/task-recovery/" + record.id, scope.revision);
+  const work = useRead(scope.token, scope.base, "/work-orders/" + record.work_order_id, scope.revision);
+  const events = rows(chain.data);
+  const last = events[events.length - 1];
+  const allowed = last?.kind === "AUTHORIZE" ? "work.execute" : "work.approve";
+  const run = allowed === "work.execute";
+  return (
+    <section aria-label="Retrabajo de tarea">
+      <h4>Retrabajo de tarea</h4>
+      <ReadState {...chain} />
+      <ReadState {...work} />
+      <ul>
+        {events.map((e) => (
+          <li key={text(e.id)}>
+            {text(e.sequence)}: {text(e.kind)} — actor {text(e.actor)}, {text(e.recorded_at)}
+          </li>
+        ))}
+      </ul>
+      {chain.data && work.data?.status === "IN_PROGRESS" && last?.kind !== "PASS" && scope.can(allowed) && (
+        <MaintenanceCommandForm
+          key={text(last?.id)}
+          scope={scope}
+          version={Number(work.data.version)}
+          path={run ? "/task-recovery/attempt" : "/task-recovery/authorize"}
+          fixed={{ task_id: record.id, parent_id: last?.id ?? null }}
+          evidence
+          label={run ? "Registrar intento sucesor" : "Autorizar retrabajo"}
+          fields={
+            run
+              ? [{ key: "result", label: "Resultado", kind: "select", choices: ["PASS", "FAIL"], required: true }]
+              : []
+          }
+          onSaved={() => {}}
+        />
+      )}
     </section>
   );
 }
@@ -532,9 +646,12 @@ export default function MaintenanceManagementWorkspace({
   initialTab?: string;
 }) {
   const [selectedTab, setTab] = useState(initialTab);
-  const tab = maintenanceTabs.includes(selectedTab) ? selectedTab : "Resumen";
   const commands = useCommands(token, projectRoot(workspaceId), readOnly);
   const configuration = useRead(token, projectRoot(workspaceId), "/configuration", commands.revision);
+  const tabs = configuration.data?.recurrence_available
+    ? [...maintenanceTabs, "Recurrencia preventiva", "Cumplimiento por obligaciones"]
+    : maintenanceTabs;
+  const tab = tabs.includes(selectedTab) ? selectedTab : "Resumen";
   const allowed = configuration.data?.allowed_actions;
   const canRead = permits(allowed, "read");
   const targets = useRead(token, projectRoot(workspaceId), canRead ? "/targets" : null, commands.revision);
@@ -545,6 +662,7 @@ export default function MaintenanceManagementWorkspace({
     base: projectRoot(workspaceId),
     profile: isRow(configuration.data?.profile) ? configuration.data.profile : null,
     targets: targets.data,
+    recoveryAvailable: configuration.data?.recovery_available === true,
     can: (duty) =>
       !readOnly &&
       !configuration.loading &&
@@ -586,22 +704,23 @@ export default function MaintenanceManagementWorkspace({
           </p>
           <ReadState {...targets} retry={commands.reload} />
           <div className="maintenanceMobileSelect">
-            <Select
-              label="Submódulo de mantenimiento"
-              value={tab}
-              onChange={setTab}
-              values={maintenanceTabs}
-              required
-            />
+            <Select label="Submódulo de mantenimiento" value={tab} onChange={setTab} values={tabs} required />
           </div>
           <nav className="progressTabs maintenanceTabs" aria-label="Submódulos de mantenimiento">
-            {maintenanceTabs.map((name) => (
+            {tabs.map((name) => (
               <button key={name} type="button" aria-pressed={tab === name} onClick={() => setTab(name)}>
                 {name}
               </button>
             ))}
           </nav>
-          {entities[tab] ? (
+          {tab === "Cumplimiento por obligaciones" ? (
+            <CalendarCompliance key={workspaceId} scope={scope} />
+          ) : tab === "Recurrencia preventiva" ? (
+            <>
+              <CalendarRules key={workspaceId} scope={scope} />
+              <CounterContinuity key={`counter-${workspaceId}`} scope={scope} />
+            </>
+          ) : entities[tab] ? (
             <EntityPanel key={`${workspaceId}:${tab}`} entity={entities[tab]} scope={scope} />
           ) : (
             <QueryPanel key={`${workspaceId}:${tab}`} tab={tab} scope={scope} />
