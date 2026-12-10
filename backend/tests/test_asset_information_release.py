@@ -2,6 +2,7 @@
 
 import json
 import os
+from datetime import UTC, datetime, timedelta
 from hashlib import sha256
 from pathlib import Path
 from statistics import median
@@ -10,7 +11,7 @@ from uuid import uuid4
 
 import pytest
 from fastapi.testclient import TestClient
-from sqlalchemy import event
+from sqlalchemy import event, text
 from tests.asset_information_api_assertions import (
     _record,
     assert_asset_api_negatives,
@@ -273,18 +274,38 @@ def test_read_only_roles_cannot_write_other_native_authorities(governed):
 
 def test_asset_actor_cannot_create_work_orders_outside_wave(governed):
     f = governed
-    # O4A deliberately provisions neither execution routes nor execution duties.
-    # This is an architectural absence assertion, not a fabricated RBAC success.
+    # Select the contract from the database revision, not from the observed routes:
+    # an accidentally missing O4B route must never turn into a passing 404.
+    head = f.db.scalar(text("SELECT version_num FROM alembic_version"))
+    assert head in {"20261124_0083", "20261129_0084"}, head
     mounted = [
         route.path
         for route in app.routes
         if "POST" in getattr(route, "methods", set())
         and any(token in route.path.lower().replace("_", "-") for token in ("work-order", "workorder"))
     ]
-    assert mounted == [], mounted
+    assert not any(p.startswith("/api/v1/asset-information/") for p in mounted), mounted
     response = call(f, "POST", "/work-orders", payload=REASON | {"asset_id": f.active_asset["id"]})
     assert response.status_code == 404, response.text
-    _record(f, "work_order_execution_endpoint_absent", 404, "NO_MAINTENANCE_EXECUTION_COMMAND_MOUNTED")
+    if head == "20261124_0083":
+        assert mounted == [], mounted
+        _record(f, "asset_actor_has_no_work_order_authority", 404, "NO_MAINTENANCE_EXECUTION_COMMAND_MOUNTED")
+    else:
+        route = "/api/v1/maintenance-management/projects/{workspace_id}/work-orders"
+        assert route in mounted
+        start = datetime.now(UTC)
+        payload = REASON | {
+            "code": "ISOLATION-" + uuid4().hex, "description": "Prove separation of maintenance authority",
+            "asset_id": f.active_asset["id"], "responsible_user_id": f.users["asset_preparer"].id,
+            "planned_start": start.isoformat(), "planned_finish": (start + timedelta(hours=1)).isoformat(),
+        }
+        orders = text("SELECT id, version, source_hash FROM maintenance_work_orders WHERE tenant_id=:tenant ORDER BY id")
+        before = f.db.execute(orders, {"tenant": f.tenant_id}).all()
+        response = call(f, "POST", route.format(workspace_id=f.project_workspace_id), payload=payload)
+        assert response.status_code == 403, response.text
+        assert response.json()["detail"] == "Missing required permission: maintenance_management.work.prepare"
+        assert f.db.execute(orders, {"tenant": f.tenant_id}).all() == before
+        _record(f, "asset_actor_has_no_work_order_authority", 403, "MAINTENANCE_WORK_PREPARE_DENIED")
     assert native_signatures(f) == f.asset_native_before
 
 

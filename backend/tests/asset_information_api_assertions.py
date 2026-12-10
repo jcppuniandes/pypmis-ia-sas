@@ -42,7 +42,7 @@ NEGATIVE_FAMILIES = {
     23: ("Asset actor writing Procurement", {"asset_actor_cannot_write_procurement"}),
     24: ("Asset actor writing Cost", {"asset_actor_cannot_write_cost"}),
     25: ("Asset actor writing P6", {"asset_actor_cannot_write_schedule"}),
-    26: ("Asset actor creating Work Order", {"work_order_execution_endpoint_absent"}),
+    26: ("Asset actor creating Work Order", {"asset_actor_has_no_work_order_authority"}),
 }
 
 
@@ -66,7 +66,7 @@ def negative_coverage(f):
                 "Duplicate asset IDs are rejected by the real HTTP input boundary before any package/export; "
                 "the canonical unique asset key and pure hierarchy-validator guard are complementary evidence."
                 if identity == 20
-                else "No Work Order write API exists in the mounted application; the real authenticated POST is 404."
+                else "O4A exposes no work-order command (404). At 0084, the separate O4B command must deny the asset actor (403) without changing orders."
                 if identity == 26
                 else "Real HTTP rejection or real persisted readiness validation against isolated PostgreSQL."
             ),

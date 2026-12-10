@@ -255,7 +255,11 @@ def assert_populated_downgrade_refused(f):
     migration = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(migration)
     before_head = _one(f, "SELECT version_num FROM alembic_version")["version_num"]
-    assert before_head == "20261124_0083"
+    # Exercise the 0083 refusal guard, never an actual downgrade of a populated
+    # integrated database. At 0084 its additive schema must also be present.
+    assert before_head in {"20261124_0083", "20261129_0084"}, before_head
+    installed = _one(f, "SELECT to_regclass('maintenance_work_orders') IS NOT NULL AS installed")["installed"]
+    assert installed == (before_head == "20261129_0084")
     with _facts_unchanged(f):
         with pytest.raises(RuntimeError, match="Refusing to discard governed O4A facts from"):
             with _engine(f).begin() as connection:

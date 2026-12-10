@@ -52,7 +52,9 @@ def freeze(path):
                                   "AND status='published' ORDER BY id")).all()
         head = db.scalar(text("SELECT version_num FROM alembic_version"))
         pg = db.scalar(text("SELECT version()"))
-    value = {"frozen_at_utc": datetime.now(UTC).isoformat(), "base_commit": baseline["base_commit"],
+    value = {"frozen_at_utc": datetime.now(UTC).isoformat(),
+             "base_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
+             "historical_baseline_commit": baseline["base_commit"],
              "checkout_status": subprocess.check_output(["git", "status", "--porcelain", "--untracked-files=normal"],
                                                        cwd=ROOT, text=True),
              "database": "o4a@127.0.0.1:5571/o4a", "alembic_head": head, "postgres_version": pg,

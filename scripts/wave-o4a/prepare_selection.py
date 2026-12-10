@@ -172,7 +172,10 @@ def observed_checks(lifecycle, tests, baseline, before, after, browser, review):
     put("chains:cmms_handover", cmms, {"package_id": package.get("id"), "adoption_id": adoption.get("id"), "export_id": export.get("id")}, [cc.node("pg", cc.POSTGRES["cmms"])])
     put("boundaries:get_no_writes", tested("no_dml"), "Real PostgreSQL SQL observer in the named GET test")
     put("boundaries:no_automatic_activation", activation and operations and cmms, "The three named tests distinguish readiness from their explicit decisions")
-    put("boundaries:no_work_orders", tested("no_workorders") and case("work_order_execution_endpoint_absent", status=404),
+    # The 0083-only report accepts both evidence labels, but never the integrated
+    # 0084 permission denial (403) as proof that an endpoint is absent.
+    absent = case("work_order_execution_endpoint_absent", status=404) or case("asset_actor_has_no_work_order_authority", status=404)
+    put("boundaries:no_work_orders", tested("no_workorders") and absent,
         "No mounted Work Order POST; authenticated request really returns404, not a fabricated RBAC403")
     put("boundaries:populated_downgrade_refused", tested("downgrade"), "Actual rollback-only PostgreSQL populated downgrade preflight")
     native = (bool(lifecycle.get("native_before")) and lifecycle.get("native_before") == lifecycle.get("native_after")
