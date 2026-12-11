@@ -1,0 +1,129 @@
+--- a/frontend/src/App.tsx
++++ b/frontend/src/App.tsx
+@@ -43,6 +43,7 @@
+ import OrganizationSecurityView, { type OrganizationSecurityViewKey } from "./components/OrganizationSecurityView";
+ import AdminConfigurationView, { type AdminConfigurationViewKey } from "./components/AdminConfigurationView";
+ import WorkspaceOperationalPage from "./features/workspace-context/WorkspaceOperationalPage";
++import ScopeMenuEntry from "./features/scope-foundation/ScopeMenuEntry";
+ import StrategicViewOutlet from "./features/enterprise-strategy/StrategicViewOutlet";
+ import StrategicWorkspaceShell from "./features/enterprise-strategy/StrategicWorkspaceShell";
+ import {
+@@ -522,6 +523,8 @@
+ }
+ 
+ function routeControlView(pathname: string): ControlFlowView | null {
++  if (pathname === "/app/scope-items") return "scope-items";
++  if (pathname === "/app/plan-items") return "plan-items";
+   const strategic = strategicRouteMatch(pathname);
+   if (strategic) return strategic.view;
+   return pathname.replace(/\/+$/, "").endsWith("/app/schedule-control") ? "schedule-control" : null;
+@@ -3059,6 +3062,10 @@
+     const nextView = FRONTEND_VALIDATION_MODE ? focusedControlView(view) : view;
+     setActiveControlView(nextView);
+     const routedView = routeControlView(location.pathname);
++    if (applicationMode === "user" && (nextView === "scope-items" || nextView === "plan-items")) {
++      navigate("/app/" + nextView);
++      return;
++    }
+     const strategicRoute = strategicRouteForView(nextView, applicationMode);
+     if (strategicRoute && location.pathname.replace(/\/+$/, "") !== strategicRoute) {
+       navigate(strategicRoute);
+@@ -4290,7 +4297,9 @@
+               </section>
+             )}
+ 
+-            {emptySubmoduleActive && activeTemplateSubmodule ? (
++            {applicationMode === "user" && token && (visibleControlView === "scope-items" || visibleControlView === "plan-items") ? (
++              <ScopeMenuEntry key={token} token={token} view={visibleControlView} />
++            ) : emptySubmoduleActive && activeTemplateSubmodule ? (
+               <section aria-label={`${activeTemplateSubmodule.label} Module`} className="emptySubmoduleScreen">
+                 <h2>{activeTemplateSubmodule.label}</h2>
+               </section>
+--- a/frontend/src/features/workspace-context/WorkspaceOperationalPage.tsx
++++ b/frontend/src/features/workspace-context/WorkspaceOperationalPage.tsx
+@@ -311,7 +311,9 @@
+           ) : current?.code === "schedule-manager" && context.identity.workspace_type === "PROJECT" ? (
+             <ScheduleManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
+           ) : current?.code === "scope-manager" && context.identity.workspace_type === "PROJECT" ? (
+-            <ScopeManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
++            <ScopeManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId}
++              routeView={new URLSearchParams(location.search).get("view")}
++              onRouteView={(view) => navigate({ pathname: location.pathname, search: view ? "?view=" + view : "" })} />
+           ) : current?.code === "operational-setup" && context.identity.workspace_type === "PROJECT" ? (
+             <OperationalSetupWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
+           ) : current?.code === "ideas" ? (
+--- a/frontend/src/features/scope-foundation/ScopeManagerWorkspace.tsx
++++ b/frontend/src/features/scope-foundation/ScopeManagerWorkspace.tsx
+@@ -11,8 +11,9 @@
+ import "./scopeFoundation.css";
+ 
+ const tabs = ["3D Model", "Scope Items", "Strategy & Path of Execution", "Plan Items"] as const;
+-export default function ScopeManagerWorkspace({ token, workspaceId }: { token: string; workspaceId: number }) {
+-  const [tab, setTab] = useState<(typeof tabs)[number]>("3D Model");
++export default function ScopeManagerWorkspace({ token, workspaceId, routeView, onRouteView }: { token: string; workspaceId: number; routeView?: string | null; onRouteView?: (v: string) => void }) {
++  const [localTab, setTab] = useState<(typeof tabs)[number]>("3D Model");
++  const tab = routeView === "scope-items" ? "Scope Items" : routeView === "plan-items" ? "Plan Items" : localTab;
+   const [data, setData] = useState<ScopeOverview | null>(null);
+   const [busy, setBusy] = useState(false);
+   const [error, setError] = useState("");
+@@ -130,7 +131,11 @@
+           </p>
+           <nav className="scopeTabs" aria-label="Scope Manager submodules">
+             {tabs.map((label) => (
+-              <button key={label} type="button" aria-pressed={tab === label} onClick={() => setTab(label)}>
++              <button key={label} type="button" aria-pressed={tab === label} onClick={() => {
++                setTab(label === "Plan Items" || label === "Scope Items" ? (onRouteView ? "3D Model" : label) : label);
++                const view = label === "Plan Items" ? "plan-items" : label === "Scope Items" ? "scope-items" : "";
++                if (onRouteView && view !== (routeView ?? "")) onRouteView(view);
++              }}>
+                 {label}
+               </button>
+             ))}
+--- /dev/null
++++ b/frontend/src/features/scope-foundation/ScopeMenuEntry.tsx
+@@ -0,0 +1,25 @@
++import { useEffect, useState } from "react";
++import { Link } from "react-router-dom";
++import { workspaceContextApi } from "../workspace-context/api";
++import type { MyWorkspace } from "../workspace-context/types";
++
++export default function ScopeMenuEntry({ token, view }: { token: string; view: "scope-items" | "plan-items" }) {
++  const [projects, setProjects] = useState<MyWorkspace[] | null>(null);
++  const [error, setError] = useState(false);
++  useEffect(() => {
++    let active = true;
++    workspaceContextApi.list(token, { workspace_type: "PROJECT", status: "ACTIVE" }).then(
++      (rows) => { if (active) setProjects(rows.filter(p => p.workspace_type === "PROJECT" && p.status === "ACTIVE")); },
++      () => { if (active) setError(true); }
++    );
++    return () => { active = false; };
++  }, [token]);
++  return <section aria-label="Seleccionar proyecto de Alcance">
++    <h2>{view === "scope-items" ? "Scope Items" : "Plan Items"}</h2>
++    <p>Selecciona el espacio de proyecto autorizado para continuar.</p>
++    {error ? <p role="alert">No se pudieron consultar tus proyectos. Vuelve a cargar para reintentar.</p>
++      : projects === null ? <p role="status">Consultando proyectos…</p>
++      : !projects.length ? <p>No tienes un espacio de proyecto activo asignado.</p>
++      : <ul>{projects.map(p => <li key={p.workspace_id}><Link to={`/workspaces/${p.workspace_id}/scope-manager?view=${view}`}>{p.workspace_name} · {p.record_code}</Link></li>)}</ul>}
++  </section>;
++}
+--- a/frontend/src/features/scope-foundation/ScopeItemsWorkspace.tsx
++++ b/frontend/src/features/scope-foundation/ScopeItemsWorkspace.tsx
+@@ -135,6 +135,7 @@
+         </label>
+       </div>
+       <div className="scopeTable">
++        {!data.items.length && <p role="status">Este proyecto no tiene partidas de alcance. {can("item.edit") ? "Registra la primera partida para iniciar su revisión." : "Consulta al responsable de Alcance."}</p>}
+         <table aria-label="Scope Items table">
+           <thead>
+             <tr>
+--- a/frontend/src/features/scope-foundation/PlanItemsWorkspace.tsx
++++ b/frontend/src/features/scope-foundation/PlanItemsWorkspace.tsx
+@@ -160,6 +160,7 @@
+         </p>
+       ) : null}
+       <div className="scopeTable">
++        {!data.plan_items.length && <p role="status">Este proyecto no tiene unidades de planificación. {can("plan.edit") ? "Selecciona una partida aprobada antes de asignar cantidades." : "Consulta al responsable de planificación."}</p>}
+         <table aria-label="Plan Items">
+           <thead>
+             <tr>

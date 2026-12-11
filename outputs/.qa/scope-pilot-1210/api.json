@@ -1,0 +1,23 @@
+{
+  "item": 71,
+  "rows": [
+    {
+      "id": 70,
+      "version": 2,
+      "status": "PUBLISHED",
+      "quantity": "60.00000000",
+      "unit": "m"
+    },
+    {
+      "id": 71,
+      "version": 2,
+      "status": "PUBLISHED",
+      "quantity": "40.00000000",
+      "unit": "m"
+    }
+  ],
+  "replay": 70,
+  "stale": 412,
+  "excess": 422,
+  "reader": 403
+}

@@ -1,0 +1,461 @@
+{
+  "checks": [
+    {
+      "label": "menu Scope Items",
+      "at": "2026-12-10T21:31:06.495Z",
+      "value": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=scope-items"
+    },
+    {
+      "label": "partida",
+      "at": "2026-12-10T21:31:06.532Z",
+      "value": "\t\tALC-100\nPartida de control del piloto\n\tINSTALL\t100.00000000 m\nFuente 100.00000000 · aprobada 100.00000000\n\tMANUAL\n· r1\n\tAPPROVED\nBaseline #21\n\tVer ScopePreparar Scope sucesor"
+    },
+    {
+      "label": "atrás",
+      "at": "2026-12-10T21:31:18.657Z",
+      "value": "http://127.0.0.1:5547/app/scope-items"
+    },
+    {
+      "label": "menu Plan Items",
+      "at": "2026-12-10T21:31:33.784Z",
+      "value": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=plan-items"
+    },
+    {
+      "label": "crear 60",
+      "at": "2026-12-10T21:31:35.221Z",
+      "value": {
+        "id": 72,
+        "code": "QA-1796938293786-60"
+      }
+    },
+    {
+      "label": "crear 40",
+      "at": "2026-12-10T21:31:37.770Z",
+      "value": {
+        "id": 73,
+        "code": "QA-1796938295225-40"
+      }
+    },
+    {
+      "label": "menu Plan Items",
+      "at": "2026-12-10T21:31:56.089Z",
+      "value": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=plan-items"
+    },
+    {
+      "label": "menu Plan Items",
+      "at": "2026-12-10T21:32:19.254Z",
+      "value": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=plan-items"
+    },
+    {
+      "label": "publicados",
+      "at": "2026-12-10T21:32:19.284Z",
+      "value": [
+        72,
+        73
+      ]
+    },
+    {
+      "label": "regresión",
+      "at": "2026-12-10T21:32:29.083Z",
+      "value": "3D Model y Strategy"
+    }
+  ],
+  "net": [
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1747
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 3199
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 1019
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 1569
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2747
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2871
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1091
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1266
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1264
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1880
+    },
+    {
+      "path": "/workspaces/164155964/scope-manager",
+      "status": 200,
+      "method": "GET",
+      "ms": 16
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2994
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 3034
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 3704
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 4280
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1019
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1093
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1092
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1598
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 782
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1317
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 709
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 1695
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2168
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 2182
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 972
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1071
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1120
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1501
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/plan-items",
+      "status": 201,
+      "method": "POST",
+      "ms": 273
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 844
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/plan-items",
+      "status": 201,
+      "method": "POST",
+      "ms": 300
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1059
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 799
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1380
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 1310
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 1321
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2251
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 2261
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1197
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1522
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1610
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 2169
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/plan-items/72/publish",
+      "status": 200,
+      "method": "POST",
+      "ms": 387
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 951
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/plan-items/73/publish",
+      "status": 200,
+      "method": "POST",
+      "ms": 228
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 814
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1029
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1789
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 897
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2307
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 2305
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2950
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 976
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1009
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1009
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1467
+    },
+    {
+      "path": "/workspaces/164155964/scope-manager",
+      "status": 200,
+      "method": "GET",
+      "ms": 11
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 2464
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 2500
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/home",
+      "status": 200,
+      "method": "GET",
+      "ms": 3461
+    },
+    {
+      "path": "/api/v1/workspaces/164155964/open",
+      "status": 200,
+      "method": "POST",
+      "ms": 4281
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 1463
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1587
+    },
+    {
+      "path": "/api/v1/scope/projects/164155964/overview",
+      "status": 200,
+      "method": "GET",
+      "ms": 1708
+    },
+    {
+      "path": "/api/v1/workspaces",
+      "status": 200,
+      "method": "GET",
+      "ms": 2233
+    }
+  ]
+}

@@ -135,6 +135,7 @@ export default function ScopeItemsWorkspace({
         </label>
       </div>
       <div className="scopeTable">
+        {!data.items.length && <p role="status">Este proyecto no tiene partidas de alcance. {can("item.edit") ? "Registra la primera partida para iniciar su revisión." : "Consulta al responsable de Alcance."}</p>}
         <table aria-label="Scope Items table">
           <thead>
             <tr>

@@ -1,0 +1,425 @@
+INFO:     Started server process [18692]
+INFO:     Uvicorn running on http://127.0.0.1:5548 (Press CTRL+C to quit)
+{"timestamp":"2026-12-10T19:11:28-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"fdfc8d35-5db9-43be-b23b-9e44f001e51a","method":"POST","path":"/api/v1/auth/login","status_code":200,"duration_ms":2974.45,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:62827 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e5290753-a424-415a-8163-5d125aa3fadc","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":497.23,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54696 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b53311a2-e9b4-40f9-b561-487954eb7c48","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":373.29,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54697 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"70caad21-d704-491f-a760-d3014a8ef5b9","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":297.76,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54702 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f0c71abc-565c-4702-9da1-ec935708b850","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":339.86,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54700 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"75215878-ffc6-4aab-bdea-6005524bcc8b","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":384.15,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54699 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:34-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a59e7e9c-3523-45cf-97c4-849cc2c0284e","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":405.22,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54698 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:35-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a7b6e51a-5622-450e-bfbe-d6c2c00288f9","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":424.73,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59614 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:35-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"8cd0980c-4a83-4a52-a9d1-092dc8867457","method":"GET","path":"/api/v1/projects/29782513/schedule-activities","status_code":200,"duration_ms":360.33,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61598 - "GET /api/v1/projects/29782513/schedule-activities HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:35-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"81e5026b-df7c-4fb7-b09d-3e07d6bce7b2","method":"GET","path":"/api/v1/projects/29782513/claims/window-analysis-37/rag-sources","status_code":200,"duration_ms":261.63,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49679 - "GET /api/v1/projects/29782513/claims/window-analysis-37/rag-sources HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:35-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"473b303f-4207-400e-bf7f-0e98562f06b7","method":"GET","path":"/api/v1/projects/29782513/schedule-relationships","status_code":200,"duration_ms":616.91,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61599 - "GET /api/v1/projects/29782513/schedule-relationships HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b1065e8b-ae8f-453a-879d-d69c7fd72c8c","method":"GET","path":"/api/v1/projects/29782513/guided-flow","status_code":200,"duration_ms":961.12,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61595 - "GET /api/v1/projects/29782513/guided-flow HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"57948933-12fc-4b12-aa08-5a044b4ca52d","method":"GET","path":"/api/v1/projects/29782513/forecast-vs-funding-report","status_code":200,"duration_ms":434.11,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60082 - "GET /api/v1/projects/29782513/forecast-vs-funding-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ded38041-2dba-46a2-aedb-e0973626a0a2","method":"GET","path":"/api/v1/projects/29782513/process-flow-board","status_code":200,"duration_ms":1180.76,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61596 - "GET /api/v1/projects/29782513/process-flow-board HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e455d213-061b-47b9-9d32-ef1ea57c3612","method":"GET","path":"/api/v1/projects/29782513/integrated-control-matrix","status_code":200,"duration_ms":652.49,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50267 - "GET /api/v1/projects/29782513/integrated-control-matrix HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a14c71a3-d599-4dc5-bc76-b6826b07979a","method":"GET","path":"/api/v1/projects/29782513/closeout-report","status_code":200,"duration_ms":450.17,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58096 - "GET /api/v1/projects/29782513/closeout-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b007120a-02b4-4ff7-9d7d-b5914bd24b9a","method":"GET","path":"/api/v1/projects/29782513/wbs","status_code":200,"duration_ms":443.75,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56995 - "GET /api/v1/projects/29782513/wbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"4e2a748f-c54f-4050-bee8-652674579244","method":"GET","path":"/api/v1/projects/29782513/control-accounts","status_code":200,"duration_ms":410.98,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59100 - "GET /api/v1/projects/29782513/control-accounts HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"cdcb7406-8311-4a88-971d-089883428507","method":"GET","path":"/api/v1/projects/29782513/cost-codes","status_code":200,"duration_ms":381.35,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61705 - "GET /api/v1/projects/29782513/cost-codes HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"eba559f3-1808-454a-8782-a6f5254af15a","method":"GET","path":"/api/v1/projects/29782513/cbs","status_code":200,"duration_ms":466.51,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55629 - "GET /api/v1/projects/29782513/cbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:36-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"6db908c3-7c70-4680-9b77-050e75ec800c","method":"GET","path":"/api/v1/projects/29782513/rate-sheets","status_code":200,"duration_ms":312.34,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51714 - "GET /api/v1/projects/29782513/rate-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b7e2bd63-ee22-4cbe-a088-1a629870d326","method":"GET","path":"/api/v1/projects/29782513/reconciliation-report","status_code":200,"duration_ms":418.34,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61615 - "GET /api/v1/projects/29782513/reconciliation-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"6fa72b4f-fb5e-4d5b-a977-8d6c471ffaa1","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":266.2,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60754 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f199dfa2-55af-4b3b-bf2f-2952da612421","method":"GET","path":"/api/v1/projects/29782513/dashboard","status_code":200,"duration_ms":2259.49,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59615 - "GET /api/v1/projects/29782513/dashboard HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"93db1d9b-685c-4cc7-bd7b-f37c7ce2542f","method":"GET","path":"/api/v1/projects/29782513/agents/control-audit/runs","status_code":200,"duration_ms":346.86,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52555 - "GET /api/v1/projects/29782513/agents/control-audit/runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a8960fcc-895c-4db7-af37-bc09742e9914","method":"GET","path":"/api/v1/projects/29782513/business-process-policies","status_code":200,"duration_ms":460.04,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50927 - "GET /api/v1/projects/29782513/business-process-policies HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"707d6e5b-8046-4d68-9146-1fca85126f05","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":540.51,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60756 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ff492e9f-6820-414a-9c27-dd18bce42c32","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":461.78,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64299 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ea77c331-39f4-446f-bac7-3b6eb81c45f9","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":259.75,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55486 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c780405f-e80a-40a0-baae-8e14793d623a","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":459.27,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58155 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"1018f80a-7f0e-4521-ba42-a28d3d0dcd5e","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":364.16,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55485 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"2fd8aacd-c4df-43d4-8ee2-21dc2aacad55","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":315.24,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57763 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"2deeb2ce-2739-4fcc-9b6f-7ba139867892","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":234.82,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57766 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7d4f4a95-47c7-49ce-adf4-c21129d5830d","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":294.91,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57764 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"13fd8509-6fa0-45a2-9cf9-2a5225b487f5","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":838.03,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55484 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5f3731ad-692b-4843-994f-803c7aa5ad3c","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":274.06,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56898 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"cf79e1e8-1b3f-4060-af5b-9a6cc823e085","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":379.79,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57767 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:42-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"968158fb-d567-4a6e-85c6-bd6b92cc1531","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1151.7,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59870 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e372b813-c346-40b9-b33e-3d0730f8e0a0","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":2107.9,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59871 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0e068ad6-3868-4ea6-9d17-163f245aecd3","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":1693.53,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61448 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:46-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e8cfd09c-4f1b-4a3f-b432-a59019e4065c","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":2357.49,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60211 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:46-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"25d8f641-75b2-432c-a130-bdc279c15a8f","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":2346.67,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60212 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:47-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:11:47-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:11:47-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:11:47-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:11:47-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bd25da62-40ea-4146-bb4e-0ffe0288313d","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":3823.41,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60210 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:48-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"491c61b1-94b6-40cb-9be2-62cfdada3d81","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1929.09,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57102 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:48-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"6f4c0b68-2210-4936-9538-1e0be73e98c4","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1870.4,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57105 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:49-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"fc53a13d-0932-44e3-8293-198cd0001385","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":2420.76,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57101 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:51-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"dab4668f-a4ba-4753-bdc3-706bf0125c16","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":4358.91,"client_host":"127.0.0.1"}
+{"timestamp":"2026-12-10T19:11:56-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"32ad4daa-770c-4c3e-bbaf-86cb4e05326f","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":3061.28,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53175 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:57-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"9800b07d-51b3-485c-a444-4b4128d03cf4","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":4498.79,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53174 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:57-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7eb79230-98b3-45be-8ea0-e6b504cd7c9a","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":4436.93,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53178 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:58-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ae61b0f4-b703-41bc-bb99-1cd4d59393b6","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":5138.02,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53177 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:11:58-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:11:58-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:11:59-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:11:59-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:11:59-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bd6c7103-cb2f-4f6e-a138-212b496432c1","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1168.53,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53155 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:00-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"545fb395-c573-49e5-96be-805ef4198273","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1274.57,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53156 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:00-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"cd2c144b-5747-46b6-8a15-799dda782f4e","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1377.21,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53154 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:00-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0fea689a-dee7-434e-bacc-814240789c08","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":2189.39,"client_host":"127.0.0.1"}
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"53e37f82-652f-4c9f-86e2-569cd83c2181","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":264.36,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53741 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"87c30980-8329-48b7-80e9-684b23e236c9","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":139.16,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53746 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5ef8715a-e10c-4397-a469-5e1f50bdc810","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":179.57,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53745 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0c040223-2025-44de-9f11-a3942ffbf89d","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":238.68,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53743 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b30e1261-2908-4e78-915a-1609cbf75342","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":228.19,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53744 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:04-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d3b99a93-35b3-451f-aba8-0da2fd3dbb86","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":290.21,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53747 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"faf0ddce-6aaf-4a45-88e1-64e7e204ded3","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":447.49,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:62588 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"86ea73b4-6be2-40c6-872a-21175bfcde78","method":"GET","path":"/api/v1/projects/29782513/claims/window-analysis-37/rag-sources","status_code":200,"duration_ms":125.35,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:62592 - "GET /api/v1/projects/29782513/claims/window-analysis-37/rag-sources HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"4f51a0e5-53e6-4ace-b564-d008e176fd8e","method":"GET","path":"/api/v1/projects/29782513/schedule-relationships","status_code":200,"duration_ms":318.51,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58520 - "GET /api/v1/projects/29782513/schedule-relationships HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"fb9ccad2-d8ee-4e0e-9327-5c61e9188514","method":"GET","path":"/api/v1/projects/29782513/schedule-activities","status_code":200,"duration_ms":530.31,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58518 - "GET /api/v1/projects/29782513/schedule-activities HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d886267c-5503-47b2-988c-c741f0f67542","method":"GET","path":"/api/v1/projects/29782513/forecast-vs-funding-report","status_code":200,"duration_ms":191.41,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55748 - "GET /api/v1/projects/29782513/forecast-vs-funding-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7824fd64-0d58-4d70-b937-4dcaddc415d1","method":"GET","path":"/api/v1/projects/29782513/process-flow-board","status_code":200,"duration_ms":757.79,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58517 - "GET /api/v1/projects/29782513/process-flow-board HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b1c77b1f-7ed7-4bf1-8c0e-b5063ee96b97","method":"GET","path":"/api/v1/projects/29782513/integrated-control-matrix","status_code":200,"duration_ms":395.23,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64186 - "GET /api/v1/projects/29782513/integrated-control-matrix HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:05-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b3600df5-0d06-4c94-b8b8-855381fdd6f3","method":"GET","path":"/api/v1/projects/29782513/guided-flow","status_code":200,"duration_ms":898.71,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58516 - "GET /api/v1/projects/29782513/guided-flow HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e9d83bef-1e9b-483d-9298-5039b7b30af5","method":"GET","path":"/api/v1/projects/29782513/closeout-report","status_code":200,"duration_ms":311.9,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50713 - "GET /api/v1/projects/29782513/closeout-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"55590ff9-7e33-49ba-8c7d-c31400945bf7","method":"GET","path":"/api/v1/projects/29782513/control-accounts","status_code":200,"duration_ms":256.28,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57142 - "GET /api/v1/projects/29782513/control-accounts HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"98ef41e9-880e-4760-a71a-bf4ebea019cc","method":"GET","path":"/api/v1/projects/29782513/wbs","status_code":200,"duration_ms":289.96,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53899 - "GET /api/v1/projects/29782513/wbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d38a36e8-7832-4c12-8163-b9250732f377","method":"GET","path":"/api/v1/projects/29782513/cbs","status_code":200,"duration_ms":322.2,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54505 - "GET /api/v1/projects/29782513/cbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e3336a6e-7255-4518-afe7-cd1551e6f0d0","method":"GET","path":"/api/v1/projects/29782513/cost-codes","status_code":200,"duration_ms":330.88,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59184 - "GET /api/v1/projects/29782513/cost-codes HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"8a089b5b-3332-47e3-91d0-a642dd8d4b13","method":"GET","path":"/api/v1/projects/29782513/rate-sheets","status_code":200,"duration_ms":245.88,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:62497 - "GET /api/v1/projects/29782513/rate-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f1bb1b73-f55b-49fb-b7d7-dda47ede62ea","method":"GET","path":"/api/v1/projects/29782513/business-process-policies","status_code":200,"duration_ms":221.12,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54009 - "GET /api/v1/projects/29782513/business-process-policies HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"8a1c6077-f4a0-4e6b-9a19-0cd3f6e9a444","method":"GET","path":"/api/v1/projects/29782513/agents/control-audit/runs","status_code":200,"duration_ms":235.15,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63119 - "GET /api/v1/projects/29782513/agents/control-audit/runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"310abf6c-9eb5-45ff-8b94-0a18c66bc2c1","method":"GET","path":"/api/v1/projects/29782513/reconciliation-report","status_code":200,"duration_ms":358.97,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54008 - "GET /api/v1/projects/29782513/reconciliation-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f8179959-3f8e-4102-8c56-bcffd1af04ab","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":320.39,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56524 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"52df1df0-b5d2-4a93-8702-1002ee5fdfc6","method":"GET","path":"/api/v1/projects/29782513/dashboard","status_code":200,"duration_ms":1801.08,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58515 - "GET /api/v1/projects/29782513/dashboard HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f5fa019d-245a-4957-8423-27d059403700","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":279.67,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56525 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c0ae18d9-810b-459f-8b83-42c46e2d9868","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":198.18,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52708 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:06-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f3998f6a-f860-4a61-a5bf-8eb3f9bd004c","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":322.67,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59954 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"aee9e2ef-fb59-4c6d-8c18-eb0dd3999c73","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":208.02,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52219 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"77c7e8f2-4af6-488b-8404-fc019f8e33d4","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":255.17,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52218 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b3ef5001-9c71-47a8-ab13-8629719248cc","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":306.95,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52217 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0191a262-f3a5-4e82-a8ae-b478a1567c61","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":458.69,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52216 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0e27d172-ae2a-4691-8a0b-5352c11c475e","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":268.04,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60583 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"84aa6021-ec5d-409a-a032-6b7fc9fedbff","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":604.93,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59956 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bc18bd9d-52fd-4e36-85bb-9d7edd3a0e06","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":128.45,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50376 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:07-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"1db51f44-e0f6-48ac-90f1-4959b8a40cd5","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":448.29,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50375 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:10-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"4742ad28-b43f-401b-8b1d-ae12ba6d4261","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":825.83,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58080 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:11-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d2744803-9016-4e93-8dcc-3d0ea0fda641","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1405.64,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58081 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:12-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e411e562-b211-4706-93f6-dc301e0f2f9e","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":1502.86,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53963 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:12-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"09cc74db-9c5a-4fe1-9576-849f1f2a072f","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":1495.56,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50981 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:13-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"41dc04e9-d21b-48ed-a6f9-804c62b86dd3","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":2051.3,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50979 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:14-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d149e953-7aac-428b-900f-95472399476c","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":2609.48,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50980 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:14-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:14-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:14-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:14-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:15-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"61ee6440-528f-492e-9eec-7229fcd63b90","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1024.29,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57150 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:15-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5fe5c986-d0a6-4a27-8a2a-609b590b891f","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1093.69,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57151 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:15-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ba1e6341-669a-4c37-8f96-aa9c3e6bde18","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1209.65,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57149 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:15-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"8326d426-f717-4373-940f-b08446de953c","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1636.58,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57148 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"33e4144e-67b9-4d09-b316-8e109f80f93a","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":190.1,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56707 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"dbe8bd3d-7250-415a-afa9-986d626ac816","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":113.27,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56711 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"eff86604-3b9c-4231-825a-890bb3b5fcd9","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":167.12,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56708 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"89ca9176-d55a-4de7-9815-6595f89a251a","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":153.07,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56710 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"36ed26d8-abdb-4fde-88c0-65fa3b9575e6","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":176.26,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56709 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:20-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7ec93bd6-c0ea-4cbd-b405-d75e9e50ede6","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":172.78,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56712 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"20bef76c-0f06-45b0-849a-d98d5c082507","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":308.66,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58550 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"9162de6c-ad1f-450f-aaf6-97c549218133","method":"GET","path":"/api/v1/projects/29782513/schedule-relationships","status_code":200,"duration_ms":197.03,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56411 - "GET /api/v1/projects/29782513/schedule-relationships HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ab88ebf4-c20c-4b2e-b9e4-e1cc7e030890","method":"GET","path":"/api/v1/projects/29782513/claims/window-analysis-37/rag-sources","status_code":200,"duration_ms":213.3,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54521 - "GET /api/v1/projects/29782513/claims/window-analysis-37/rag-sources HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"584127f3-0da9-47e3-9afc-006fd5457cbe","method":"GET","path":"/api/v1/projects/29782513/schedule-activities","status_code":200,"duration_ms":537.57,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56410 - "GET /api/v1/projects/29782513/schedule-activities HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"77711586-5056-4850-81a7-887d64c48c87","method":"GET","path":"/api/v1/projects/29782513/guided-flow","status_code":200,"duration_ms":796.76,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56407 - "GET /api/v1/projects/29782513/guided-flow HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:21-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bc8d3870-71b4-4b35-884d-d789f8c8f022","method":"GET","path":"/api/v1/projects/29782513/integrated-control-matrix","status_code":200,"duration_ms":437.17,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56561 - "GET /api/v1/projects/29782513/integrated-control-matrix HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"884078fa-1816-4898-bdfa-456d0c6145c0","method":"GET","path":"/api/v1/projects/29782513/forecast-vs-funding-report","status_code":200,"duration_ms":596.39,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59545 - "GET /api/v1/projects/29782513/forecast-vs-funding-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0b217a53-0b1d-467b-a681-5bed2bd0d19e","method":"GET","path":"/api/v1/projects/29782513/process-flow-board","status_code":200,"duration_ms":1418.54,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56409 - "GET /api/v1/projects/29782513/process-flow-board HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a41f100e-7df4-4f66-bb27-75bca118fdbb","method":"GET","path":"/api/v1/projects/29782513/closeout-report","status_code":200,"duration_ms":857.18,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63083 - "GET /api/v1/projects/29782513/closeout-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d4326a4f-a804-4536-a6fb-9cb472abb54f","method":"GET","path":"/api/v1/projects/29782513/wbs","status_code":200,"duration_ms":807.15,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52581 - "GET /api/v1/projects/29782513/wbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"93272a71-2c3d-4ca0-82da-815dc15f609d","method":"GET","path":"/api/v1/projects/29782513/control-accounts","status_code":200,"duration_ms":802.79,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52582 - "GET /api/v1/projects/29782513/control-accounts HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:22-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"3f9efeb5-7b5c-41f7-b978-577a0b110c51","method":"GET","path":"/api/v1/projects/29782513/cbs","status_code":200,"duration_ms":651.3,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59088 - "GET /api/v1/projects/29782513/cbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"663b6a48-61f9-43d3-bd8f-f0dc29cfc605","method":"GET","path":"/api/v1/projects/29782513/rate-sheets","status_code":200,"duration_ms":550.96,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50880 - "GET /api/v1/projects/29782513/rate-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"984ad4eb-8408-45e8-8b84-618f6c0834aa","method":"GET","path":"/api/v1/projects/29782513/cost-codes","status_code":200,"duration_ms":658.95,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50481 - "GET /api/v1/projects/29782513/cost-codes HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"93ca9c17-ca2c-4c3e-8316-4e5fc0ea3f75","method":"GET","path":"/api/v1/projects/29782513/business-process-policies","status_code":200,"duration_ms":369.74,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55272 - "GET /api/v1/projects/29782513/business-process-policies HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"45de997c-2ee4-4516-92d7-0daf10c3a2ff","method":"GET","path":"/api/v1/projects/29782513/agents/control-audit/runs","status_code":200,"duration_ms":279.69,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55273 - "GET /api/v1/projects/29782513/agents/control-audit/runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"add9ab64-f229-4bce-9199-2e211eea96a0","method":"GET","path":"/api/v1/projects/29782513/reconciliation-report","status_code":200,"duration_ms":481.87,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52937 - "GET /api/v1/projects/29782513/reconciliation-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"40c330e9-0c57-4fed-a61a-e91b1df17914","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":266.94,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51888 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"02bbf24f-ac88-42af-a657-c721c73f1007","method":"GET","path":"/api/v1/projects/29782513/dashboard","status_code":200,"duration_ms":2546.57,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56406 - "GET /api/v1/projects/29782513/dashboard HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"79bb9266-c452-46f7-90a6-d9bb5214c41c","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":252.69,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51889 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"cb404953-1846-4ccd-aaeb-20d547955ee2","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":365.12,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59588 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"28934c71-fdb8-499e-a05e-a2bc8301ca6f","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":320.31,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58373 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"acbc9c5c-80bc-42ed-88e7-d63d2d14f57f","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":227.95,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53573 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7e71ba3e-6783-40b9-a3a0-69fd61f41fe2","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":284.05,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56127 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"71be346e-77d3-4a23-bcc2-167e869c3999","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":370.38,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50501 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:23-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"3eacf2e4-32e8-4965-9ac1-ace592330069","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":291.0,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56606 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:24-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"4cae9b04-d398-476b-b162-1b78c9eff076","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":291.97,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51676 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:24-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"96d66e63-47c8-4ea4-8eb8-53870c1eb7bf","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":681.48,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58374 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:24-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"148abfc7-c7d1-4ca6-978c-c5566e0e0ad4","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":185.34,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56043 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:24-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"21232be2-35c6-4fa9-9a87-4fd454d13b51","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":448.04,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51506 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:27-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"094a828b-8e2c-47bb-b14b-c8f65cbb2292","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":792.81,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55071 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:28-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"2b229073-7bdc-4667-87a3-d4430a85497a","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1499.15,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:62739 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:29-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"385d86c9-2b48-4855-985e-7608c033d60b","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":1609.41,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64546 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:29-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ad081013-c6c1-464f-875d-01e82003e53e","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":2249.24,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:52445 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:29-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ba79fc41-f5a7-4af6-833a-ee2c29018364","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":2186.03,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64547 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:30-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:30-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:30-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:30-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:30-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d95e1705-8aa0-46e8-8be1-8022efb83cd0","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":3210.86,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64545 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:31-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"eafc5d58-c681-4aa8-a329-b11d02a11650","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1202.65,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51882 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:31-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e34d9ed6-3c2a-4883-bc74-70e90b655fae","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1298.08,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51880 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:31-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"f09f71bf-5126-4814-b148-a81b960cc1cb","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1729.49,"client_host":"127.0.0.1"}
+{"timestamp":"2026-12-10T19:12:33-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d3f85f84-4f0a-4e60-8c7f-16b6e59a56af","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":3107.03,"client_host":"127.0.0.1"}
+{"timestamp":"2026-12-10T19:12:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c4c6d188-3ec3-4bc0-ada6-6da84b90f478","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":2126.27,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61608 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:37-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e31fc30a-caaa-4c34-87df-9212095d2814","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":2176.38,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61607 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"175f538e-9111-4e43-a2ef-c6164c434206","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":3353.45,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61606 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:38-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b23709eb-9834-4c14-9852-797f005beee4","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":3314.92,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61609 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:38-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:38-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:39-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:39-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:39-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"52577b54-e512-4b8f-952d-188d1a01820c","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1137.2,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61617 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:39-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"25491883-542d-4f48-a028-6614c20040ad","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1154.82,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53688 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:39-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"6c21c79f-ad3c-418d-a3f2-6cbca97cd61f","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1227.58,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53686 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:40-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0e4d80f0-f4f4-4c58-9e61-fb563c8fdaf1","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1896.74,"client_host":"127.0.0.1"}
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e7edd992-6235-4fcd-acc9-7fdf921db080","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":125.07,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57105 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bcd1d7ac-eed2-4898-a56e-fb83c97163e0","method":"GET","path":"/api/v1/users","status_code":200,"duration_ms":82.82,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57112 - "GET /api/v1/users HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"2e4bebed-4c40-4619-8421-40c893b4dedf","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":118.47,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57109 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"1c211f7f-9aec-41df-934d-441a34330e7d","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":107.68,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57110 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e1217429-a773-4bd1-9df7-d1480205c429","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":158.31,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57099 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"8ddcbad9-f4b7-4674-ae14-2dcb317b0996","method":"GET","path":"/api/v1/roles","status_code":200,"duration_ms":146.34,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57113 - "GET /api/v1/roles HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d503c656-3c2d-4a9d-a6d5-e4936cee863f","method":"GET","path":"/api/v1/projects","status_code":200,"duration_ms":47.19,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61095 - "GET /api/v1/projects HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"01051e96-f99f-4c21-bd6f-319d3f1befe6","method":"GET","path":"/api/v1/projects/29782513/schedule-relationships","status_code":200,"duration_ms":154.53,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63970 - "GET /api/v1/projects/29782513/schedule-relationships HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"08377552-b4b3-4b8f-b282-368517d3033d","method":"GET","path":"/api/v1/projects/29782513/schedule-activities","status_code":200,"duration_ms":185.9,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63969 - "GET /api/v1/projects/29782513/schedule-activities HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:43-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"bcb34610-5283-4772-8e8b-e518db190fab","method":"GET","path":"/api/v1/projects/29782513/guided-flow","status_code":200,"duration_ms":395.27,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63966 - "GET /api/v1/projects/29782513/guided-flow HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"301f9ada-90d2-485c-a28c-ab608e5bd7dc","method":"GET","path":"/api/v1/projects/29782513/process-flow-board","status_code":200,"duration_ms":430.66,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63967 - "GET /api/v1/projects/29782513/process-flow-board HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"04b6aeb7-3ac2-40fb-beb4-7d4a3ed882b8","method":"GET","path":"/api/v1/projects/29782513/claims/window-analysis-37/rag-sources","status_code":200,"duration_ms":412.5,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49963 - "GET /api/v1/projects/29782513/claims/window-analysis-37/rag-sources HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"47c902cc-7314-4c72-9b76-c136a91a3eab","method":"GET","path":"/api/v1/projects/29782513/forecast-vs-funding-report","status_code":200,"duration_ms":241.41,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57364 - "GET /api/v1/projects/29782513/forecast-vs-funding-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e3ab6778-5b9f-4eaa-ba96-2814544065a3","method":"GET","path":"/api/v1/projects/29782513/integrated-control-matrix","status_code":200,"duration_ms":331.37,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50818 - "GET /api/v1/projects/29782513/integrated-control-matrix HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"1663b804-3591-4ba3-af27-e268002588ec","method":"GET","path":"/api/v1/projects/29782513/closeout-report","status_code":200,"duration_ms":194.43,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55710 - "GET /api/v1/projects/29782513/closeout-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"6b436a8f-06bf-4410-83a3-04c9ebe3efe3","method":"GET","path":"/api/v1/projects/29782513/wbs","status_code":200,"duration_ms":188.3,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57439 - "GET /api/v1/projects/29782513/wbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e925bdbe-5d81-4655-a4e3-4d1596225ec2","method":"GET","path":"/api/v1/projects/29782513/control-accounts","status_code":200,"duration_ms":186.57,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57615 - "GET /api/v1/projects/29782513/control-accounts HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c829d257-ff9f-43ad-b563-b1d9eb40479e","method":"GET","path":"/api/v1/projects/29782513/cbs","status_code":200,"duration_ms":208.64,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57123 - "GET /api/v1/projects/29782513/cbs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"aa65d7e1-9331-4cd3-b56e-adb64a457298","method":"GET","path":"/api/v1/projects/29782513/dashboard","status_code":200,"duration_ms":922.03,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63965 - "GET /api/v1/projects/29782513/dashboard HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"82c9e3b8-2815-439c-902f-6ea1f7c4f18f","method":"GET","path":"/api/v1/projects/29782513/rate-sheets","status_code":200,"duration_ms":208.03,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51869 - "GET /api/v1/projects/29782513/rate-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"ac0f9105-8cc7-42f5-baf1-21feb3c8c123","method":"GET","path":"/api/v1/projects/29782513/cost-codes","status_code":200,"duration_ms":234.5,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:51868 - "GET /api/v1/projects/29782513/cost-codes HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"36fd53c2-aa3c-49e7-abe3-5de93fa8dd27","method":"GET","path":"/api/v1/projects/29782513/reconciliation-report","status_code":200,"duration_ms":251.07,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50570 - "GET /api/v1/projects/29782513/reconciliation-report HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"9132e901-dc6f-48dc-bf53-03117e071960","method":"GET","path":"/api/v1/projects/29782513/business-process-policies","status_code":200,"duration_ms":212.18,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:60667 - "GET /api/v1/projects/29782513/business-process-policies HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"0e732f8a-bb0f-4e73-8b23-9acac9377993","method":"GET","path":"/api/v1/projects/29782513/agents/control-audit/runs","status_code":200,"duration_ms":166.5,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:56694 - "GET /api/v1/projects/29782513/agents/control-audit/runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a8cd7926-1b0d-4c8d-adcf-6c7c48e2023b","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":226.38,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:53566 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c0b9ee9e-1499-48a5-ad66-d58141ba2a83","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":221.13,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57178 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"df9052e5-e4e6-4e8f-bc72-2abebb22a6a1","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":265.98,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:57179 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"9f6d4d05-da6d-4a5b-811b-9077c7ca327f","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":233.31,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:64013 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b554dd04-fbb1-4339-8a83-fa15c4732ab5","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":187.88,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55632 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:44-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7985558a-418e-4e23-8a10-034a8afb0f5d","method":"GET","path":"/api/v1/projects/29782513/operational-setup","status_code":404,"duration_ms":213.97,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63015 - "GET /api/v1/projects/29782513/operational-setup HTTP/1.1" 404 Not Found
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"373ff195-33ef-4676-aaee-049bc1366228","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":430.49,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:50837 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5c19850f-5245-4c7b-9987-7340954272c3","method":"GET","path":"/api/v1/projects/29782513/activity-sheets","status_code":200,"duration_ms":259.91,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:54280 - "GET /api/v1/projects/29782513/activity-sheets HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a65f85dd-169f-4de0-be86-5ac42a8182a9","method":"GET","path":"/api/v1/projects/29782513/bim-models","status_code":200,"duration_ms":184.9,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:58265 - "GET /api/v1/projects/29782513/bim-models HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"c5e43c78-e53b-4f57-9b5d-dbdfc75b3dc9","method":"GET","path":"/api/v1/projects/29782513/quantity-takeoff-runs","status_code":200,"duration_ms":223.73,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:61857 - "GET /api/v1/projects/29782513/quantity-takeoff-runs HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e3766258-75f1-4161-b78e-10747f2e13f7","method":"GET","path":"/api/v1/projects/29782513/colombia-apu-catalog","status_code":200,"duration_ms":96.52,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63954 - "GET /api/v1/projects/29782513/colombia-apu-catalog HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:45-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"7f5928dc-02a5-4e08-912b-68b550cb3057","method":"GET","path":"/api/v1/projects/29782513/bim-quantity-rules","status_code":200,"duration_ms":270.2,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:59022 - "GET /api/v1/projects/29782513/bim-quantity-rules HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:48-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"b8cc6840-ecdc-4a4d-a1cd-c7360c975955","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":885.84,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49184 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:48-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"a32960fb-9db3-4c75-b8d2-4bb77564f807","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1536.88,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:55536 - "GET /api/v1/workspaces?workspace_type=PROJECT&status=ACTIVE HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:51-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"9b62dedd-e142-46b4-a707-3c9c76aa62f3","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":1774.82,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:63796 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:51-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"e4e60ec9-e8a0-42f1-8798-aa94f8b3f55d","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":1764.74,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:65243 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:51-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"34d73184-0c59-4839-962f-5d648995dc82","method":"GET","path":"/api/v1/workspaces/164155964/home","status_code":200,"duration_ms":2221.33,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:65245 - "GET /api/v1/workspaces/164155964/home HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:52-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"847539e9-5dbd-41ff-8f8d-47814d81a65d","method":"POST","path":"/api/v1/workspaces/164155964/open","status_code":200,"duration_ms":2922.15,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:65244 - "POST /api/v1/workspaces/164155964/open HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:52-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:52-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.authorization.resolved"}
+{"timestamp":"2026-12-10T19:12:52-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:52-0500","level":"INFO","logger":"app.modules.operational_context.service","message":"operational.context.resolved"}
+{"timestamp":"2026-12-10T19:12:53-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"d91c5c7f-ff87-4b9e-bfaf-8863d4ff73e5","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1042.94,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49711 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:53-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"390f66cb-c0dd-471a-adc5-ce743277c34f","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1125.96,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49710 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:53-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5ca50516-97b1-4f39-829b-d42bd3fa6dab","method":"GET","path":"/api/v1/scope/projects/164155964/overview","status_code":200,"duration_ms":1166.33,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49712 - "GET /api/v1/scope/projects/164155964/overview HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:54-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"53bc5990-bdda-4f6e-93d2-a66a048526b4","method":"GET","path":"/api/v1/workspaces","status_code":200,"duration_ms":1650.39,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49709 - "GET /api/v1/workspaces HTTP/1.1" 200 OK
+{"timestamp":"2026-12-10T19:12:54-0500","level":"INFO","logger":"pypmis.request","message":"request_completed","request_id":"5ab96221-aaab-4ba2-95aa-7c01bbdb8ab6","method":"PUT","path":"/api/v1/scope/projects/164155964/items/69","status_code":403,"duration_ms":42.09,"client_host":"127.0.0.1"}
+INFO:     127.0.0.1:49718 - "PUT /api/v1/scope/projects/164155964/items/69 HTTP/1.1" 403 Forbidden

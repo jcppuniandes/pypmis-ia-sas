@@ -1,0 +1,11 @@
+{
+  "empty": {
+    "workspace": 164155968,
+    "status": 200
+  },
+  "disabled": {
+    "workspace": 164155965,
+    "status": 409,
+    "reason": "WORKSPACE_ROUTE_NOT_OPERATIONAL"
+  }
+}

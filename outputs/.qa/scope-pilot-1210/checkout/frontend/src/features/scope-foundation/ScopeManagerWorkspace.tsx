@@ -11,8 +11,9 @@ import type { ScopeOverview, Command } from "./types";
 import "./scopeFoundation.css";
 
 const tabs = ["3D Model", "Scope Items", "Strategy & Path of Execution", "Plan Items"] as const;
-export default function ScopeManagerWorkspace({ token, workspaceId }: { token: string; workspaceId: number }) {
-  const [tab, setTab] = useState<(typeof tabs)[number]>("3D Model");
+export default function ScopeManagerWorkspace({ token, workspaceId, routeView, onRouteView }: { token: string; workspaceId: number; routeView?: string | null; onRouteView?: (v: string) => void }) {
+  const [localTab, setTab] = useState<(typeof tabs)[number]>("3D Model");
+  const tab = routeView === "scope-items" ? "Scope Items" : routeView === "plan-items" ? "Plan Items" : localTab;
   const [data, setData] = useState<ScopeOverview | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -130,7 +131,11 @@ export default function ScopeManagerWorkspace({ token, workspaceId }: { token: s
           </p>
           <nav className="scopeTabs" aria-label="Scope Manager submodules">
             {tabs.map((label) => (
-              <button key={label} type="button" aria-pressed={tab === label} onClick={() => setTab(label)}>
+              <button key={label} type="button" aria-pressed={tab === label} onClick={() => {
+                setTab(label === "Plan Items" || label === "Scope Items" ? (onRouteView ? "3D Model" : label) : label);
+                const view = label === "Plan Items" ? "plan-items" : label === "Scope Items" ? "scope-items" : "";
+                if (onRouteView && view !== (routeView ?? "")) onRouteView(view);
+              }}>
                 {label}
               </button>
             ))}

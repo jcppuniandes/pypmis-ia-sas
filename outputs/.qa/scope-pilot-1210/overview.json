@@ -1,0 +1,27 @@
+{
+  "item": {
+    "id": 69,
+    "scope_code": "ALC-100",
+    "quantity": "100.00000000",
+    "source_type": "MANUAL",
+    "revision": 1,
+    "status": "APPROVED",
+    "baseline_reference": 21
+  },
+  "plans": [
+    {
+      "id": 72,
+      "quantity": "60.00000000",
+      "unit": "m",
+      "version": 2,
+      "status": "PUBLISHED"
+    },
+    {
+      "id": 73,
+      "quantity": "40.00000000",
+      "unit": "m",
+      "version": 2,
+      "status": "PUBLISHED"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="14" failures="0" errors="0" time="12.312">
+    <testsuite name="src/features/scope-foundation/scopeFoundation.test.tsx" timestamp="2026-12-10T21:33:14.823Z" hostname="LAPTOP-4TR3E31D" tests="14" failures="0" errors="0" skipped="0" time="1.4351806">
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; uses only canonical project scope API routes" time="0.0264775">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; sends O1A-compatible ETag and idempotency for a draft edit" time="0.0077997">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; uploads the actual file in multipart form without a guessed content type" time="0.0104811">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; does not fall back to legacy source routes after a canonical denial" time="0.0092923">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; adapts unit metadata without silently assuming metres" time="0.0015808">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; preserves original source quantity and property information in the reused viewer" time="0.0041639">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; derives display aliases only from immutable baseline and derived snapshots" time="0.0025731">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; shows four coherent submodules and no mutations for a read-only user" time="0.5399291">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; exposes a denial without showing a guessed Project or Scope state" time="0.0437186">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; creates manual Scope with explicit nature, quantity and unit" time="0.2673984">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; keeps approved Scope read-only and offers a successor rather than editing baseline facts" time="0.192657">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; sends governed AWP applicability rather than an unsupported authority flag" time="0.2369595">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; clearly marks downstream mappings inactive" time="0.0400673">
+        </testcase>
+        <testcase classname="src/features/scope-foundation/scopeFoundation.test.tsx" name="O1B-A frontend contracts — component tests, not browser release proof &gt; does not expose ADMIN profile editing after a backend denial" time="0.0461273">
+        </testcase>
+    </testsuite>
+</testsuites>

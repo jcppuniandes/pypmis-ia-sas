@@ -1,0 +1,100 @@
+{
+  "hash": "8f427397",
+  "configHash": "6b9439b6",
+  "lockfileHash": "b0e64664",
+  "browserHash": "27fdacfd",
+  "optimized": {
+    "lucide-react": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/lucide-react@1.14.0_react@19.2.6/node_modules/lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "cf577238",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react-dom@19.2.6_react@19.2.6/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "cd0a462a",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react-dom@19.2.6_react@19.2.6/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "d420a1df",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react-router-dom@6.30.3_rea_23a1fafd1c1885490d50860037b84ac4/node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "62cf4780",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react@19.2.6/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "9987cfed",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react@19.2.6/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "4631d982",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/react@19.2.6/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "4dd8cbdb",
+      "needsInterop": true
+    },
+    "recharts": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/recharts@3.8.1_@types+react_885803f7ee2f26b7f1d49a462c9d3755/node_modules/recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "fb99c552",
+      "needsInterop": false
+    },
+    "three": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/three@0.184.0/node_modules/three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "7bf93e46",
+      "needsInterop": false
+    },
+    "three/examples/jsm/controls/OrbitControls.js": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/three@0.184.0/node_modules/three/examples/jsm/controls/OrbitControls.js",
+      "file": "three_examples_jsm_controls_OrbitControls__js.js",
+      "fileHash": "ad0d9522",
+      "needsInterop": false
+    },
+    "web-ifc": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/web-ifc@0.0.77/node_modules/web-ifc/web-ifc-api.js",
+      "file": "web-ifc.js",
+      "fileHash": "406c07d3",
+      "needsInterop": false
+    },
+    "zustand": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/zustand@4.5.7_@types+react@_7e428cfa78290c814404cd8d21266e10/node_modules/zustand/esm/index.mjs",
+      "file": "zustand.js",
+      "fileHash": "34cae79d",
+      "needsInterop": false
+    },
+    "zustand/middleware": {
+      "src": "../../../../../../../frontend/node_modules/.pnpm/zustand@4.5.7_@types+react@_7e428cfa78290c814404cd8d21266e10/node_modules/zustand/esm/middleware.mjs",
+      "file": "zustand_middleware.js",
+      "fileHash": "696f6d2c",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "react-D7k47tNH": {
+      "file": "react-D7k47tNH.js",
+      "isDynamicEntry": false
+    },
+    "three.module-omIv-ZEs": {
+      "file": "three.module-omIv-ZEs.js",
+      "isDynamicEntry": false
+    },
+    "with-selector-DioF8bTv": {
+      "file": "with-selector-DioF8bTv.js",
+      "isDynamicEntry": false
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "workspace": 164155964,
+  "tenant": 41,
+  "role": "executive",
+  "browser": "Chromium",
+  "checks": [
+    {
+      "control": "scope-persistence",
+      "utc": "2026-12-11T00:12:16.565Z",
+      "route": "/workspaces/164155964/scope-manager?view=scope-items",
+      "initial": {
+        "id": 69,
+        "scope_code": "ALC-100",
+        "quantity": "100.00000000",
+        "unit": "m",
+        "revision": 1,
+        "version": 2,
+        "baseline": 21,
+        "source": "MANUAL",
+        "status": "APPROVED"
+      },
+      "after_reload": {
+        "id": 69,
+        "scope_code": "ALC-100",
+        "quantity": "100.00000000",
+        "unit": "m",
+        "revision": 1,
+        "version": 2,
+        "baseline": 21,
+        "source": "MANUAL",
+        "status": "APPROVED"
+      },
+      "after_menu": {
+        "id": 69,
+        "scope_code": "ALC-100",
+        "quantity": "100.00000000",
+        "unit": "m",
+        "revision": 1,
+        "version": 2,
+        "baseline": 21,
+        "source": "MANUAL",
+        "status": "APPROVED"
+      }
+    },
+    {
+      "control": "plan-persistence",
+      "utc": "2026-12-11T00:12:54.488Z",
+      "route": "/workspaces/164155964/scope-manager?view=plan-items",
+      "initial": [
+        {
+          "id": 72,
+          "code": "QA-1796938293786-60",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "60.00000000",
+          "unit": "m"
+        },
+        {
+          "id": 73,
+          "code": "QA-1796938295225-40",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "40.00000000",
+          "unit": "m"
+        }
+      ],
+      "after_reload": [
+        {
+          "id": 72,
+          "code": "QA-1796938293786-60",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "60.00000000",
+          "unit": "m"
+        },
+        {
+          "id": 73,
+          "code": "QA-1796938295225-40",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "40.00000000",
+          "unit": "m"
+        }
+      ],
+      "after_menu": [
+        {
+          "id": 72,
+          "code": "QA-1796938293786-60",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "60.00000000",
+          "unit": "m"
+        },
+        {
+          "id": 73,
+          "code": "QA-1796938295225-40",
+          "status": "PUBLISHED",
+          "version": 2,
+          "quantity": "40.00000000",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "control": "scope-reader-edit",
+      "utc": "2026-12-11T00:12:54.621Z",
+      "method": "PUT",
+      "requested_quantity": 101,
+      "item": 69,
+      "http": 403,
+      "detail": "Missing required permission: scope_foundation.item.edit",
+      "if_match": 2
+    }
+  ]
+}

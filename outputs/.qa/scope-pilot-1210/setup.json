@@ -1,0 +1,23 @@
+{
+  "workspace": 164155964,
+  "legacy": 29782513,
+  "item": 69,
+  "revision": 21,
+  "tenant": 41,
+  "scope_manager": {
+    "/overview": 200,
+    "/api/v1/workspaces/164155964/context": 200
+  },
+  "executive": {
+    "/overview": 200,
+    "/api/v1/workspaces/164155964/context": 200
+  },
+  "unassigned": {
+    "/overview": 403,
+    "/api/v1/workspaces/164155964/context": 403
+  },
+  "foreign": {
+    "/overview": 404,
+    "/api/v1/workspaces/164155964/context": 403
+  }
+}

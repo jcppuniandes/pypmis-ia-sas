@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Workspace Navigator",
+    "value": "ALC-100",
+    "url": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=scope-items",
+    "at": "2026-12-10T21:36:19.338Z"
+  },
+  {
+    "label": "Workspace Navigator",
+    "value": "Plan Items",
+    "url": "http://127.0.0.1:5547/workspaces/164155964/scope-manager?view=plan-items",
+    "at": "2026-12-10T21:36:19.510Z"
+  },
+  {
+    "label": "vacío scope-items",
+    "value": "no tiene partidas de alcance",
+    "url": "http://127.0.0.1:5547/workspaces/164155968/scope-manager?view=scope-items",
+    "at": "2026-12-10T21:36:28.443Z"
+  },
+  {
+    "label": "vacío plan-items",
+    "value": "no tiene unidades de planificación",
+    "url": "http://127.0.0.1:5547/workspaces/164155968/scope-manager?view=plan-items",
+    "at": "2026-12-10T21:36:34.107Z"
+  },
+  {
+    "label": "deshabilitado",
+    "value": "sin tabla de partidas",
+    "url": "http://127.0.0.1:5547/workspaces/164155965/scope-manager?view=scope-items",
+    "at": "2026-12-10T21:36:41.444Z"
+  }
+]

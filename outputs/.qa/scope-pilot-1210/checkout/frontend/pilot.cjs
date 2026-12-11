@@ -1,6 +1,6 @@
-const {chromium}=require('playwright');
+const {chromium}=require('@playwright/test');
 const fs=require('fs'),path=require('path');
-const dir=path.resolve('../..'), f=JSON.parse(fs.readFileSync(path.join(dir,'private.json')));
+const dir=path.resolve('../..'), f=JSON.parse(fs.readFileSync(process.env.PILOT_PRIVATE));
 const base='http://127.0.0.1:5547';
 (async()=>{const browser=await chromium.launch();const page=await browser.newPage();
 const results=[],net=[];const snap=async(label)=>{results.push({label,url:page.url(),headings:await page.locator('h1:visible,h2:visible,h3:visible,[role=alert]:visible').allTextContents(),empty:await page.locator('.emptySubmoduleScreen').allTextContents(),net:net.splice(0)});await page.screenshot({path:path.join(dir,label+'.png')});fs.writeFileSync(path.join(dir,'before.json'),JSON.stringify(results,null,2))};

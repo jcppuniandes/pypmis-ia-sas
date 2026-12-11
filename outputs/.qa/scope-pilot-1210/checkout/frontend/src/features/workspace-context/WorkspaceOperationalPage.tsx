@@ -311,7 +311,9 @@ function WorkspaceOperationalContent({ token, workspaceId }: { token: string; wo
           ) : current?.code === "schedule-manager" && context.identity.workspace_type === "PROJECT" ? (
             <ScheduleManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
           ) : current?.code === "scope-manager" && context.identity.workspace_type === "PROJECT" ? (
-            <ScopeManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
+            <ScopeManagerWorkspace key={workspaceId} token={token} workspaceId={workspaceId}
+              routeView={new URLSearchParams(location.search).get("view")}
+              onRouteView={(view) => navigate({ pathname: location.pathname, search: view ? "?view=" + view : "" })} />
           ) : current?.code === "operational-setup" && context.identity.workspace_type === "PROJECT" ? (
             <OperationalSetupWorkspace key={workspaceId} token={token} workspaceId={workspaceId} />
           ) : current?.code === "ideas" ? (

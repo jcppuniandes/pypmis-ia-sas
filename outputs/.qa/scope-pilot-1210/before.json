@@ -1,0 +1,226 @@
+[
+  {
+    "label": "Scope-Items",
+    "url": "http://127.0.0.1:5547/app",
+    "headings": [
+      "Legacy O1A primary",
+      "Scope Items"
+    ],
+    "empty": [
+      "Scope Items"
+    ],
+    "net": [
+      [
+        "/api/v1/auth/login",
+        200
+      ],
+      [
+        "/api/v1/projects",
+        200
+      ],
+      [
+        "/api/v1/users",
+        200
+      ],
+      [
+        "/api/v1/roles",
+        200
+      ],
+      [
+        "/api/v1/roles",
+        200
+      ],
+      [
+        "/api/v1/users",
+        200
+      ],
+      [
+        "/api/v1/projects",
+        200
+      ],
+      [
+        "/api/v1/projects",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/schedule-activities",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/claims/window-analysis-37/rag-sources",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/schedule-relationships",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/forecast-vs-funding-report",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/guided-flow",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/closeout-report",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/integrated-control-matrix",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/wbs",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/process-flow-board",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/control-accounts",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/cbs",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/cost-codes",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/rate-sheets",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/reconciliation-report",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/business-process-policies",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/operational-setup",
+        404
+      ],
+      [
+        "/api/v1/projects/29782513/agents/control-audit/runs",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/activity-sheets",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/quantity-takeoff-runs",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/dashboard",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/bim-models",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/colombia-apu-catalog",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/operational-setup",
+        404
+      ],
+      [
+        "/api/v1/projects/29782513/activity-sheets",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/bim-models",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/quantity-takeoff-runs",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/colombia-apu-catalog",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/bim-quantity-rules",
+        200
+      ],
+      [
+        "/api/v1/projects/29782513/bim-quantity-rules",
+        200
+      ]
+    ]
+  },
+  {
+    "label": "Plan-Items",
+    "url": "http://127.0.0.1:5547/app",
+    "headings": [
+      "Legacy O1A primary",
+      "Plan Items"
+    ],
+    "empty": [
+      "Plan Items"
+    ],
+    "net": []
+  },
+  {
+    "label": "direct-Scope-Items",
+    "url": "http://127.0.0.1:5547/workspaces/164155964/scope-manager",
+    "headings": [
+      "O1A Direct 29f256a133e2",
+      "Scope Manager",
+      "Scope Items · autoridad canónica"
+    ],
+    "empty": [],
+    "net": [
+      [
+        "/api/v1/workspaces/164155964/open",
+        200
+      ],
+      [
+        "/api/v1/workspaces/164155964/home",
+        200
+      ],
+      [
+        "/api/v1/workspaces/164155964/home",
+        200
+      ],
+      [
+        "/api/v1/workspaces/164155964/open",
+        200
+      ],
+      [
+        "/api/v1/workspaces",
+        200
+      ],
+      [
+        "/api/v1/scope/projects/164155964/overview",
+        200
+      ],
+      [
+        "/api/v1/scope/projects/164155964/overview",
+        200
+      ]
+    ]
+  },
+  {
+    "label": "direct-Plan-Items",
+    "url": "http://127.0.0.1:5547/workspaces/164155964/scope-manager",
+    "headings": [
+      "O1A Direct 29f256a133e2",
+      "Scope Manager",
+      "Plan Items · puente de ejecución y control"
+    ],
+    "empty": [],
+    "net": []
+  }
+]

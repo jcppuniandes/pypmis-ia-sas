@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,secrets
+import json,secrets,os
 from fastapi.testclient import TestClient
 from sqlalchemy import text
 from tests.test_scope_foundation_release import create_scope_fixture,profile,item,revision,DEFAULT_PROFILE,OPERATIONAL_PROFILE,success,request
@@ -25,7 +25,9 @@ with SessionLocal() as db, TestClient(app) as client:
     profile(f,"/api/v1/scope",DEFAULT_PROFILE|{"quantity_tolerance":"0"})
     row=item(f,"ALC-100",quantity=100,unit="m",name="Partida de control del piloto")
     rev=revision(f,[row])
-    (out/"private.json").write_text(json.dumps(dict(password=pw,tenant=f.tenant_id,users={k:v.email for k,v in f.users.items()},workspace=f.project_workspace_id)))
+    private=Path(os.environ["PILOT_PRIVATE"]).resolve()
+    assert private.is_relative_to(Path(os.environ["TEMP"]).resolve()) and not private.exists()
+    private.write_text(json.dumps(dict(password=pw,tenant=f.tenant_id,users={k:v.email for k,v in f.users.items()},workspace=f.project_workspace_id)))
     results={"workspace":f.project_workspace_id,"legacy":f.legacy_project_id,"item":row["id"],"revision":rev["id"],"tenant":f.tenant_id}
     for role in ["scope_manager","executive","unassigned","foreign"]:
         results[role]={p:request(f,"GET",p,actor=role).status_code for p in ["/overview",f"/api/v1/workspaces/{f.project_workspace_id}/context"]}

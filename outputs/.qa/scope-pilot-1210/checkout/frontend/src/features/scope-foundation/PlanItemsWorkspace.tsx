@@ -160,6 +160,7 @@ export default function PlanItemsWorkspace({
         </p>
       ) : null}
       <div className="scopeTable">
+        {!data.plan_items.length && <p role="status">Este proyecto no tiene unidades de planificación. {can("plan.edit") ? "Selecciona una partida aprobada antes de asignar cantidades." : "Consulta al responsable de planificación."}</p>}
         <table aria-label="Plan Items">
           <thead>
             <tr>

@@ -1,0 +1,11 @@
+const {chromium,expect:baseExpect}=require('@playwright/test'),fs=require('fs'),path=require('path');
+const expect=baseExpect.configure({timeout:45000}),q=path.resolve('../..'),f=JSON.parse(fs.readFileSync(process.env.PILOT_PRIVATE)),cc=JSON.parse(fs.readFileSync(path.join(q,'context.json')));
+const base='http://127.0.0.1:5547',results=[];
+(async()=>{const b=await chromium.launch(),p=await b.newPage();try{
+await p.route('**/*',r=>new URL(r.request().url()).origin===base?r.continue():r.abort());
+await p.goto(base+'/login');await p.getByLabel('User',{exact:true}).fill(f.users.scope_manager);await p.getByLabel('Password',{exact:true}).fill(f.password);await p.getByLabel('Tenant ID (opcional)',{exact:true}).fill(String(f.tenant));await p.getByRole('button',{name:'Sign in',exact:true}).click();await p.waitForURL('**/app');
+const save=(label,value)=>{results.push({label,value,url:p.url(),at:new Date().toISOString()});fs.writeFileSync(path.join(q,'contexts-ui.json'),JSON.stringify(results,null,2))};
+await p.goto(base+'/workspaces/'+f.workspace+'/home');const scope=p.locator('.workspaceNavigator').getByRole('button',{name:/Scope Manager/i});await scope.click();await p.locator('.scopeTabs').getByRole('button',{name:'Scope Items'}).click();await expect(p.getByRole('table',{name:'Scope Items table'}).getByRole('row').filter({hasText:'ALC-100'})).toBeVisible();save('Workspace Navigator','ALC-100');await p.locator('.scopeTabs').getByRole('button',{name:'Plan Items'}).click();await expect(p.getByRole('table',{name:'Plan Items',exact:true})).toBeVisible();save('Workspace Navigator','Plan Items');
+for(const [tab,msg] of [['scope-items','no tiene partidas de alcance'],['plan-items','no tiene unidades de planificación']]){await p.goto(base+'/workspaces/'+cc.empty.workspace+'/scope-manager?view='+tab);await expect(p.getByText(new RegExp(msg))).toBeVisible();save('vacío '+tab,msg)}
+await p.goto(base+'/workspaces/'+cc.disabled.workspace+'/scope-manager?view=scope-items');await expect(p.getByRole('alert')).toContainText('WORKSPACE_ROUTE_NOT_OPERATIONAL');expect(await p.getByRole('table',{name:'Scope Items table'}).count()).toBe(0);save('deshabilitado','sin tabla de partidas');
+}finally{await b.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});

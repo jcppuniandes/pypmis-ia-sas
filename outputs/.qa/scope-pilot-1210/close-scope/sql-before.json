@@ -1,0 +1,51 @@
+{
+  "rows_sha256": {
+    "scope_items": "e738b8e2f296036e2e123641b7e538c46c40f4019e324b0bedb7f4e7cf3b0808",
+    "scope_baselines": "c57f18d99d5cacb5fec215111ac79d182ebefc6901d51eea2128beefaa6b6685",
+    "scope_plan_items": "5e97d4ce4ee820582de95fa8bc581af5bc946d4e729c011af37123a6c797d65b",
+    "scope_plan_item_links": "b6e8a71a9245a81201bed7e2fa921e3f7a04fc4845a9045b0ef731d55d90bed6"
+  },
+  "item": {
+    "id": 69,
+    "scope_code": "ALC-100",
+    "source_type": "MANUAL",
+    "quantity": "100.00000000",
+    "unit": "m",
+    "revision": 1,
+    "baseline_reference": 21,
+    "status": "APPROVED",
+    "version": 2
+  },
+  "plans": [
+    {
+      "scope_code": "ALC-100",
+      "source_type": "MANUAL",
+      "approved_quantity": "100.00000000",
+      "revision": 1,
+      "baseline_reference": 21,
+      "id": 72,
+      "version": 2,
+      "code": "QA-1796938293786-60",
+      "status": "PUBLISHED",
+      "created_by": 997,
+      "published_by": 987,
+      "unit": "m",
+      "quantity": "60.00000000"
+    },
+    {
+      "scope_code": "ALC-100",
+      "source_type": "MANUAL",
+      "approved_quantity": "100.00000000",
+      "revision": 1,
+      "baseline_reference": 21,
+      "id": 73,
+      "version": 2,
+      "code": "QA-1796938295225-40",
+      "status": "PUBLISHED",
+      "created_by": 997,
+      "published_by": 987,
+      "unit": "m",
+      "quantity": "40.00000000"
+    }
+  ]
+}

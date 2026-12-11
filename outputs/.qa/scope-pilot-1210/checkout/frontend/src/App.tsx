@@ -43,6 +43,7 @@ import OpcGapReadinessPanel from "./components/OpcGapReadinessPanel";
 import OrganizationSecurityView, { type OrganizationSecurityViewKey } from "./components/OrganizationSecurityView";
 import AdminConfigurationView, { type AdminConfigurationViewKey } from "./components/AdminConfigurationView";
 import WorkspaceOperationalPage from "./features/workspace-context/WorkspaceOperationalPage";
+import ScopeMenuEntry from "./features/scope-foundation/ScopeMenuEntry";
 import StrategicViewOutlet from "./features/enterprise-strategy/StrategicViewOutlet";
 import StrategicWorkspaceShell from "./features/enterprise-strategy/StrategicWorkspaceShell";
 import {
@@ -522,6 +523,8 @@ function WorkspaceNavigation({
 }
 
 function routeControlView(pathname: string): ControlFlowView | null {
+  if (pathname === "/app/scope-items") return "scope-items";
+  if (pathname === "/app/plan-items") return "plan-items";
   const strategic = strategicRouteMatch(pathname);
   if (strategic) return strategic.view;
   return pathname.replace(/\/+$/, "").endsWith("/app/schedule-control") ? "schedule-control" : null;
@@ -3059,6 +3062,10 @@ function AppShell() {
     const nextView = FRONTEND_VALIDATION_MODE ? focusedControlView(view) : view;
     setActiveControlView(nextView);
     const routedView = routeControlView(location.pathname);
+    if (applicationMode === "user" && (nextView === "scope-items" || nextView === "plan-items")) {
+      navigate("/app/" + nextView);
+      return;
+    }
     const strategicRoute = strategicRouteForView(nextView, applicationMode);
     if (strategicRoute && location.pathname.replace(/\/+$/, "") !== strategicRoute) {
       navigate(strategicRoute);
@@ -4290,7 +4297,9 @@ function AppShell() {
               </section>
             )}
 
-            {emptySubmoduleActive && activeTemplateSubmodule ? (
+            {applicationMode === "user" && token && (visibleControlView === "scope-items" || visibleControlView === "plan-items") ? (
+              <ScopeMenuEntry key={token} token={token} view={visibleControlView} />
+            ) : emptySubmoduleActive && activeTemplateSubmodule ? (
               <section aria-label={`${activeTemplateSubmodule.label} Module`} className="emptySubmoduleScreen">
                 <h2>{activeTemplateSubmodule.label}</h2>
               </section>

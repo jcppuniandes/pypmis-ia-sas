@@ -1,0 +1,35 @@
+{
+  "query": "SELECT i.scope_code,i.source_type,i.quantity AS approved_quantity,i.revision,i.baseline_reference,\n    p.id,p.version,p.code,p.status,p.created_by,p.published_by,l.unit,l.quantity\n    FROM scope_items i JOIN scope_plan_item_links l ON l.scope_item_id=i.id\n    JOIN scope_plan_items p ON p.id=l.plan_item_id WHERE i.id=:id AND i.tenant_id=:t AND i.project_workspace_id=:w\n    AND p.tenant_id=i.tenant_id AND p.project_workspace_id=i.project_workspace_id ORDER BY p.id",
+  "rows": [
+    {
+      "scope_code": "ALC-100",
+      "source_type": "MANUAL",
+      "approved_quantity": "100.00000000",
+      "revision": 1,
+      "baseline_reference": 21,
+      "id": 72,
+      "version": 2,
+      "code": "QA-1796938293786-60",
+      "status": "PUBLISHED",
+      "created_by": 997,
+      "published_by": 987,
+      "unit": "m",
+      "quantity": "60.00000000"
+    },
+    {
+      "scope_code": "ALC-100",
+      "source_type": "MANUAL",
+      "approved_quantity": "100.00000000",
+      "revision": 1,
+      "baseline_reference": 21,
+      "id": 73,
+      "version": 2,
+      "code": "QA-1796938295225-40",
+      "status": "PUBLISHED",
+      "created_by": 997,
+      "published_by": 987,
+      "unit": "m",
+      "quantity": "40.00000000"
+    }
+  ]
+}
